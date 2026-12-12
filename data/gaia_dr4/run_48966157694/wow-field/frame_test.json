@@ -1,0 +1,1035 @@
+{
+  "velocity_scenarios": {
+    "mendez2025": -84.0,
+    "software_zero_point": -105.52,
+    "ehman1997": -27.43,
+    "kraus1994": -6.32
+  },
+  "fields": {
+    "ehman2017_pos": {
+      "l": 11.664183679735874,
+      "b": -18.916511704322538,
+      "rows": {
+        "mendez2025": [
+          {
+            "frame": "earth_targeted_topocentric",
+            "v_pred_kms": -16.831315013416294,
+            "obs_minus_pred_kms": -67.16868498658371,
+            "tolerance_multiples": 46.20066394132567
+          },
+          {
+            "frame": "lsr_schoenrich2010",
+            "v_pred_kms": -10.274265065507757,
+            "obs_minus_pred_kms": -73.72573493449224,
+            "tolerance_multiples": 50.710802276627575
+          },
+          {
+            "frame": "galactic_rest_astropy_v4",
+            "v_pred_kms": -56.401578372556976,
+            "obs_minus_pred_kms": -27.598421627443024,
+            "tolerance_multiples": 18.983033584403078
+          },
+          {
+            "frame": "cmb_planck2018",
+            "v_pred_kms": 160.05270501284662,
+            "obs_minus_pred_kms": -244.05270501284662,
+            "tolerance_multiples": 167.8668714524062
+          }
+        ],
+        "software_zero_point": [
+          {
+            "frame": "earth_targeted_topocentric",
+            "v_pred_kms": -16.831315013416294,
+            "obs_minus_pred_kms": -88.6886849865837,
+            "tolerance_multiples": 61.002774302960965
+          },
+          {
+            "frame": "lsr_schoenrich2010",
+            "v_pred_kms": -10.274265065507757,
+            "obs_minus_pred_kms": -95.24573493449223,
+            "tolerance_multiples": 65.51291263826288
+          },
+          {
+            "frame": "galactic_rest_astropy_v4",
+            "v_pred_kms": -56.401578372556976,
+            "obs_minus_pred_kms": -49.11842162744302,
+            "tolerance_multiples": 33.78514394603838
+          },
+          {
+            "frame": "cmb_planck2018",
+            "v_pred_kms": 160.05270501284662,
+            "obs_minus_pred_kms": -265.5727050128466,
+            "tolerance_multiples": 182.66898181404147
+          }
+        ],
+        "ehman1997": [
+          {
+            "frame": "earth_targeted_topocentric",
+            "v_pred_kms": -16.831315013416294,
+            "obs_minus_pred_kms": -10.598684986583706,
+            "tolerance_multiples": 7.290097809461859
+          },
+          {
+            "frame": "lsr_schoenrich2010",
+            "v_pred_kms": -10.274265065507757,
+            "obs_minus_pred_kms": -17.155734934492244,
+            "tolerance_multiples": 11.800236144763774
+          },
+          {
+            "frame": "galactic_rest_astropy_v4",
+            "v_pred_kms": -56.401578372556976,
+            "obs_minus_pred_kms": 28.971578372556976,
+            "tolerance_multiples": 19.92753254746073
+          },
+          {
+            "frame": "cmb_planck2018",
+            "v_pred_kms": 160.05270501284662,
+            "obs_minus_pred_kms": -187.48270501284662,
+            "tolerance_multiples": 128.95630532054238
+          }
+        ],
+        "kraus1994": [
+          {
+            "frame": "earth_targeted_topocentric",
+            "v_pred_kms": -16.831315013416294,
+            "obs_minus_pred_kms": 10.511315013416294,
+            "tolerance_multiples": 7.230002085246378
+          },
+          {
+            "frame": "lsr_schoenrich2010",
+            "v_pred_kms": -10.274265065507757,
+            "obs_minus_pred_kms": 3.954265065507757,
+            "tolerance_multiples": 2.7198637499444644
+          },
+          {
+            "frame": "galactic_rest_astropy_v4",
+            "v_pred_kms": -56.401578372556976,
+            "obs_minus_pred_kms": 50.081578372556976,
+            "tolerance_multiples": 34.44763244216897
+          },
+          {
+            "frame": "cmb_planck2018",
+            "v_pred_kms": 160.05270501284662,
+            "obs_minus_pred_kms": -166.3727050128466,
+            "tolerance_multiples": 114.43620542583413
+          }
+        ]
+      }
+    },
+    "ehman2017_neg": {
+      "l": 11.909362226400628,
+      "b": -19.507932988399006,
+      "rows": {
+        "mendez2025": [
+          {
+            "frame": "earth_targeted_topocentric",
+            "v_pred_kms": -16.55981124241793,
+            "obs_minus_pred_kms": -67.44018875758206,
+            "tolerance_multiples": 46.387412490671295
+          },
+          {
+            "frame": "lsr_schoenrich2010",
+            "v_pred_kms": -10.197450312800594,
+            "obs_minus_pred_kms": -73.8025496871994,
+            "tolerance_multiples": 50.76363779925644
+          },
+          {
+            "frame": "galactic_rest_astropy_v4",
+            "v_pred_kms": -57.07328784537826,
+            "obs_minus_pred_kms": -26.92671215462174,
+            "tolerance_multiples": 18.521011384233166
+          },
+          {
+            "frame": "cmb_planck2018",
+            "v_pred_kms": 163.43453531321265,
+            "obs_minus_pred_kms": -247.43453531321265,
+            "tolerance_multiples": 170.19299716478258
+          }
+        ],
+        "software_zero_point": [
+          {
+            "frame": "earth_targeted_topocentric",
+            "v_pred_kms": -16.55981124241793,
+            "obs_minus_pred_kms": -88.96018875758207,
+            "tolerance_multiples": 61.1895228523066
+          },
+          {
+            "frame": "lsr_schoenrich2010",
+            "v_pred_kms": -10.197450312800594,
+            "obs_minus_pred_kms": -95.3225496871994,
+            "tolerance_multiples": 65.56574816089174
+          },
+          {
+            "frame": "galactic_rest_astropy_v4",
+            "v_pred_kms": -57.07328784537826,
+            "obs_minus_pred_kms": -48.446712154621736,
+            "tolerance_multiples": 33.32312174586847
+          },
+          {
+            "frame": "cmb_planck2018",
+            "v_pred_kms": 163.43453531321265,
+            "obs_minus_pred_kms": -268.95453531321266,
+            "tolerance_multiples": 184.9951075264179
+          }
+        ],
+        "ehman1997": [
+          {
+            "frame": "earth_targeted_topocentric",
+            "v_pred_kms": -16.55981124241793,
+            "obs_minus_pred_kms": -10.87018875758207,
+            "tolerance_multiples": 7.476846358807489
+          },
+          {
+            "frame": "lsr_schoenrich2010",
+            "v_pred_kms": -10.197450312800594,
+            "obs_minus_pred_kms": -17.232549687199405,
+            "tolerance_multiples": 11.853071667392637
+          },
+          {
+            "frame": "galactic_rest_astropy_v4",
+            "v_pred_kms": -57.07328784537826,
+            "obs_minus_pred_kms": 29.64328784537826,
+            "tolerance_multiples": 20.38955474763064
+          },
+          {
+            "frame": "cmb_planck2018",
+            "v_pred_kms": 163.43453531321265,
+            "obs_minus_pred_kms": -190.86453531321266,
+            "tolerance_multiples": 131.2824310329188
+          }
+        ],
+        "kraus1994": [
+          {
+            "frame": "earth_targeted_topocentric",
+            "v_pred_kms": -16.55981124241793,
+            "obs_minus_pred_kms": 10.239811242417929,
+            "tolerance_multiples": 7.043253535900748
+          },
+          {
+            "frame": "lsr_schoenrich2010",
+            "v_pred_kms": -10.197450312800594,
+            "obs_minus_pred_kms": 3.877450312800594,
+            "tolerance_multiples": 2.6670282273156003
+          },
+          {
+            "frame": "galactic_rest_astropy_v4",
+            "v_pred_kms": -57.07328784537826,
+            "obs_minus_pred_kms": 50.75328784537826,
+            "tolerance_multiples": 34.90965464233888
+          },
+          {
+            "frame": "cmb_planck2018",
+            "v_pred_kms": 163.43453531321265,
+            "obs_minus_pred_kms": -169.75453531321264,
+            "tolerance_multiples": 116.76233113821054
+          }
+        ]
+      }
+    },
+    "mendez2025_pos": {
+      "l": 11.622427878718163,
+      "b": -18.81630966222427,
+      "rows": {
+        "mendez2025": [
+          {
+            "frame": "earth_targeted_topocentric",
+            "v_pred_kms": -16.877168365757168,
+            "obs_minus_pred_kms": -67.12283163424283,
+            "tolerance_multiples": 46.16912461131634
+          },
+          {
+            "frame": "lsr_schoenrich2010",
+            "v_pred_kms": -10.28708567998509,
+            "obs_minus_pred_kms": -73.7129143200149,
+            "tolerance_multiples": 50.701983868151856
+          },
+          {
+            "frame": "galactic_rest_astropy_v4",
+            "v_pred_kms": -56.285538392911754,
+            "obs_minus_pred_kms": -27.714461607088246,
+            "tolerance_multiples": 19.062849410846876
+          },
+          {
+            "frame": "cmb_planck2018",
+            "v_pred_kms": 159.47639839377845,
+            "obs_minus_pred_kms": -243.47639839377845,
+            "tolerance_multiples": 167.4704702359755
+          }
+        ],
+        "software_zero_point": [
+          {
+            "frame": "earth_targeted_topocentric",
+            "v_pred_kms": -16.877168365757168,
+            "obs_minus_pred_kms": -88.64283163424282,
+            "tolerance_multiples": 60.97123497295164
+          },
+          {
+            "frame": "lsr_schoenrich2010",
+            "v_pred_kms": -10.28708567998509,
+            "obs_minus_pred_kms": -95.23291432001491,
+            "tolerance_multiples": 65.50409422978717
+          },
+          {
+            "frame": "galactic_rest_astropy_v4",
+            "v_pred_kms": -56.285538392911754,
+            "obs_minus_pred_kms": -49.23446160708824,
+            "tolerance_multiples": 33.86495977248217
+          },
+          {
+            "frame": "cmb_planck2018",
+            "v_pred_kms": 159.47639839377845,
+            "obs_minus_pred_kms": -264.99639839377846,
+            "tolerance_multiples": 182.27258059761084
+          }
+        ],
+        "ehman1997": [
+          {
+            "frame": "earth_targeted_topocentric",
+            "v_pred_kms": -16.877168365757168,
+            "obs_minus_pred_kms": -10.552831634242832,
+            "tolerance_multiples": 7.258558479452539
+          },
+          {
+            "frame": "lsr_schoenrich2010",
+            "v_pred_kms": -10.28708567998509,
+            "obs_minus_pred_kms": -17.14291432001491,
+            "tolerance_multiples": 11.791417736288054
+          },
+          {
+            "frame": "galactic_rest_astropy_v4",
+            "v_pred_kms": -56.285538392911754,
+            "obs_minus_pred_kms": 28.855538392911754,
+            "tolerance_multiples": 19.847716721016933
+          },
+          {
+            "frame": "cmb_planck2018",
+            "v_pred_kms": 159.47639839377845,
+            "obs_minus_pred_kms": -186.90639839377846,
+            "tolerance_multiples": 128.55990410411172
+          }
+        ],
+        "kraus1994": [
+          {
+            "frame": "earth_targeted_topocentric",
+            "v_pred_kms": -16.877168365757168,
+            "obs_minus_pred_kms": 10.557168365757168,
+            "tolerance_multiples": 7.261541415255698
+          },
+          {
+            "frame": "lsr_schoenrich2010",
+            "v_pred_kms": -10.28708567998509,
+            "obs_minus_pred_kms": 3.9670856799850895,
+            "tolerance_multiples": 2.7286821584201824
+          },
+          {
+            "frame": "galactic_rest_astropy_v4",
+            "v_pred_kms": -56.285538392911754,
+            "obs_minus_pred_kms": 49.96553839291175,
+            "tolerance_multiples": 34.36781661572517
+          },
+          {
+            "frame": "cmb_planck2018",
+            "v_pred_kms": 159.47639839377845,
+            "obs_minus_pred_kms": -165.79639839377845,
+            "tolerance_multiples": 114.03980420940347
+          }
+        ]
+      }
+    },
+    "mendez2025_neg": {
+      "l": 11.87076700062424,
+      "b": -19.41448574074136,
+      "rows": {
+        "mendez2025": [
+          {
+            "frame": "earth_targeted_topocentric",
+            "v_pred_kms": -16.60280745237683,
+            "obs_minus_pred_kms": -67.39719254762318,
+            "tolerance_multiples": 46.35783839006983
+          },
+          {
+            "frame": "lsr_schoenrich2010",
+            "v_pred_kms": -10.20971708415259,
+            "obs_minus_pred_kms": -73.79028291584741,
+            "tolerance_multiples": 50.75520034092312
+          },
+          {
+            "frame": "galactic_rest_astropy_v4",
+            "v_pred_kms": -56.96865482888657,
+            "obs_minus_pred_kms": -27.03134517111343,
+            "tolerance_multiples": 18.592981154566846
+          },
+          {
+            "frame": "cmb_planck2018",
+            "v_pred_kms": 162.90243729416613,
+            "obs_minus_pred_kms": -246.90243729416613,
+            "tolerance_multiples": 169.8270039677039
+          }
+        ],
+        "software_zero_point": [
+          {
+            "frame": "earth_targeted_topocentric",
+            "v_pred_kms": -16.60280745237683,
+            "obs_minus_pred_kms": -88.91719254762316,
+            "tolerance_multiples": 61.15994875170512
+          },
+          {
+            "frame": "lsr_schoenrich2010",
+            "v_pred_kms": -10.20971708415259,
+            "obs_minus_pred_kms": -95.31028291584741,
+            "tolerance_multiples": 65.55731070255842
+          },
+          {
+            "frame": "galactic_rest_astropy_v4",
+            "v_pred_kms": -56.96865482888657,
+            "obs_minus_pred_kms": -48.551345171113425,
+            "tolerance_multiples": 33.39509151620215
+          },
+          {
+            "frame": "cmb_planck2018",
+            "v_pred_kms": 162.90243729416613,
+            "obs_minus_pred_kms": -268.4224372941661,
+            "tolerance_multiples": 184.62911432933916
+          }
+        ],
+        "ehman1997": [
+          {
+            "frame": "earth_targeted_topocentric",
+            "v_pred_kms": -16.60280745237683,
+            "obs_minus_pred_kms": -10.82719254762317,
+            "tolerance_multiples": 7.4472722582060165
+          },
+          {
+            "frame": "lsr_schoenrich2010",
+            "v_pred_kms": -10.20971708415259,
+            "obs_minus_pred_kms": -17.22028291584741,
+            "tolerance_multiples": 11.84463420905931
+          },
+          {
+            "frame": "galactic_rest_astropy_v4",
+            "v_pred_kms": -56.96865482888657,
+            "obs_minus_pred_kms": 29.53865482888657,
+            "tolerance_multiples": 20.317584977296963
+          },
+          {
+            "frame": "cmb_planck2018",
+            "v_pred_kms": 162.90243729416613,
+            "obs_minus_pred_kms": -190.33243729416614,
+            "tolerance_multiples": 130.91643783584007
+          }
+        ],
+        "kraus1994": [
+          {
+            "frame": "earth_targeted_topocentric",
+            "v_pred_kms": -16.60280745237683,
+            "obs_minus_pred_kms": 10.28280745237683,
+            "tolerance_multiples": 7.072827636502221
+          },
+          {
+            "frame": "lsr_schoenrich2010",
+            "v_pred_kms": -10.20971708415259,
+            "obs_minus_pred_kms": 3.88971708415259,
+            "tolerance_multiples": 2.675465685648927
+          },
+          {
+            "frame": "galactic_rest_astropy_v4",
+            "v_pred_kms": -56.96865482888657,
+            "obs_minus_pred_kms": 50.64865482888657,
+            "tolerance_multiples": 34.8376848720052
+          },
+          {
+            "frame": "cmb_planck2018",
+            "v_pred_kms": 162.90243729416613,
+            "obs_minus_pred_kms": -169.22243729416613,
+            "tolerance_multiples": 116.39633794113183
+          }
+        ]
+      }
+    },
+    "phl2026_pos": {
+      "l": 11.656988062619574,
+      "b": -18.899233460807597,
+      "rows": {
+        "mendez2025": [
+          {
+            "frame": "earth_targeted_topocentric",
+            "v_pred_kms": -16.839224748041385,
+            "obs_minus_pred_kms": -67.16077525195861,
+            "tolerance_multiples": 46.195223385338124
+          },
+          {
+            "frame": "lsr_schoenrich2010",
+            "v_pred_kms": -10.276479795929564,
+            "obs_minus_pred_kms": -73.72352020407044,
+            "tolerance_multiples": 50.70927891769985
+          },
+          {
+            "frame": "galactic_rest_astropy_v4",
+            "v_pred_kms": -56.381615357513155,
+            "obs_minus_pred_kms": -27.618384642486845,
+            "tolerance_multiples": 18.996764753168396
+          },
+          {
+            "frame": "cmb_planck2018",
+            "v_pred_kms": 159.9533989475834,
+            "obs_minus_pred_kms": -243.9533989475834,
+            "tolerance_multiples": 167.7985657211048
+          }
+        ],
+        "software_zero_point": [
+          {
+            "frame": "earth_targeted_topocentric",
+            "v_pred_kms": -16.839224748041385,
+            "obs_minus_pred_kms": -88.68077525195861,
+            "tolerance_multiples": 60.997333746973425
+          },
+          {
+            "frame": "lsr_schoenrich2010",
+            "v_pred_kms": -10.276479795929564,
+            "obs_minus_pred_kms": -95.24352020407044,
+            "tolerance_multiples": 65.51138927933515
+          },
+          {
+            "frame": "galactic_rest_astropy_v4",
+            "v_pred_kms": -56.381615357513155,
+            "obs_minus_pred_kms": -49.13838464248684,
+            "tolerance_multiples": 33.7988751148037
+          },
+          {
+            "frame": "cmb_planck2018",
+            "v_pred_kms": 159.9533989475834,
+            "obs_minus_pred_kms": -265.4733989475834,
+            "tolerance_multiples": 182.6006760827401
+          }
+        ],
+        "ehman1997": [
+          {
+            "frame": "earth_targeted_topocentric",
+            "v_pred_kms": -16.839224748041385,
+            "obs_minus_pred_kms": -10.590775251958615,
+            "tolerance_multiples": 7.28465725347432
+          },
+          {
+            "frame": "lsr_schoenrich2010",
+            "v_pred_kms": -10.276479795929564,
+            "obs_minus_pred_kms": -17.153520204070436,
+            "tolerance_multiples": 11.798712785836038
+          },
+          {
+            "frame": "galactic_rest_astropy_v4",
+            "v_pred_kms": -56.381615357513155,
+            "obs_minus_pred_kms": 28.951615357513155,
+            "tolerance_multiples": 19.91380137869541
+          },
+          {
+            "frame": "cmb_planck2018",
+            "v_pred_kms": 159.9533989475834,
+            "obs_minus_pred_kms": -187.3833989475834,
+            "tolerance_multiples": 128.887999589241
+          }
+        ],
+        "kraus1994": [
+          {
+            "frame": "earth_targeted_topocentric",
+            "v_pred_kms": -16.839224748041385,
+            "obs_minus_pred_kms": 10.519224748041385,
+            "tolerance_multiples": 7.2354426412339174
+          },
+          {
+            "frame": "lsr_schoenrich2010",
+            "v_pred_kms": -10.276479795929564,
+            "obs_minus_pred_kms": 3.956479795929564,
+            "tolerance_multiples": 2.7213871088721993
+          },
+          {
+            "frame": "galactic_rest_astropy_v4",
+            "v_pred_kms": -56.381615357513155,
+            "obs_minus_pred_kms": 50.061615357513155,
+            "tolerance_multiples": 34.43390127340365
+          },
+          {
+            "frame": "cmb_planck2018",
+            "v_pred_kms": 159.9533989475834,
+            "obs_minus_pred_kms": -166.2733989475834,
+            "tolerance_multiples": 114.36789969453275
+          }
+        ]
+      }
+    },
+    "phl2026_neg": {
+      "l": 11.903647172410334,
+      "b": -19.494087424192585,
+      "rows": {
+        "mendez2025": [
+          {
+            "frame": "earth_targeted_topocentric",
+            "v_pred_kms": -16.56618403948331,
+            "obs_minus_pred_kms": -67.43381596051668,
+            "tolerance_multiples": 46.38302908707119
+          },
+          {
+            "frame": "lsr_schoenrich2010",
+            "v_pred_kms": -10.19927087456125,
+            "obs_minus_pred_kms": -73.80072912543875,
+            "tolerance_multiples": 50.76238556151939
+          },
+          {
+            "frame": "galactic_rest_astropy_v4",
+            "v_pred_kms": -57.05782046224427,
+            "obs_minus_pred_kms": -26.942179537755727,
+            "tolerance_multiples": 18.531650320671595
+          },
+          {
+            "frame": "cmb_planck2018",
+            "v_pred_kms": 163.35575061611166,
+            "obs_minus_pred_kms": -247.35575061611166,
+            "tolerance_multiples": 170.1388066544993
+          }
+        ],
+        "software_zero_point": [
+          {
+            "frame": "earth_targeted_topocentric",
+            "v_pred_kms": -16.56618403948331,
+            "obs_minus_pred_kms": -88.95381596051669,
+            "tolerance_multiples": 61.18513944870651
+          },
+          {
+            "frame": "lsr_schoenrich2010",
+            "v_pred_kms": -10.19927087456125,
+            "obs_minus_pred_kms": -95.32072912543875,
+            "tolerance_multiples": 65.5644959231547
+          },
+          {
+            "frame": "galactic_rest_astropy_v4",
+            "v_pred_kms": -57.05782046224427,
+            "obs_minus_pred_kms": -48.46217953775572,
+            "tolerance_multiples": 33.333760682306895
+          },
+          {
+            "frame": "cmb_planck2018",
+            "v_pred_kms": 163.35575061611166,
+            "obs_minus_pred_kms": -268.87575061611165,
+            "tolerance_multiples": 184.9409170161346
+          }
+        ],
+        "ehman1997": [
+          {
+            "frame": "earth_targeted_topocentric",
+            "v_pred_kms": -16.56618403948331,
+            "obs_minus_pred_kms": -10.863815960516689,
+            "tolerance_multiples": 7.472462955207392
+          },
+          {
+            "frame": "lsr_schoenrich2010",
+            "v_pred_kms": -10.19927087456125,
+            "obs_minus_pred_kms": -17.23072912543875,
+            "tolerance_multiples": 11.851819429655583
+          },
+          {
+            "frame": "galactic_rest_astropy_v4",
+            "v_pred_kms": -57.05782046224427,
+            "obs_minus_pred_kms": 29.627820462244273,
+            "tolerance_multiples": 20.378915811192215
+          },
+          {
+            "frame": "cmb_planck2018",
+            "v_pred_kms": 163.35575061611166,
+            "obs_minus_pred_kms": -190.78575061611167,
+            "tolerance_multiples": 131.22824052263547
+          }
+        ],
+        "kraus1994": [
+          {
+            "frame": "earth_targeted_topocentric",
+            "v_pred_kms": -16.56618403948331,
+            "obs_minus_pred_kms": 10.24618403948331,
+            "tolerance_multiples": 7.047636939500845
+          },
+          {
+            "frame": "lsr_schoenrich2010",
+            "v_pred_kms": -10.19927087456125,
+            "obs_minus_pred_kms": 3.87927087456125,
+            "tolerance_multiples": 2.6682804650526544
+          },
+          {
+            "frame": "galactic_rest_astropy_v4",
+            "v_pred_kms": -57.05782046224427,
+            "obs_minus_pred_kms": 50.73782046224427,
+            "tolerance_multiples": 34.89901570590045
+          },
+          {
+            "frame": "cmb_planck2018",
+            "v_pred_kms": 163.35575061611166,
+            "obs_minus_pred_kms": -169.67575061611166,
+            "tolerance_multiples": 116.70814062792724
+          }
+        ]
+      }
+    }
+  },
+  "lo_reconstruction": {
+    "fit": {
+      "n_rows": 82,
+      "n_used": 81,
+      "excluded_rows": [
+        13
+      ],
+      "obs_coord_lon_lat": [
+        -83.0336,
+        40.2567
+      ],
+      "frames": {
+        "barycentric_only": {
+          "description": "Earth motion only, no solar term",
+          "v_sun_gal_kms": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "fitted_f2LOc_mhz": 120.25901932172134,
+          "rms_resid_khz": 6.5468376943573405,
+          "chi2_per_dof_quantisation": 520.7621681245362,
+          "slope_printed_khz_per_h": 109.77117274696963,
+          "slope_model_khz_per_h": 26.29201070799653,
+          "max_abs_resid_khz": 12.068832047560818
+        },
+        "LSR_standard_20kms": {
+          "description": "standard solar motion 20 km/s to RA 18h Dec +30 (B1900)",
+          "v_sun_gal_kms": [
+            10.271,
+            15.317,
+            7.739
+          ],
+          "fitted_f2LOc_mhz": 120.21154127384935,
+          "rms_resid_khz": 7.049064292761874,
+          "chi2_per_dof_quantisation": 603.7250849524088,
+          "slope_printed_khz_per_h": 109.77117274696963,
+          "slope_model_khz_per_h": 19.87036389836714,
+          "max_abs_resid_khz": 12.908915902784202
+        },
+        "LSR_Schoenrich2010": {
+          "description": "Schoenrich, Binney & Dehnen 2010",
+          "v_sun_gal_kms": [
+            11.1,
+            12.24,
+            7.25
+          ],
+          "fitted_f2LOc_mhz": 120.20988266143874,
+          "rms_resid_khz": 7.118972782850471,
+          "chi2_per_dof_quantisation": 615.759247818034,
+          "slope_printed_khz_per_h": 109.77117274696963,
+          "slope_model_khz_per_h": 18.97730755108103,
+          "max_abs_resid_khz": 13.033922334571457
+        },
+        "GSR_IAU1964_250": {
+          "description": "standard solar motion + IAU 1964 rotation 250 km/s",
+          "v_sun_gal_kms": [
+            10.271,
+            265.317,
+            7.739
+          ],
+          "fitted_f2LOc_mhz": 119.99029840929242,
+          "rms_resid_khz": 0.49757277241241976,
+          "chi2_per_dof_quantisation": 3.0080807657311066,
+          "slope_printed_khz_per_h": 109.77117274696963,
+          "slope_model_khz_per_h": 104.68928107476663,
+          "max_abs_resid_khz": 0.9846942055276031
+        },
+        "GSR_IAU1985_220": {
+          "description": "standard solar motion + IAU 1985 rotation 220 km/s",
+          "v_sun_gal_kms": [
+            10.271,
+            235.317,
+            7.739
+          ],
+          "fitted_f2LOc_mhz": 120.01684755303927,
+          "rms_resid_khz": 1.2313085467996678,
+          "chi2_per_dof_quantisation": 18.4208669596762,
+          "slope_printed_khz_per_h": 109.77117274696963,
+          "slope_model_khz_per_h": 94.51101101359843,
+          "max_abs_resid_khz": 2.4156008092148795
+        },
+        "GSR_modern_astropy_v4": {
+          "description": "Drimmel & Poggio 2018 et al.",
+          "v_sun_gal_kms": [
+            12.9,
+            245.6,
+            7.78
+          ],
+          "fitted_f2LOc_mhz": 119.99620207236059,
+          "rms_resid_khz": 1.0491851417157099,
+          "chi2_per_dof_quantisation": 13.374591958403721,
+          "slope_printed_khz_per_h": 109.77117274696963,
+          "slope_model_khz_per_h": 96.92247586005749,
+          "max_abs_resid_khz": 2.0684071300109963
+        }
+      }
+    },
+    "rotation_speed_fit": {
+      "best_theta_kms": 265.0,
+      "best_rms_khz": 0.3005914540537343,
+      "best_f2LOc_mhz": 119.97702383741903,
+      "theta_range_rms_within_20pct": [
+        258.0,
+        272.0
+      ]
+    },
+    "wow_velocity": {
+      "120.1": {
+        "f2LO_printed_mhz": 120.185,
+        "f2LOc_mhz": 120.1,
+        "f_sky_mhz": 1420.7256,
+        "v_topo_kms": -67.53957218978924,
+        "barycentric_correction_kms": -16.87727981306014,
+        "v_helio_kms": -84.41685200284938,
+        "event_utc": "1977-08-16T03:16:10.000",
+        "inverted_channels": true
+      },
+      "120.0": {
+        "f2LO_printed_mhz": 120.185,
+        "f2LOc_mhz": 120.0,
+        "f_sky_mhz": 1420.8256,
+        "v_topo_kms": -88.64568849908338,
+        "barycentric_correction_kms": -16.87727981306014,
+        "v_helio_kms": -105.52296831214352,
+        "event_utc": "1977-08-16T03:16:10.000",
+        "inverted_channels": true
+      }
+    },
+    "frequency_versions": {
+      "mendez2025": {
+        "f2LO_printed_mhz": 120.185,
+        "f2LOc_mhz": 120.1,
+        "f_sky_mhz": 1420.7256,
+        "v_topo_kms": -67.53957218978924,
+        "barycentric_correction_kms": -16.87727981306014,
+        "v_helio_kms": -84.41685200284938,
+        "event_utc": "1977-08-16T03:16:10.000",
+        "inverted_channels": true,
+        "published_mhz": 1420.726
+      },
+      "software_zero_point": {
+        "f2LO_printed_mhz": 120.185,
+        "f2LOc_mhz": 120.0,
+        "f_sky_mhz": 1420.8256,
+        "v_topo_kms": -88.64568849908338,
+        "barycentric_correction_kms": -16.87727981306014,
+        "v_helio_kms": -105.52296831214352,
+        "event_utc": "1977-08-16T03:16:10.000",
+        "inverted_channels": true,
+        "published_mhz": null
+      },
+      "ehman1997": {
+        "f2LO_printed_mhz": 120.185,
+        "f2LOc_mhz": 119.9,
+        "f_sky_mhz": 1420.4556000000002,
+        "v_topo_kms": -10.55305815469506,
+        "barycentric_correction_kms": -16.87727981306014,
+        "v_helio_kms": -27.4303379677552,
+        "event_utc": "1977-08-16T03:16:10.000",
+        "inverted_channels": false,
+        "published_mhz": 1420.4556
+      },
+      "kraus1994": {
+        "f2LO_printed_mhz": 120.185,
+        "f2LOc_mhz": 120.0,
+        "f_sky_mhz": 1420.3556,
+        "v_topo_kms": 10.553058154647072,
+        "barycentric_correction_kms": -16.87727981306014,
+        "v_helio_kms": -6.3242216584130695,
+        "event_utc": "1977-08-16T03:16:10.000",
+        "inverted_channels": false,
+        "published_mhz": 1420.3556
+      }
+    },
+    "diagnostics": {
+      "excluded": [
+        {
+          "row": 14,
+          "utc": "1977-08-16T03:06:49.000",
+          "printed_mhz": 120.162,
+          "previous_mhz": 120.167,
+          "next_mhz": 120.168
+        }
+      ],
+      "frames_all_rows": {
+        "barycentric_only": {
+          "rms_khz": 6.666284237991303,
+          "slope_model_khz_per_h": 26.291280279370046
+        },
+        "LSR_standard_20kms": {
+          "rms_khz": 7.167637784125782,
+          "slope_model_khz_per_h": 19.87079569261421
+        },
+        "LSR_Schoenrich2010": {
+          "rms_khz": 7.237479153704469,
+          "slope_model_khz_per_h": 18.97762873537345
+        },
+        "GSR_IAU1964_250": {
+          "rms_khz": 0.8143279127914583,
+          "slope_model_khz_per_h": 104.7018323852436
+        },
+        "GSR_IAU1985_220": {
+          "rms_khz": 1.4358353666541486,
+          "slope_model_khz_per_h": 94.52210798212822
+        },
+        "GSR_modern_astropy_v4": {
+          "rms_khz": 1.2707119579381831,
+          "slope_model_khz_per_h": 96.93418691153096
+        }
+      },
+      "frames_robust": {
+        "barycentric_only": {
+          "f2LOc_mhz": 120.25900650519894,
+          "median_abs_resid_khz": 5.712758092142403,
+          "rms_inliers_khz": 6.546850239581713
+        },
+        "LSR_standard_20kms": {
+          "f2LOc_mhz": 120.21149197268302,
+          "median_abs_resid_khz": 6.151419891337228,
+          "rms_inliers_khz": 7.049236696869262
+        },
+        "LSR_Schoenrich2010": {
+          "f2LOc_mhz": 120.2098343944156,
+          "median_abs_resid_khz": 6.211687082065893,
+          "rms_inliers_khz": 7.119136407492325
+        },
+        "GSR_IAU1964_250": {
+          "f2LOc_mhz": 119.99027956133249,
+          "median_abs_resid_khz": 0.38055698643613134,
+          "rms_inliers_khz": 0.4979296229798644
+        },
+        "GSR_IAU1985_220": {
+          "f2LOc_mhz": 120.01678699907309,
+          "median_abs_resid_khz": 1.0707784548808497,
+          "rms_inliers_khz": 1.2327966256595886
+        },
+        "GSR_modern_astropy_v4": {
+          "f2LOc_mhz": 119.996146483378,
+          "median_abs_resid_khz": 0.9096664835965274,
+          "rms_inliers_khz": 1.050656745366132
+        }
+      },
+      "slope_printed_all_rows_khz_per_h": 110.76264053736323,
+      "gsr1964_chi2_per_dof": 3.0080807657406545,
+      "gsr1964_max_abs_resid_khz": 0.9846942055226904,
+      "gsr1964_resid_slope_khz_per_h": 5.081891672298765,
+      "rotation_speed": {
+        "baseline": {
+          "best_theta_kms": 265.0,
+          "best_rms_khz": 0.3005914540537343,
+          "chi2_per_dof": 1.111712354773852,
+          "rms_at_250_khz": 0.49757277241320946,
+          "chi2_per_dof_at_250": 3.0080807657406545,
+          "ci68": [
+            263.75,
+            266.0
+          ],
+          "ci95": [
+            262.75,
+            267.25
+          ],
+          "ci68_rescaled": [
+            263.75,
+            266.0
+          ]
+        },
+        "with_excluded_row": {
+          "best_theta_kms": 267.75,
+          "best_rms_khz": 0.6614964445990958,
+          "chi2_per_dof": 5.3822038184721075,
+          "rms_at_250_khz": 0.8143279127914583,
+          "chi2_per_dof_at_250": 8.055800868623118,
+          "ci68": [
+            266.75,
+            269.0
+          ],
+          "ci95": [
+            265.5,
+            270.0
+          ],
+          "ci68_rescaled": [
+            265.25,
+            270.5
+          ]
+        },
+        "no_diurnal_term": {
+          "best_theta_kms": 342.25,
+          "best_rms_khz": 0.31841652857673935,
+          "chi2_per_dof": 1.247470775595915,
+          "rms_at_250_khz": 2.4757956192454817,
+          "chi2_per_dof_at_250": 74.47420197154268,
+          "ci68": [
+            341.25,
+            343.5
+          ],
+          "ci95": [
+            340.0,
+            344.5
+          ],
+          "ci68_rescaled": [
+            341.25,
+            343.5
+          ]
+        },
+        "pointing_equinox_of_date": {
+          "best_theta_kms": 263.25,
+          "best_rms_khz": 0.3002882420366064,
+          "chi2_per_dof": 1.1094706773782697,
+          "rms_at_250_khz": 0.4626918881135772,
+          "chi2_per_dof_at_250": 2.6011179674122005,
+          "ci68": [
+            262.0,
+            264.25
+          ],
+          "ci95": [
+            261.0,
+            265.5
+          ],
+          "ci68_rescaled": [
+            262.0,
+            264.25
+          ]
+        },
+        "ssm_apex_B1950": {
+          "best_theta_kms": 265.25,
+          "best_rms_khz": 0.30065776628770985,
+          "chi2_per_dof": 1.1122029093810113,
+          "rms_at_250_khz": 0.5071028699263963,
+          "chi2_per_dof_at_250": 3.1244128463541867,
+          "ci68": [
+            264.25,
+            266.5
+          ],
+          "ci95": [
+            263.0,
+            267.5
+          ],
+          "ci68_rescaled": [
+            264.25,
+            266.5
+          ]
+        },
+        "no_solar_motion": {
+          "best_theta_kms": 246.0,
+          "best_rms_khz": 0.2959873932502053,
+          "chi2_per_dof": 1.0779176952922302,
+          "rms_at_250_khz": 0.3143915588377586,
+          "chi2_per_dof_at_250": 1.2009309350614952,
+          "ci68": [
+            245.0,
+            247.0
+          ],
+          "ci95": [
+            243.75,
+            248.25
+          ],
+          "ci68_rescaled": [
+            245.0,
+            247.25
+          ]
+        }
+      }
+    }
+  }
+}

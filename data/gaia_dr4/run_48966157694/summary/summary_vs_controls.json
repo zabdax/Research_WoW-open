@@ -1,0 +1,4320 @@
+{
+  "n_controls": 908,
+  "n_failed": 92,
+  "metrics": {
+    "mendez2025_loc:n_eff": {
+      "wow": 2439.005025380154,
+      "control_median": 1995.9184174156785,
+      "control_p95": 3257.7427222876563,
+      "p_value_ge": 0.2629262926292629,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "mendez2025_loc:n_eff_with_rv": {
+      "wow": 104.5235226771193,
+      "control_median": 100.2341947647716,
+      "control_p95": 140.30128122677462,
+      "p_value_ge": 0.4213421342134213,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "mendez2025_loc:E_ell_w1": {
+      "wow": 0.6481386795951669,
+      "control_median": 0.38862059548170524,
+      "control_p95": 0.8760311988770626,
+      "p_value_ge": 0.14301430143014301,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "mendez2025_loc:E_joint_barycentre_corrected_w1": {
+      "wow": 0.0010326599258646308,
+      "control_median": 8.861047281469639e-06,
+      "control_p95": 0.0019306830333377328,
+      "p_value_ge": 0.09790979097909791,
+      "frac_controls_below_1e-8": 0.17400881057268722
+    },
+    "mendez2025_loc:max_joint_barycentre_corrected_w1": {
+      "wow": 0.0009648661335484966,
+      "control_median": 7.70549312163262e-06,
+      "control_p95": 0.0016500776702674182,
+      "p_value_ge": 0.09130913091309131,
+      "frac_controls_below_1e-8": 0.18061674008810572
+    },
+    "mendez2025_loc:E_joint_barycentre_corrected_w1__software_zero_point": {
+      "wow": 9.282723322874678e-05,
+      "control_median": 2.1186990188639278e-07,
+      "control_p95": 0.0005129227457969383,
+      "p_value_ge": 0.12981298129812982,
+      "frac_controls_below_1e-8": 0.35462555066079293
+    },
+    "mendez2025_loc:max_joint_barycentre_corrected_w1__software_zero_point": {
+      "wow": 7.706257495028367e-05,
+      "control_median": 1.8626431323492544e-07,
+      "control_p95": 0.000464118795117693,
+      "p_value_ge": 0.13641364136413642,
+      "frac_controls_below_1e-8": 0.36123348017621143
+    },
+    "mendez2025_loc:E_joint_barycentre_corrected_w1__ehman1997": {
+      "wow": 0.0006040889263672117,
+      "control_median": 0.0009590144899571792,
+      "control_p95": 0.007636649746513699,
+      "p_value_ge": 0.5764576457645765,
+      "frac_controls_below_1e-8": 0.022026431718061675
+    },
+    "mendez2025_loc:max_joint_barycentre_corrected_w1__ehman1997": {
+      "wow": 0.0005157502364552778,
+      "control_median": 0.0005970515766292859,
+      "control_p95": 0.006368609841505105,
+      "p_value_ge": 0.5225522552255225,
+      "frac_controls_below_1e-8": 0.022026431718061675
+    },
+    "mendez2025_loc:E_joint_barycentre_corrected_w1__kraus1994": {
+      "wow": 0.0031464716104880695,
+      "control_median": 0.001119780405282884,
+      "control_p95": 0.011498779420996778,
+      "p_value_ge": 0.2607260726072607,
+      "frac_controls_below_1e-8": 0.012114537444933921
+    },
+    "mendez2025_loc:max_joint_barycentre_corrected_w1__kraus1994": {
+      "wow": 0.0019155288752838793,
+      "control_median": 0.0006860217093200942,
+      "control_p95": 0.008452682740918888,
+      "p_value_ge": 0.2706270627062706,
+      "frac_controls_below_1e-8": 0.012114537444933921
+    },
+    "mendez2025_loc:E_joint_planet_orbit_uncorrected_w1": {
+      "wow": 0.02827752628703537,
+      "control_median": 0.0036430019886065377,
+      "control_p95": 0.03637280541363949,
+      "p_value_ge": 0.09350935093509351,
+      "frac_controls_below_1e-8": 0.02643171806167401
+    },
+    "mendez2025_loc:max_joint_planet_orbit_uncorrected_w1": {
+      "wow": 0.0147062675921252,
+      "control_median": 0.0025962513731656567,
+      "control_p95": 0.027539090825741977,
+      "p_value_ge": 0.1485148514851485,
+      "frac_controls_below_1e-8": 0.02643171806167401
+    },
+    "mendez2025_loc:E_joint_planet_orbit_uncorrected_w1__software_zero_point": {
+      "wow": 0.02137409519929617,
+      "control_median": 0.0002825150219633461,
+      "control_p95": 0.02112061716043763,
+      "p_value_ge": 0.050605060506050605,
+      "frac_controls_below_1e-8": 0.08370044052863436
+    },
+    "mendez2025_loc:max_joint_planet_orbit_uncorrected_w1__software_zero_point": {
+      "wow": 0.014608309353862186,
+      "control_median": 0.00021785076313058505,
+      "control_p95": 0.017498894779220054,
+      "p_value_ge": 0.05720572057205721,
+      "frac_controls_below_1e-8": 0.08590308370044053
+    },
+    "mendez2025_loc:E_joint_planet_orbit_uncorrected_w1__ehman1997": {
+      "wow": 0.050727360293693666,
+      "control_median": 0.03738892829367111,
+      "control_p95": 0.10476591542655646,
+      "p_value_ge": 0.36083608360836084,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "mendez2025_loc:max_joint_planet_orbit_uncorrected_w1__ehman1997": {
+      "wow": 0.03114101339683377,
+      "control_median": 0.01592017225153544,
+      "control_p95": 0.0489050321964987,
+      "p_value_ge": 0.16831683168316833,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "mendez2025_loc:E_joint_planet_orbit_uncorrected_w1__kraus1994": {
+      "wow": 0.0697894652676088,
+      "control_median": 0.04314205570508775,
+      "control_p95": 0.11349578832666049,
+      "p_value_ge": 0.24752475247524752,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "mendez2025_loc:max_joint_planet_orbit_uncorrected_w1__kraus1994": {
+      "wow": 0.03114101340070689,
+      "control_median": 0.01726663749801291,
+      "control_p95": 0.05191803508658652,
+      "p_value_ge": 0.1936193619361936,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "mendez2025_loc:E_ell_w10": {
+      "wow": 6.391823191180594,
+      "control_median": 3.8493169622228063,
+      "control_p95": 8.644998385536043,
+      "p_value_ge": 0.1408140814081408,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "mendez2025_loc:E_joint_barycentre_corrected_w10": {
+      "wow": 0.01137391509429226,
+      "control_median": 9.270778310971057e-05,
+      "control_p95": 0.018853646563425957,
+      "p_value_ge": 0.0858085808580858,
+      "frac_controls_below_1e-8": 0.1299559471365639
+    },
+    "mendez2025_loc:max_joint_barycentre_corrected_w10": {
+      "wow": 0.01038983736330191,
+      "control_median": 6.866432598184807e-05,
+      "control_p95": 0.0171552535611196,
+      "p_value_ge": 0.0891089108910891,
+      "frac_controls_below_1e-8": 0.13325991189427314
+    },
+    "mendez2025_loc:E_joint_barycentre_corrected_w10__software_zero_point": {
+      "wow": 0.0013766743294600973,
+      "control_median": 2.1473378398018763e-06,
+      "control_p95": 0.00512637350755206,
+      "p_value_ge": 0.10671067106710672,
+      "frac_controls_below_1e-8": 0.28634361233480177
+    },
+    "mendez2025_loc:max_joint_barycentre_corrected_w10__software_zero_point": {
+      "wow": 0.0012068840767547684,
+      "control_median": 2.0561022042313887e-06,
+      "control_p95": 0.005001863496965042,
+      "p_value_ge": 0.10561056105610561,
+      "frac_controls_below_1e-8": 0.2907488986784141
+    },
+    "mendez2025_loc:E_joint_barycentre_corrected_w10__ehman1997": {
+      "wow": 0.004570007174740969,
+      "control_median": 0.00921029156024361,
+      "control_p95": 0.08098191673541212,
+      "p_value_ge": 0.6303630363036303,
+      "frac_controls_below_1e-8": 0.006607929515418502
+    },
+    "mendez2025_loc:max_joint_barycentre_corrected_w10__ehman1997": {
+      "wow": 0.003393396220900377,
+      "control_median": 0.0059244715430444295,
+      "control_p95": 0.0694944396913599,
+      "p_value_ge": 0.6006600660066007,
+      "frac_controls_below_1e-8": 0.006607929515418502
+    },
+    "mendez2025_loc:E_joint_barycentre_corrected_w10__kraus1994": {
+      "wow": 0.025698685008487102,
+      "control_median": 0.011469667219695591,
+      "control_p95": 0.10434366546837816,
+      "p_value_ge": 0.31133113311331134,
+      "frac_controls_below_1e-8": 0.005506607929515419
+    },
+    "mendez2025_loc:max_joint_barycentre_corrected_w10__kraus1994": {
+      "wow": 0.015220887081092267,
+      "control_median": 0.007292082937208198,
+      "control_p95": 0.08280029211399834,
+      "p_value_ge": 0.33443344334433445,
+      "frac_controls_below_1e-8": 0.005506607929515419
+    },
+    "mendez2025_loc:E_joint_planet_orbit_uncorrected_w10": {
+      "wow": 0.26820843533014244,
+      "control_median": 0.03905992894404959,
+      "control_p95": 0.362814693493125,
+      "p_value_ge": 0.10671067106710672,
+      "frac_controls_below_1e-8": 0.019823788546255508
+    },
+    "mendez2025_loc:max_joint_planet_orbit_uncorrected_w10": {
+      "wow": 0.1353975997298542,
+      "control_median": 0.028083054686020105,
+      "control_p95": 0.27646895450856157,
+      "p_value_ge": 0.1782178217821782,
+      "frac_controls_below_1e-8": 0.019823788546255508
+    },
+    "mendez2025_loc:E_joint_planet_orbit_uncorrected_w10__software_zero_point": {
+      "wow": 0.21311331004307751,
+      "control_median": 0.0027333416230897987,
+      "control_p95": 0.1849299357371881,
+      "p_value_ge": 0.0429042904290429,
+      "frac_controls_below_1e-8": 0.05506607929515418
+    },
+    "mendez2025_loc:max_joint_planet_orbit_uncorrected_w10__software_zero_point": {
+      "wow": 0.1344957182530287,
+      "control_median": 0.0023293191276043098,
+      "control_p95": 0.15577379413632625,
+      "p_value_ge": 0.06490649064906491,
+      "frac_controls_below_1e-8": 0.05726872246696035
+    },
+    "mendez2025_loc:E_joint_planet_orbit_uncorrected_w10__ehman1997": {
+      "wow": 0.44519119574421984,
+      "control_median": 0.38470197826664077,
+      "control_p95": 1.0570761478906898,
+      "p_value_ge": 0.4389438943894389,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "mendez2025_loc:max_joint_planet_orbit_uncorrected_w10__ehman1997": {
+      "wow": 0.23901895899472492,
+      "control_median": 0.17044394669263352,
+      "control_p95": 0.456000825109702,
+      "p_value_ge": 0.2948294829482948,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "mendez2025_loc:E_joint_planet_orbit_uncorrected_w10__kraus1994": {
+      "wow": 0.6207512414224088,
+      "control_median": 0.42379530315956554,
+      "control_p95": 1.1341696188868018,
+      "p_value_ge": 0.3201320132013201,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "mendez2025_loc:max_joint_planet_orbit_uncorrected_w10__kraus1994": {
+      "wow": 0.23901895902445255,
+      "control_median": 0.18034313961733395,
+      "control_p95": 0.4754598566933019,
+      "p_value_ge": 0.3465346534653465,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "mendez2025_loc:E_rv_barycentre_corrected": {
+      "wow": 0.711913330289784,
+      "control_median": 0.48268883864557927,
+      "control_p95": 1.3117548431752424,
+      "p_value_ge": 0.2585258525852585,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "mendez2025_loc:E_rv_barycentre_corrected__software_zero_point": {
+      "wow": 0.23041958199626555,
+      "control_median": 0.20762900945311982,
+      "control_p95": 0.6904581935286098,
+      "p_value_ge": 0.44004400440044006,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "mendez2025_loc:E_rv_barycentre_corrected__ehman1997": {
+      "wow": 2.100437957733696,
+      "control_median": 2.1995009702572776,
+      "control_p95": 3.602411432013069,
+      "p_value_ge": 0.5401540154015402,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "mendez2025_loc:E_rv_barycentre_corrected__kraus1994": {
+      "wow": 2.4466572272475977,
+      "control_median": 2.5685186999527385,
+      "control_p95": 4.167942374637609,
+      "p_value_ge": 0.5511551155115512,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "mendez2025_loc:E_rv_planet_orbit_uncorrected": {
+      "wow": 14.970323942899736,
+      "control_median": 12.503771357899959,
+      "control_p95": 20.38244461393116,
+      "p_value_ge": 0.2684268426842684,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "mendez2025_loc:E_rv_planet_orbit_uncorrected__software_zero_point": {
+      "wow": 9.830576517547826,
+      "control_median": 6.14112710758903,
+      "control_p95": 11.8478062739632,
+      "p_value_ge": 0.11661166116611661,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "mendez2025_loc:E_rv_planet_orbit_uncorrected__ehman1997": {
+      "wow": 38.88555260011135,
+      "control_median": 43.771756972305155,
+      "control_p95": 59.93453264002643,
+      "p_value_ge": 0.7095709570957096,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "mendez2025_loc:E_rv_planet_orbit_uncorrected__kraus1994": {
+      "wow": 40.33609260203032,
+      "control_median": 48.22240614263662,
+      "control_p95": 66.80934586027946,
+      "p_value_ge": 0.7953795379537953,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "mendez2025_loc:E_rv_barycentre_corrected__nofloor": {
+      "wow": 0.711913330289784,
+      "control_median": 0.4823303365195865,
+      "control_p95": 1.3117548431752468,
+      "p_value_ge": 0.2585258525852585,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "mendez2025_loc:E_joint_barycentre_corrected_w1__nofloor": {
+      "wow": 0.0010326599258646308,
+      "control_median": 8.7598392856183e-06,
+      "control_p95": 0.0019306830333377328,
+      "p_value_ge": 0.09790979097909791,
+      "frac_controls_below_1e-8": 0.1751101321585903
+    },
+    "mendez2025_loc:max_joint_barycentre_corrected_w1__nofloor": {
+      "wow": 0.0009648661335484966,
+      "control_median": 7.6136716792357055e-06,
+      "control_p95": 0.0016500776702674182,
+      "p_value_ge": 0.09130913091309131,
+      "frac_controls_below_1e-8": 0.1817180616740088
+    },
+    "mendez2025_loc:E_joint_barycentre_corrected_w10__nofloor": {
+      "wow": 0.01137391509429226,
+      "control_median": 9.150280664102682e-05,
+      "control_p95": 0.018853646563425957,
+      "p_value_ge": 0.0858085808580858,
+      "frac_controls_below_1e-8": 0.1299559471365639
+    },
+    "mendez2025_loc:max_joint_barycentre_corrected_w10__nofloor": {
+      "wow": 0.01038983736330191,
+      "control_median": 6.752568955685733e-05,
+      "control_p95": 0.0171552535611196,
+      "p_value_ge": 0.0891089108910891,
+      "frac_controls_below_1e-8": 0.1343612334801762
+    },
+    "mendez2025_loc:n_eff_rv_single": {
+      "wow": 102.35338397066892,
+      "control_median": 98.53930688732812,
+      "control_p95": 138.81523467417196,
+      "p_value_ge": 0.429042904290429,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "mendez2025_loc:n_eff_rv_systemic": {
+      "wow": 0.6326014798212204,
+      "control_median": 0.5706281080850024,
+      "control_p95": 2.1499111089060166,
+      "p_value_ge": 0.4730473047304731,
+      "frac_controls_below_1e-8": 0.03303964757709251
+    },
+    "mendez2025_loc:n_eff_rv_rv_variable": {
+      "wow": 1.5375372266291571,
+      "control_median": 0.701029992240531,
+      "control_p95": 2.351126341501828,
+      "p_value_ge": 0.1705170517051705,
+      "frac_controls_below_1e-8": 0.030837004405286344
+    },
+    "mendez2025_loc:E_rv_barycentre_corrected__rvclean": {
+      "wow": 0.711913330289784,
+      "control_median": 0.4778866440186633,
+      "control_p95": 1.311754834497659,
+      "p_value_ge": 0.25192519251925194,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "mendez2025_loc:E_joint_barycentre_corrected_w1__rvclean": {
+      "wow": 0.0010326599258646308,
+      "control_median": 8.7598392856183e-06,
+      "control_p95": 0.0019087223498705274,
+      "p_value_ge": 0.0968096809680968,
+      "frac_controls_below_1e-8": 0.1762114537444934
+    },
+    "mendez2025_loc:max_joint_barycentre_corrected_w1__rvclean": {
+      "wow": 0.0009648661335484966,
+      "control_median": 7.6136716792357055e-06,
+      "control_p95": 0.001594657428236233,
+      "p_value_ge": 0.09020902090209021,
+      "frac_controls_below_1e-8": 0.1828193832599119
+    },
+    "mendez2025_loc:E_joint_barycentre_corrected_w1__plx_none": {
+      "wow": 0.001278315161140305,
+      "control_median": 7.078914319535911e-06,
+      "control_p95": 0.0014841466549874204,
+      "p_value_ge": 0.05720572057205721,
+      "frac_controls_below_1e-8": 0.1905286343612335
+    },
+    "mendez2025_loc:max_joint_barycentre_corrected_w1__plx_none": {
+      "wow": 0.0010491134289622136,
+      "control_median": 6.087502146222796e-06,
+      "control_p95": 0.0012723382332254349,
+      "p_value_ge": 0.0627062706270627,
+      "frac_controls_below_1e-8": 0.19823788546255505
+    },
+    "mendez2025_loc:E_joint_barycentre_corrected_w1__plx_dr4_bias_syst": {
+      "wow": 0.0009066376261620381,
+      "control_median": 3.1043231605327426e-05,
+      "control_p95": 0.002020515250765751,
+      "p_value_ge": 0.1188118811881188,
+      "frac_controls_below_1e-8": 0.11784140969162996
+    },
+    "mendez2025_loc:max_joint_barycentre_corrected_w1__plx_dr4_bias_syst": {
+      "wow": 0.0007593749223516879,
+      "control_median": 2.4933456774987602e-05,
+      "control_p95": 0.0016105907913922474,
+      "p_value_ge": 0.12101210121012101,
+      "frac_controls_below_1e-8": 0.12004405286343613
+    },
+    "mendez2025_loc:E_joint_barycentre_corrected_w1__plx_cm_p20": {
+      "wow": 0.0007430444937035534,
+      "control_median": 1.0340013925148919e-05,
+      "control_p95": 0.0022109687143754167,
+      "p_value_ge": 0.1276127612761276,
+      "frac_controls_below_1e-8": 0.16519823788546256
+    },
+    "mendez2025_loc:max_joint_barycentre_corrected_w1__plx_cm_p20": {
+      "wow": 0.0007027717661436842,
+      "control_median": 8.41010302055299e-06,
+      "control_p95": 0.001977618741818109,
+      "p_value_ge": 0.11331133113311331,
+      "frac_controls_below_1e-8": 0.17180616740088106
+    },
+    "mendez2025_loc:E_joint_barycentre_corrected_w1__plx_cm_m20": {
+      "wow": 0.0012342144856307222,
+      "control_median": 7.682806241386565e-06,
+      "control_p95": 0.0016029463965522804,
+      "p_value_ge": 0.07150715071507151,
+      "frac_controls_below_1e-8": 0.1817180616740088
+    },
+    "mendez2025_loc:max_joint_barycentre_corrected_w1__plx_cm_m20": {
+      "wow": 0.0011144318253530384,
+      "control_median": 6.025158264016463e-06,
+      "control_p95": 0.0014713255805719255,
+      "p_value_ge": 0.07150715071507151,
+      "frac_controls_below_1e-8": 0.18722466960352424
+    },
+    "mendez2025_loc:E_joint_barycentre_corrected_w1__altev": {
+      "wow": 0.0006091139504962554,
+      "control_median": 1.0762204431156207e-05,
+      "control_p95": 0.001789603656981579,
+      "p_value_ge": 0.1331133113311331,
+      "frac_controls_below_1e-8": 0.17290748898678415
+    },
+    "mendez2025_loc:max_joint_barycentre_corrected_w1__altev": {
+      "wow": 0.0005413201582213947,
+      "control_median": 8.240371929777259e-06,
+      "control_p95": 0.0015796470871853984,
+      "p_value_ge": 0.13091309130913092,
+      "frac_controls_below_1e-8": 0.17841409691629956
+    },
+    "mendez2025_loc:E_joint_barycentre_corrected_w1__indep": {
+      "wow": 0.001032659925864631,
+      "control_median": 8.86104728146955e-06,
+      "control_p95": 0.001930683018604805,
+      "p_value_ge": 0.09790979097909791,
+      "frac_controls_below_1e-8": 0.17400881057268722
+    },
+    "mendez2025_loc:max_joint_barycentre_corrected_w1__indep": {
+      "wow": 0.0009648661335484955,
+      "control_median": 7.70549312163259e-06,
+      "control_p95": 0.0016500776702674184,
+      "p_value_ge": 0.09130913091309131,
+      "frac_controls_below_1e-8": 0.18061674008810572
+    },
+    "mendez2025_loc:E_joint_barycentre_corrected_w10__rvclean": {
+      "wow": 0.01137391509429226,
+      "control_median": 9.150280664102682e-05,
+      "control_p95": 0.018540308979562253,
+      "p_value_ge": 0.0847084708470847,
+      "frac_controls_below_1e-8": 0.13105726872246695
+    },
+    "mendez2025_loc:max_joint_barycentre_corrected_w10__rvclean": {
+      "wow": 0.01038983736330191,
+      "control_median": 6.752568955685733e-05,
+      "control_p95": 0.016913025434545533,
+      "p_value_ge": 0.08800880088008801,
+      "frac_controls_below_1e-8": 0.1343612334801762
+    },
+    "mendez2025_loc:E_joint_barycentre_corrected_w10__plx_none": {
+      "wow": 0.01295098290416713,
+      "control_median": 6.330424412773913e-05,
+      "control_p95": 0.014290470274664329,
+      "p_value_ge": 0.05720572057205721,
+      "frac_controls_below_1e-8": 0.14537444933920704
+    },
+    "mendez2025_loc:max_joint_barycentre_corrected_w10__plx_none": {
+      "wow": 0.009914363019360712,
+      "control_median": 5.1253160979190365e-05,
+      "control_p95": 0.013323538110396728,
+      "p_value_ge": 0.0704070407040704,
+      "frac_controls_below_1e-8": 0.14757709251101322
+    },
+    "mendez2025_loc:E_joint_barycentre_corrected_w10__plx_dr4_bias_syst": {
+      "wow": 0.009792191763312391,
+      "control_median": 0.0002997723861976476,
+      "control_p95": 0.018969546865066647,
+      "p_value_ge": 0.10671067106710672,
+      "frac_controls_below_1e-8": 0.08920704845814978
+    },
+    "mendez2025_loc:max_joint_barycentre_corrected_w10__plx_dr4_bias_syst": {
+      "wow": 0.007933501351582143,
+      "control_median": 0.0002346817893904905,
+      "control_p95": 0.016302421932793465,
+      "p_value_ge": 0.1078107810781078,
+      "frac_controls_below_1e-8": 0.09251101321585903
+    },
+    "mendez2025_loc:E_joint_barycentre_corrected_w10__plx_cm_p20": {
+      "wow": 0.008603302107776042,
+      "control_median": 0.00010788647534101086,
+      "control_p95": 0.023007008975093612,
+      "p_value_ge": 0.11991199119911991,
+      "frac_controls_below_1e-8": 0.1211453744493392
+    },
+    "mendez2025_loc:max_joint_barycentre_corrected_w10__plx_cm_p20": {
+      "wow": 0.008040483734951713,
+      "control_median": 8.20419494985329e-05,
+      "control_p95": 0.019955936282348794,
+      "p_value_ge": 0.11001100110011001,
+      "frac_controls_below_1e-8": 0.1222466960352423
+    },
+    "mendez2025_loc:E_joint_barycentre_corrected_w10__plx_cm_m20": {
+      "wow": 0.013006609309770467,
+      "control_median": 8.840229583711469e-05,
+      "control_p95": 0.014961914687816338,
+      "p_value_ge": 0.06490649064906491,
+      "frac_controls_below_1e-8": 0.13986784140969163
+    },
+    "mendez2025_loc:max_joint_barycentre_corrected_w10__plx_cm_m20": {
+      "wow": 0.011309177471193924,
+      "control_median": 7.531667062115681e-05,
+      "control_p95": 0.014381212603736154,
+      "p_value_ge": 0.0627062706270627,
+      "frac_controls_below_1e-8": 0.14317180616740088
+    },
+    "mendez2025_loc:E_joint_barycentre_corrected_w10__altev": {
+      "wow": 0.0056406307485232865,
+      "control_median": 0.00010765292762028345,
+      "control_p95": 0.017827602557623584,
+      "p_value_ge": 0.14521452145214522,
+      "frac_controls_below_1e-8": 0.1222466960352423
+    },
+    "mendez2025_loc:max_joint_barycentre_corrected_w10__altev": {
+      "wow": 0.004656553017876309,
+      "control_median": 9.077128166285335e-05,
+      "control_p95": 0.015937061543863037,
+      "p_value_ge": 0.15071507150715072,
+      "frac_controls_below_1e-8": 0.1277533039647577
+    },
+    "mendez2025_loc:E_joint_barycentre_corrected_w10__indep": {
+      "wow": 0.011373915094292267,
+      "control_median": 9.270777256574112e-05,
+      "control_p95": 0.018853638317934344,
+      "p_value_ge": 0.0858085808580858,
+      "frac_controls_below_1e-8": 0.1299559471365639
+    },
+    "mendez2025_loc:max_joint_barycentre_corrected_w10__indep": {
+      "wow": 0.010389837363301915,
+      "control_median": 6.866432328763227e-05,
+      "control_p95": 0.0171552535611196,
+      "p_value_ge": 0.0891089108910891,
+      "frac_controls_below_1e-8": 0.13325991189427314
+    },
+    "beam:n_eff": {
+      "wow": 12405.934154881397,
+      "control_median": 10671.743716441591,
+      "control_p95": 18011.320951893664,
+      "p_value_ge": 0.33223322332233224,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam:n_eff_with_rv": {
+      "wow": 532.1339119027664,
+      "control_median": 532.2392011151661,
+      "control_p95": 749.39748168432,
+      "p_value_ge": 0.5016501650165016,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam:E_ell_w1": {
+      "wow": 3.083874424833855,
+      "control_median": 2.3417058164974347,
+      "control_p95": 4.635528898146446,
+      "p_value_ge": 0.2508250825082508,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam:E_joint_barycentre_corrected_w1": {
+      "wow": 0.0020239224544201955,
+      "control_median": 0.0008595490699606337,
+      "control_p95": 0.007602212591864539,
+      "p_value_ge": 0.297029702970297,
+      "frac_controls_below_1e-8": 0.016519823788546256
+    },
+    "beam:max_joint_barycentre_corrected_w1": {
+      "wow": 0.0012984690519829332,
+      "control_median": 0.00045978924240867283,
+      "control_p95": 0.005238395529578243,
+      "p_value_ge": 0.27722772277227725,
+      "frac_controls_below_1e-8": 0.016519823788546256
+    },
+    "beam:E_joint_barycentre_corrected_w1__software_zero_point": {
+      "wow": 0.0003663495891440859,
+      "control_median": 0.00013637152358719843,
+      "control_p95": 0.0027756748361262556,
+      "p_value_ge": 0.3234323432343234,
+      "frac_controls_below_1e-8": 0.08590308370044053
+    },
+    "beam:max_joint_barycentre_corrected_w1__software_zero_point": {
+      "wow": 0.00021757520444138257,
+      "control_median": 8.569059126928597e-05,
+      "control_p95": 0.002174424035009301,
+      "p_value_ge": 0.35203520352035206,
+      "frac_controls_below_1e-8": 0.0881057268722467
+    },
+    "beam:E_joint_barycentre_corrected_w1__ehman1997": {
+      "wow": 0.014251838976668199,
+      "control_median": 0.010222841268513005,
+      "control_p95": 0.03276135330191797,
+      "p_value_ge": 0.33003300330033003,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam:max_joint_barycentre_corrected_w1__ehman1997": {
+      "wow": 0.0023662746833404227,
+      "control_median": 0.003272555584824875,
+      "control_p95": 0.017220853863005474,
+      "p_value_ge": 0.6457645764576457,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam:E_joint_barycentre_corrected_w1__kraus1994": {
+      "wow": 0.013795712847162262,
+      "control_median": 0.012247841910016873,
+      "control_p95": 0.039087733575038565,
+      "p_value_ge": 0.44554455445544555,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam:max_joint_barycentre_corrected_w1__kraus1994": {
+      "wow": 0.007442077380123682,
+      "control_median": 0.0038043203740245855,
+      "control_p95": 0.019286443148756563,
+      "p_value_ge": 0.24422442244224424,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam:E_joint_planet_orbit_uncorrected_w1": {
+      "wow": 0.08760116369079492,
+      "control_median": 0.046078118441310406,
+      "control_p95": 0.1147007015447172,
+      "p_value_ge": 0.15291529152915292,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam:max_joint_planet_orbit_uncorrected_w1": {
+      "wow": 0.03592477730228144,
+      "control_median": 0.015782187653079233,
+      "control_p95": 0.045373719226627224,
+      "p_value_ge": 0.09790979097909791,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam:E_joint_planet_orbit_uncorrected_w1__software_zero_point": {
+      "wow": 0.05087904237197638,
+      "control_median": 0.012650296825717531,
+      "control_p95": 0.06383466876289873,
+      "p_value_ge": 0.1034103410341034,
+      "frac_controls_below_1e-8": 0.005506607929515419
+    },
+    "beam:max_joint_planet_orbit_uncorrected_w1__software_zero_point": {
+      "wow": 0.03568548287407404,
+      "control_median": 0.006712308105136627,
+      "control_p95": 0.03454225950530102,
+      "p_value_ge": 0.04950495049504951,
+      "frac_controls_below_1e-8": 0.005506607929515419
+    },
+    "beam:E_joint_planet_orbit_uncorrected_w1__ehman1997": {
+      "wow": 0.23248187115965083,
+      "control_median": 0.23303755454950698,
+      "control_p95": 0.434590284402307,
+      "p_value_ge": 0.5016501650165016,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam:max_joint_planet_orbit_uncorrected_w1__ehman1997": {
+      "wow": 0.031141486220010506,
+      "control_median": 0.03438057499471878,
+      "control_p95": 0.0814311782715255,
+      "p_value_ge": 0.6061606160616062,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam:E_joint_planet_orbit_uncorrected_w1__kraus1994": {
+      "wow": 0.26787959041233567,
+      "control_median": 0.2581707133081703,
+      "control_p95": 0.4834852466311974,
+      "p_value_ge": 0.48184818481848185,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam:max_joint_planet_orbit_uncorrected_w1__kraus1994": {
+      "wow": 0.031141486223883685,
+      "control_median": 0.03490377712700658,
+      "control_p95": 0.08433560013512509,
+      "p_value_ge": 0.6259625962596259,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam:E_ell_w10": {
+      "wow": 31.555880549944078,
+      "control_median": 22.9930416874941,
+      "control_p95": 46.857737094969714,
+      "p_value_ge": 0.22552255225522552,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam:E_joint_barycentre_corrected_w10": {
+      "wow": 0.022165916169445285,
+      "control_median": 0.009159339409432869,
+      "control_p95": 0.07496505984858923,
+      "p_value_ge": 0.27282728272827284,
+      "frac_controls_below_1e-8": 0.00881057268722467
+    },
+    "beam:max_joint_barycentre_corrected_w10": {
+      "wow": 0.013982128507058232,
+      "control_median": 0.004962318591475157,
+      "control_p95": 0.048196746389353916,
+      "p_value_ge": 0.2662266226622662,
+      "frac_controls_below_1e-8": 0.00881057268722467
+    },
+    "beam:E_joint_barycentre_corrected_w10__software_zero_point": {
+      "wow": 0.004640533292889924,
+      "control_median": 0.0012682902068727813,
+      "control_p95": 0.028665432209846308,
+      "p_value_ge": 0.2794279427942794,
+      "frac_controls_below_1e-8": 0.051762114537444934
+    },
+    "beam:max_joint_barycentre_corrected_w10__software_zero_point": {
+      "wow": 0.0025999979974998333,
+      "control_median": 0.0008637417187243751,
+      "control_p95": 0.02118494492959618,
+      "p_value_ge": 0.30803080308030806,
+      "frac_controls_below_1e-8": 0.05286343612334802
+    },
+    "beam:E_joint_barycentre_corrected_w10__ehman1997": {
+      "wow": 0.1366768974102189,
+      "control_median": 0.10251324629938072,
+      "control_p95": 0.32795673498978006,
+      "p_value_ge": 0.3619361936193619,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam:max_joint_barycentre_corrected_w10__ehman1997": {
+      "wow": 0.02795347360451327,
+      "control_median": 0.03325020506024283,
+      "control_p95": 0.16948330639951334,
+      "p_value_ge": 0.5852585258525853,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam:E_joint_barycentre_corrected_w10__kraus1994": {
+      "wow": 0.14990758298673898,
+      "control_median": 0.12159546241975117,
+      "control_p95": 0.3950144389938799,
+      "p_value_ge": 0.4004400440044004,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam:max_joint_barycentre_corrected_w10__kraus1994": {
+      "wow": 0.05913511454366685,
+      "control_median": 0.040148426874233964,
+      "control_p95": 0.19720008548793028,
+      "p_value_ge": 0.33223322332233224,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam:E_joint_planet_orbit_uncorrected_w10": {
+      "wow": 0.8184390943002464,
+      "control_median": 0.4597536956949017,
+      "control_p95": 1.1315332161139597,
+      "p_value_ge": 0.18041804180418042,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam:max_joint_planet_orbit_uncorrected_w10": {
+      "wow": 0.3307520815249589,
+      "control_median": 0.16546191689330603,
+      "control_p95": 0.420507145070005,
+      "p_value_ge": 0.1353135313531353,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam:E_joint_planet_orbit_uncorrected_w10__software_zero_point": {
+      "wow": 0.5016898343053023,
+      "control_median": 0.13497440128582766,
+      "control_p95": 0.6296345458318495,
+      "p_value_ge": 0.09460946094609461,
+      "frac_controls_below_1e-8": 0.004405286343612335
+    },
+    "beam:max_joint_planet_orbit_uncorrected_w10__software_zero_point": {
+      "wow": 0.32854894663671846,
+      "control_median": 0.06921087512666918,
+      "control_p95": 0.3424956930800683,
+      "p_value_ge": 0.056105610561056105,
+      "frac_controls_below_1e-8": 0.004405286343612335
+    },
+    "beam:E_joint_planet_orbit_uncorrected_w10__ehman1997": {
+      "wow": 3.0084334021916432,
+      "control_median": 2.3335352347023828,
+      "control_p95": 4.254490620455643,
+      "p_value_ge": 0.2992299229922992,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam:max_joint_planet_orbit_uncorrected_w10__ehman1997": {
+      "wow": 0.7228745746413611,
+      "control_median": 0.33719998207465124,
+      "control_p95": 0.6984117749659614,
+      "p_value_ge": 0.04400440044004401,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam:E_joint_planet_orbit_uncorrected_w10__kraus1994": {
+      "wow": 3.551565338105511,
+      "control_median": 2.5561925507382597,
+      "control_p95": 4.750362242454074,
+      "p_value_ge": 0.23982398239823982,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam:max_joint_planet_orbit_uncorrected_w10__kraus1994": {
+      "wow": 0.8344795450193911,
+      "control_median": 0.3504567924314636,
+      "control_p95": 0.7209012007544674,
+      "p_value_ge": 0.0319031903190319,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam:E_rv_barycentre_corrected": {
+      "wow": 2.628205228901191,
+      "control_median": 2.8423677572936192,
+      "control_p95": 6.0527244209773805,
+      "p_value_ge": 0.5632563256325632,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam:E_rv_barycentre_corrected__software_zero_point": {
+      "wow": 1.443989906857094,
+      "control_median": 1.3596911842115422,
+      "control_p95": 3.0710225703431213,
+      "p_value_ge": 0.45544554455445546,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam:E_rv_barycentre_corrected__ehman1997": {
+      "wow": 11.663021224397426,
+      "control_median": 11.865507184900023,
+      "control_p95": 17.347542605111222,
+      "p_value_ge": 0.5302530253025303,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam:E_rv_barycentre_corrected__kraus1994": {
+      "wow": 12.875834584915673,
+      "control_median": 13.795050956029382,
+      "control_p95": 18.69318046357881,
+      "p_value_ge": 0.6259625962596259,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam:E_rv_planet_orbit_uncorrected": {
+      "wow": 66.56219830570858,
+      "control_median": 68.10543176091296,
+      "control_p95": 118.47209144122664,
+      "p_value_ge": 0.5192519251925193,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam:E_rv_planet_orbit_uncorrected__software_zero_point": {
+      "wow": 40.386052379303784,
+      "control_median": 33.571102561997805,
+      "control_p95": 65.73109804193167,
+      "p_value_ge": 0.36083608360836084,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam:E_rv_planet_orbit_uncorrected__ehman1997": {
+      "wow": 220.22494229792977,
+      "control_median": 229.71884104974322,
+      "control_p95": 325.5725785636662,
+      "p_value_ge": 0.5797579757975797,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam:E_rv_planet_orbit_uncorrected__kraus1994": {
+      "wow": 238.2087973520329,
+      "control_median": 257.31726514453743,
+      "control_p95": 343.38547456430234,
+      "p_value_ge": 0.6644664466446645,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam:E_rv_barycentre_corrected__nofloor": {
+      "wow": 2.628205228901191,
+      "control_median": 2.841985777796506,
+      "control_p95": 6.029109043104448,
+      "p_value_ge": 0.5643564356435643,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam:E_joint_barycentre_corrected_w1__nofloor": {
+      "wow": 0.0020239224544201955,
+      "control_median": 0.0008595490699606337,
+      "control_p95": 0.007669043002935171,
+      "p_value_ge": 0.297029702970297,
+      "frac_controls_below_1e-8": 0.016519823788546256
+    },
+    "beam:max_joint_barycentre_corrected_w1__nofloor": {
+      "wow": 0.0012984690519829332,
+      "control_median": 0.00045978924240867283,
+      "control_p95": 0.0053298413499899165,
+      "p_value_ge": 0.27722772277227725,
+      "frac_controls_below_1e-8": 0.016519823788546256
+    },
+    "beam:E_joint_barycentre_corrected_w10__nofloor": {
+      "wow": 0.022165916169445285,
+      "control_median": 0.009159339409432869,
+      "control_p95": 0.07496505984858923,
+      "p_value_ge": 0.27282728272827284,
+      "frac_controls_below_1e-8": 0.00881057268722467
+    },
+    "beam:max_joint_barycentre_corrected_w10__nofloor": {
+      "wow": 0.013982128507058232,
+      "control_median": 0.004962318591475157,
+      "control_p95": 0.048196746389353916,
+      "p_value_ge": 0.26732673267326734,
+      "frac_controls_below_1e-8": 0.00881057268722467
+    },
+    "beam:n_eff_rv_single": {
+      "wow": 521.0875241287808,
+      "control_median": 523.3428443527526,
+      "control_p95": 738.7703575398414,
+      "p_value_ge": 0.5148514851485149,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam:n_eff_rv_systemic": {
+      "wow": 4.527609348539164,
+      "control_median": 3.8545756561477886,
+      "control_p95": 7.184914539253281,
+      "p_value_ge": 0.36303630363036304,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam:n_eff_rv_rv_variable": {
+      "wow": 6.518778425446396,
+      "control_median": 4.199697326456852,
+      "control_p95": 7.816375602854892,
+      "p_value_ge": 0.13641364136413642,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam:E_rv_barycentre_corrected__rvclean": {
+      "wow": 2.628205228901137,
+      "control_median": 2.8150792256405506,
+      "control_p95": 5.965453601600888,
+      "p_value_ge": 0.5566556655665567,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam:E_joint_barycentre_corrected_w1__rvclean": {
+      "wow": 0.0020239224544201955,
+      "control_median": 0.0008492564972661647,
+      "control_p95": 0.007602212591864539,
+      "p_value_ge": 0.2948294829482948,
+      "frac_controls_below_1e-8": 0.01762114537444934
+    },
+    "beam:max_joint_barycentre_corrected_w1__rvclean": {
+      "wow": 0.0012984690519829332,
+      "control_median": 0.00045683816910540664,
+      "control_p95": 0.005238395529578243,
+      "p_value_ge": 0.27502750275027504,
+      "frac_controls_below_1e-8": 0.01762114537444934
+    },
+    "beam:E_joint_barycentre_corrected_w1__plx_none": {
+      "wow": 0.0024612314509454797,
+      "control_median": 0.0006485950322565953,
+      "control_p95": 0.006577873320689634,
+      "p_value_ge": 0.22002200220022003,
+      "frac_controls_below_1e-8": 0.023127753303964757
+    },
+    "beam:max_joint_barycentre_corrected_w1__plx_none": {
+      "wow": 0.00141184488931869,
+      "control_median": 0.00040732941369664584,
+      "control_p95": 0.004901817047462056,
+      "p_value_ge": 0.23982398239823982,
+      "frac_controls_below_1e-8": 0.023127753303964757
+    },
+    "beam:E_joint_barycentre_corrected_w1__plx_dr4_bias_syst": {
+      "wow": 0.0018816347752210064,
+      "control_median": 0.00116191348774313,
+      "control_p95": 0.00654345271819558,
+      "p_value_ge": 0.35753575357535755,
+      "frac_controls_below_1e-8": 0.005506607929515419
+    },
+    "beam:max_joint_barycentre_corrected_w1__plx_dr4_bias_syst": {
+      "wow": 0.001021929158088799,
+      "control_median": 0.0005936695988940356,
+      "control_p95": 0.0040575497361584265,
+      "p_value_ge": 0.3311331133113311,
+      "frac_controls_below_1e-8": 0.00881057268722467
+    },
+    "beam:E_joint_barycentre_corrected_w1__plx_cm_p20": {
+      "wow": 0.0016067354285060598,
+      "control_median": 0.0008647173176429257,
+      "control_p95": 0.008317460311485364,
+      "p_value_ge": 0.37403740374037403,
+      "frac_controls_below_1e-8": 0.01762114537444934
+    },
+    "beam:max_joint_barycentre_corrected_w1__plx_cm_p20": {
+      "wow": 0.0009457554340610456,
+      "control_median": 0.0005389543052930135,
+      "control_p95": 0.005315443090189608,
+      "p_value_ge": 0.37513751375137516,
+      "frac_controls_below_1e-8": 0.01762114537444934
+    },
+    "beam:E_joint_barycentre_corrected_w1__plx_cm_m20": {
+      "wow": 0.002355123530568242,
+      "control_median": 0.0008131359620105836,
+      "control_p95": 0.007035778503494982,
+      "p_value_ge": 0.24752475247524752,
+      "frac_controls_below_1e-8": 0.02092511013215859
+    },
+    "beam:max_joint_barycentre_corrected_w1__plx_cm_m20": {
+      "wow": 0.0014997471519120709,
+      "control_median": 0.00048569545779665916,
+      "control_p95": 0.00462431203561331,
+      "p_value_ge": 0.2376237623762376,
+      "frac_controls_below_1e-8": 0.02092511013215859
+    },
+    "beam:E_joint_barycentre_corrected_w1__altev": {
+      "wow": 0.0014538790886710735,
+      "control_median": 0.0008354474302562979,
+      "control_p95": 0.0076810840170811485,
+      "p_value_ge": 0.37403740374037403,
+      "frac_controls_below_1e-8": 0.014317180616740088
+    },
+    "beam:max_joint_barycentre_corrected_w1__altev": {
+      "wow": 0.0007284818569390247,
+      "control_median": 0.00048231070749965756,
+      "control_p95": 0.0057320795018252985,
+      "p_value_ge": 0.4213421342134213,
+      "frac_controls_below_1e-8": 0.014317180616740088
+    },
+    "beam:E_joint_barycentre_corrected_w1__indep": {
+      "wow": 0.002023922454420197,
+      "control_median": 0.0008595490698801716,
+      "control_p95": 0.007601104275713009,
+      "p_value_ge": 0.297029702970297,
+      "frac_controls_below_1e-8": 0.016519823788546256
+    },
+    "beam:max_joint_barycentre_corrected_w1__indep": {
+      "wow": 0.0012984690519829316,
+      "control_median": 0.00045978924240867224,
+      "control_p95": 0.005238395529578253,
+      "p_value_ge": 0.27722772277227725,
+      "frac_controls_below_1e-8": 0.016519823788546256
+    },
+    "beam:E_joint_barycentre_corrected_w10__rvclean": {
+      "wow": 0.02216591616944527,
+      "control_median": 0.009017552643181275,
+      "control_p95": 0.07496505984858923,
+      "p_value_ge": 0.2706270627062706,
+      "frac_controls_below_1e-8": 0.009911894273127754
+    },
+    "beam:max_joint_barycentre_corrected_w10__rvclean": {
+      "wow": 0.013982128507058232,
+      "control_median": 0.0049120585104598154,
+      "control_p95": 0.048196746389353916,
+      "p_value_ge": 0.264026402640264,
+      "frac_controls_below_1e-8": 0.009911894273127754
+    },
+    "beam:E_joint_barycentre_corrected_w10__plx_none": {
+      "wow": 0.024764169220242944,
+      "control_median": 0.006519020369645072,
+      "control_p95": 0.07171567750762063,
+      "p_value_ge": 0.2156215621562156,
+      "frac_controls_below_1e-8": 0.01762114537444934
+    },
+    "beam:max_joint_barycentre_corrected_w10__plx_none": {
+      "wow": 0.013342258685584698,
+      "control_median": 0.0039216023614489165,
+      "control_p95": 0.048659354817489134,
+      "p_value_ge": 0.25412541254125415,
+      "frac_controls_below_1e-8": 0.01762114537444934
+    },
+    "beam:E_joint_barycentre_corrected_w10__plx_dr4_bias_syst": {
+      "wow": 0.019902297567916137,
+      "control_median": 0.011406515397493815,
+      "control_p95": 0.06828474866233208,
+      "p_value_ge": 0.3311331133113311,
+      "frac_controls_below_1e-8": 0.004405286343612335
+    },
+    "beam:max_joint_barycentre_corrected_w10__plx_dr4_bias_syst": {
+      "wow": 0.01067651316665931,
+      "control_median": 0.0060417782068180135,
+      "control_p95": 0.0407978153096549,
+      "p_value_ge": 0.32893289328932895,
+      "frac_controls_below_1e-8": 0.004405286343612335
+    },
+    "beam:E_joint_barycentre_corrected_w10__plx_cm_p20": {
+      "wow": 0.017951543421837253,
+      "control_median": 0.009891712286322593,
+      "control_p95": 0.08138175492503033,
+      "p_value_ge": 0.3432343234323432,
+      "frac_controls_below_1e-8": 0.00881057268722467
+    },
+    "beam:max_joint_barycentre_corrected_w10__plx_cm_p20": {
+      "wow": 0.010820484759280016,
+      "control_median": 0.005433449316611197,
+      "control_p95": 0.054071650460211416,
+      "p_value_ge": 0.34433443344334436,
+      "frac_controls_below_1e-8": 0.009911894273127754
+    },
+    "beam:E_joint_barycentre_corrected_w10__plx_cm_m20": {
+      "wow": 0.024923551455717213,
+      "control_median": 0.008021998442679501,
+      "control_p95": 0.06948492144355357,
+      "p_value_ge": 0.23102310231023102,
+      "frac_controls_below_1e-8": 0.013215859030837005
+    },
+    "beam:max_joint_barycentre_corrected_w10__plx_cm_m20": {
+      "wow": 0.015219330888651026,
+      "control_median": 0.004459921904305966,
+      "control_p95": 0.05164324775128258,
+      "p_value_ge": 0.2156215621562156,
+      "frac_controls_below_1e-8": 0.014317180616740088
+    },
+    "beam:E_joint_barycentre_corrected_w10__altev": {
+      "wow": 0.014449966481805212,
+      "control_median": 0.008402760678301702,
+      "control_p95": 0.06898551101996524,
+      "p_value_ge": 0.36853685368536854,
+      "frac_controls_below_1e-8": 0.007709251101321586
+    },
+    "beam:max_joint_barycentre_corrected_w10__altev": {
+      "wow": 0.0062665584088781884,
+      "control_median": 0.005026753478771209,
+      "control_p95": 0.0482794386005972,
+      "p_value_ge": 0.44224422442244227,
+      "frac_controls_below_1e-8": 0.007709251101321586
+    },
+    "beam:E_joint_barycentre_corrected_w10__indep": {
+      "wow": 0.022165916169445292,
+      "control_median": 0.009150399175184707,
+      "control_p95": 0.07421268505855408,
+      "p_value_ge": 0.27282728272827284,
+      "frac_controls_below_1e-8": 0.00881057268722467
+    },
+    "beam:max_joint_barycentre_corrected_w10__indep": {
+      "wow": 0.013982128507058239,
+      "control_median": 0.0049494148652143195,
+      "control_p95": 0.04819674638935392,
+      "p_value_ge": 0.2662266226622662,
+      "frac_controls_below_1e-8": 0.00881057268722467
+    },
+    "beam_gdec:n_eff": {
+      "wow": 10647.257331871922,
+      "control_median": 9152.121075400337,
+      "control_p95": 15418.633561979868,
+      "p_value_ge": 0.3278327832783278,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam_gdec:n_eff_with_rv": {
+      "wow": 451.86476951865865,
+      "control_median": 457.0756167983829,
+      "control_p95": 641.9968558672973,
+      "p_value_ge": 0.5236523652365237,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam_gdec:E_ell_w1": {
+      "wow": 2.6671726161570017,
+      "control_median": 2.004327134773102,
+      "control_p95": 3.9823152509645765,
+      "p_value_ge": 0.24092409240924093,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam_gdec:E_joint_barycentre_corrected_w1": {
+      "wow": 0.0016865891266692164,
+      "control_median": 0.0007438389345157821,
+      "control_p95": 0.006654716390690394,
+      "p_value_ge": 0.3047304730473047,
+      "frac_controls_below_1e-8": 0.013215859030837005
+    },
+    "beam_gdec:max_joint_barycentre_corrected_w1": {
+      "wow": 0.0010309794765196146,
+      "control_median": 0.00043010211003091783,
+      "control_p95": 0.004183872158963713,
+      "p_value_ge": 0.3047304730473047,
+      "frac_controls_below_1e-8": 0.013215859030837005
+    },
+    "beam_gdec:E_joint_barycentre_corrected_w1__software_zero_point": {
+      "wow": 0.00030162535018459494,
+      "control_median": 0.00013127521079610294,
+      "control_p95": 0.002362658801465497,
+      "p_value_ge": 0.35313531353135313,
+      "frac_controls_below_1e-8": 0.08149779735682819
+    },
+    "beam_gdec:max_joint_barycentre_corrected_w1__software_zero_point": {
+      "wow": 0.00019659243684688616,
+      "control_median": 8.125320358784602e-05,
+      "control_p95": 0.0018420420023963092,
+      "p_value_ge": 0.36083608360836084,
+      "frac_controls_below_1e-8": 0.08259911894273128
+    },
+    "beam_gdec:E_joint_barycentre_corrected_w1__ehman1997": {
+      "wow": 0.012173622190990913,
+      "control_median": 0.008477884008708877,
+      "control_p95": 0.027660291467496354,
+      "p_value_ge": 0.33773377337733773,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam_gdec:max_joint_barycentre_corrected_w1__ehman1997": {
+      "wow": 0.0021621860227118575,
+      "control_median": 0.0026568133425156713,
+      "control_p95": 0.014715192251628723,
+      "p_value_ge": 0.6083608360836084,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam_gdec:E_joint_barycentre_corrected_w1__kraus1994": {
+      "wow": 0.012568663077441885,
+      "control_median": 0.010394940918744737,
+      "control_p95": 0.03235540566786066,
+      "p_value_ge": 0.4081408140814081,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam_gdec:max_joint_barycentre_corrected_w1__kraus1994": {
+      "wow": 0.007113984678567103,
+      "control_median": 0.0031194791929095664,
+      "control_p95": 0.016664769410716197,
+      "p_value_ge": 0.19691969196919692,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam_gdec:E_joint_planet_orbit_uncorrected_w1": {
+      "wow": 0.09132130101942683,
+      "control_median": 0.03943773683523155,
+      "control_p95": 0.09848792246979052,
+      "p_value_ge": 0.0704070407040704,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam_gdec:max_joint_planet_orbit_uncorrected_w1": {
+      "wow": 0.03498672163203662,
+      "control_median": 0.013109410244443901,
+      "control_p95": 0.03841037792325891,
+      "p_value_ge": 0.06490649064906491,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam_gdec:E_joint_planet_orbit_uncorrected_w1__software_zero_point": {
+      "wow": 0.04736567448268021,
+      "control_median": 0.011734602369409227,
+      "control_p95": 0.05395983734831212,
+      "p_value_ge": 0.08030803080308031,
+      "frac_controls_below_1e-8": 0.004405286343612335
+    },
+    "beam_gdec:max_joint_planet_orbit_uncorrected_w1__software_zero_point": {
+      "wow": 0.034753675579242915,
+      "control_median": 0.005612056606191365,
+      "control_p95": 0.026978388542500755,
+      "p_value_ge": 0.030803080308030802,
+      "frac_controls_below_1e-8": 0.004405286343612335
+    },
+    "beam_gdec:E_joint_planet_orbit_uncorrected_w1__ehman1997": {
+      "wow": 0.21124572017097093,
+      "control_median": 0.20102639428201924,
+      "control_p95": 0.36831679934653844,
+      "p_value_ge": 0.46314631463146316,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam_gdec:max_joint_planet_orbit_uncorrected_w1__ehman1997": {
+      "wow": 0.029317730801147978,
+      "control_median": 0.028890599556250278,
+      "control_p95": 0.0700231019877549,
+      "p_value_ge": 0.48734873487348734,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam_gdec:E_joint_planet_orbit_uncorrected_w1__kraus1994": {
+      "wow": 0.23376176206672566,
+      "control_median": 0.21817610794718045,
+      "control_p95": 0.4020509021449969,
+      "p_value_ge": 0.45434543454345433,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam_gdec:max_joint_planet_orbit_uncorrected_w1__kraus1994": {
+      "wow": 0.02931773080389674,
+      "control_median": 0.02949201827381556,
+      "control_p95": 0.07220768230733829,
+      "p_value_ge": 0.5038503850385039,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam_gdec:E_ell_w10": {
+      "wow": 27.494512745398232,
+      "control_median": 19.800801743502014,
+      "control_p95": 40.02792976781716,
+      "p_value_ge": 0.21122112211221122,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam_gdec:E_joint_barycentre_corrected_w10": {
+      "wow": 0.018483232192559394,
+      "control_median": 0.008025617782310892,
+      "control_p95": 0.06517537740666816,
+      "p_value_ge": 0.28822882288228824,
+      "frac_controls_below_1e-8": 0.007709251101321586
+    },
+    "beam_gdec:max_joint_barycentre_corrected_w10": {
+      "wow": 0.011101756724061183,
+      "control_median": 0.004409260190677371,
+      "control_p95": 0.03835624336832049,
+      "p_value_ge": 0.2838283828382838,
+      "frac_controls_below_1e-8": 0.007709251101321586
+    },
+    "beam_gdec:E_joint_barycentre_corrected_w10__software_zero_point": {
+      "wow": 0.0037643074724497574,
+      "control_median": 0.0011992043365202515,
+      "control_p95": 0.024318973187869082,
+      "p_value_ge": 0.2992299229922992,
+      "frac_controls_below_1e-8": 0.048458149779735685
+    },
+    "beam_gdec:max_joint_barycentre_corrected_w10__software_zero_point": {
+      "wow": 0.0023492564028049613,
+      "control_median": 0.0007938577714760194,
+      "control_p95": 0.01771308252712047,
+      "p_value_ge": 0.31133113311331134,
+      "frac_controls_below_1e-8": 0.05286343612334802
+    },
+    "beam_gdec:E_joint_barycentre_corrected_w10__ehman1997": {
+      "wow": 0.11407312423237802,
+      "control_median": 0.08656744065837964,
+      "control_p95": 0.27373896271038345,
+      "p_value_ge": 0.38393839383938394,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam_gdec:max_joint_barycentre_corrected_w10__ehman1997": {
+      "wow": 0.01770858181052554,
+      "control_median": 0.02750231179352515,
+      "control_p95": 0.1429878764730142,
+      "p_value_ge": 0.6886688668866887,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam_gdec:E_joint_barycentre_corrected_w10__kraus1994": {
+      "wow": 0.13458336650732775,
+      "control_median": 0.10535272912900384,
+      "control_p95": 0.3264389749365513,
+      "p_value_ge": 0.3718371837183718,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam_gdec:max_joint_barycentre_corrected_w10__kraus1994": {
+      "wow": 0.05652807372744156,
+      "control_median": 0.033505956105361265,
+      "control_p95": 0.16928445310474063,
+      "p_value_ge": 0.27502750275027504,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam_gdec:E_joint_planet_orbit_uncorrected_w10": {
+      "wow": 0.8757677536931497,
+      "control_median": 0.3948594957407089,
+      "control_p95": 0.9531542764728634,
+      "p_value_ge": 0.0858085808580858,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam_gdec:max_joint_planet_orbit_uncorrected_w10": {
+      "wow": 0.32211559470949125,
+      "control_median": 0.1383534264545238,
+      "control_p95": 0.3753817018700158,
+      "p_value_ge": 0.08250825082508251,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam_gdec:E_joint_planet_orbit_uncorrected_w10__software_zero_point": {
+      "wow": 0.4631380389309331,
+      "control_median": 0.1173554272160038,
+      "control_p95": 0.5423923284975303,
+      "p_value_ge": 0.08360836083608361,
+      "frac_controls_below_1e-8": 0.003303964757709251
+    },
+    "beam_gdec:max_joint_planet_orbit_uncorrected_w10__software_zero_point": {
+      "wow": 0.31996998733650417,
+      "control_median": 0.06000793355404262,
+      "control_p95": 0.2659917152865061,
+      "p_value_ge": 0.039603960396039604,
+      "frac_controls_below_1e-8": 0.003303964757709251
+    },
+    "beam_gdec:E_joint_planet_orbit_uncorrected_w10__ehman1997": {
+      "wow": 2.789450853172095,
+      "control_median": 1.9948713867213714,
+      "control_p95": 3.6623073348118966,
+      "p_value_ge": 0.23432343234323433,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam_gdec:max_joint_planet_orbit_uncorrected_w10__ehman1997": {
+      "wow": 0.7152700908550721,
+      "control_median": 0.28498941075272843,
+      "control_p95": 0.5775507489908956,
+      "p_value_ge": 0.020902090209020903,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam_gdec:E_joint_planet_orbit_uncorrected_w10__kraus1994": {
+      "wow": 3.2073094612124624,
+      "control_median": 2.2094806481413123,
+      "control_p95": 4.081305025535546,
+      "p_value_ge": 0.18701870187018702,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam_gdec:max_joint_planet_orbit_uncorrected_w10__kraus1994": {
+      "wow": 0.8257010011437289,
+      "control_median": 0.291548756264009,
+      "control_p95": 0.6276391659618548,
+      "p_value_ge": 0.015401540154015401,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam_gdec:E_rv_barycentre_corrected": {
+      "wow": 2.205063530318742,
+      "control_median": 2.4349998763095115,
+      "control_p95": 5.105348095083774,
+      "p_value_ge": 0.583058305830583,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam_gdec:E_rv_barycentre_corrected__software_zero_point": {
+      "wow": 1.1740381408519645,
+      "control_median": 1.1700991210777139,
+      "control_p95": 2.639880833721836,
+      "p_value_ge": 0.49504950495049505,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam_gdec:E_rv_barycentre_corrected__ehman1997": {
+      "wow": 9.946932337897625,
+      "control_median": 10.1483985625935,
+      "control_p95": 14.820565671633705,
+      "p_value_ge": 0.5379537953795379,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam_gdec:E_rv_barycentre_corrected__kraus1994": {
+      "wow": 10.347203046367836,
+      "control_median": 11.758891299148427,
+      "control_p95": 15.989557998825868,
+      "p_value_ge": 0.7271727172717272,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam_gdec:E_rv_planet_orbit_uncorrected": {
+      "wow": 57.42471317102482,
+      "control_median": 58.2982816750713,
+      "control_p95": 101.47672640555923,
+      "p_value_ge": 0.5104510451045104,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam_gdec:E_rv_planet_orbit_uncorrected__software_zero_point": {
+      "wow": 33.625103808983056,
+      "control_median": 29.04048637475657,
+      "control_p95": 56.363345273069854,
+      "p_value_ge": 0.39383938393839385,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam_gdec:E_rv_planet_orbit_uncorrected__ehman1997": {
+      "wow": 186.3927223428584,
+      "control_median": 197.18111439086448,
+      "control_p95": 279.91004921241154,
+      "p_value_ge": 0.6061606160616062,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam_gdec:E_rv_planet_orbit_uncorrected__kraus1994": {
+      "wow": 201.2579834767651,
+      "control_median": 221.04705627695537,
+      "control_p95": 292.6900705054055,
+      "p_value_ge": 0.6853685368536854,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam_gdec:E_rv_barycentre_corrected__nofloor": {
+      "wow": 2.205063530318742,
+      "control_median": 2.431002731866095,
+      "control_p95": 5.1264697286444525,
+      "p_value_ge": 0.5808580858085809,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam_gdec:E_joint_barycentre_corrected_w1__nofloor": {
+      "wow": 0.0016865891266692164,
+      "control_median": 0.0007438389345157821,
+      "control_p95": 0.006770805192981278,
+      "p_value_ge": 0.3047304730473047,
+      "frac_controls_below_1e-8": 0.013215859030837005
+    },
+    "beam_gdec:max_joint_barycentre_corrected_w1__nofloor": {
+      "wow": 0.0010309794765196146,
+      "control_median": 0.00043010211003091783,
+      "control_p95": 0.004183872158963713,
+      "p_value_ge": 0.3047304730473047,
+      "frac_controls_below_1e-8": 0.013215859030837005
+    },
+    "beam_gdec:E_joint_barycentre_corrected_w10__nofloor": {
+      "wow": 0.018483232192559394,
+      "control_median": 0.008025617782310892,
+      "control_p95": 0.06517537740666816,
+      "p_value_ge": 0.28822882288228824,
+      "frac_controls_below_1e-8": 0.007709251101321586
+    },
+    "beam_gdec:max_joint_barycentre_corrected_w10__nofloor": {
+      "wow": 0.011101756724061183,
+      "control_median": 0.004409260190677371,
+      "control_p95": 0.03835624336832049,
+      "p_value_ge": 0.2838283828382838,
+      "frac_controls_below_1e-8": 0.007709251101321586
+    },
+    "beam_gdec:n_eff_rv_single": {
+      "wow": 442.7985793215894,
+      "control_median": 448.70403556424327,
+      "control_p95": 633.5683595873063,
+      "p_value_ge": 0.5324532453245324,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam_gdec:n_eff_rv_systemic": {
+      "wow": 3.5269365021770893,
+      "control_median": 3.3056868506335157,
+      "control_p95": 6.133188235836199,
+      "p_value_ge": 0.43454345434543457,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam_gdec:n_eff_rv_rv_variable": {
+      "wow": 5.539253694892156,
+      "control_median": 3.595487232945526,
+      "control_p95": 6.559837559012985,
+      "p_value_ge": 0.1419141914191419,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam_gdec:E_rv_barycentre_corrected__rvclean": {
+      "wow": 2.205063530318698,
+      "control_median": 2.4022728268616045,
+      "control_p95": 5.0599870620105785,
+      "p_value_ge": 0.5753575357535754,
+      "frac_controls_below_1e-8": 0.0
+    },
+    "beam_gdec:E_joint_barycentre_corrected_w1__rvclean": {
+      "wow": 0.001686589126669216,
+      "control_median": 0.000735075560529602,
+      "control_p95": 0.006654716390690394,
+      "p_value_ge": 0.3025302530253025,
+      "frac_controls_below_1e-8": 0.014317180616740088
+    },
+    "beam_gdec:max_joint_barycentre_corrected_w1__rvclean": {
+      "wow": 0.0010309794765196146,
+      "control_median": 0.0004289318245278451,
+      "control_p95": 0.004183872158963713,
+      "p_value_ge": 0.3025302530253025,
+      "frac_controls_below_1e-8": 0.014317180616740088
+    },
+    "beam_gdec:E_joint_barycentre_corrected_w1__plx_none": {
+      "wow": 0.002041167139089728,
+      "control_median": 0.0005879337968834444,
+      "control_p95": 0.005720660631926244,
+      "p_value_ge": 0.23212321232123212,
+      "frac_controls_below_1e-8": 0.016519823788546256
+    },
+    "beam_gdec:max_joint_barycentre_corrected_w1__plx_none": {
+      "wow": 0.0011209994590890013,
+      "control_median": 0.00034640164819679526,
+      "control_p95": 0.00426167756194057,
+      "p_value_ge": 0.25412541254125415,
+      "frac_controls_below_1e-8": 0.016519823788546256
+    },
+    "beam_gdec:E_joint_barycentre_corrected_w1__plx_dr4_bias_syst": {
+      "wow": 0.0016608486098135672,
+      "control_median": 0.001028020021377658,
+      "control_p95": 0.0054446099657838734,
+      "p_value_ge": 0.3641364136413641,
+      "frac_controls_below_1e-8": 0.005506607929515419
+    },
+    "beam_gdec:max_joint_barycentre_corrected_w1__plx_dr4_bias_syst": {
+      "wow": 0.0008114078551487638,
+      "control_median": 0.00048360542080719553,
+      "control_p95": 0.0033668512590956153,
+      "p_value_ge": 0.35973597359735976,
+      "frac_controls_below_1e-8": 0.006607929515418502
+    },
+    "beam_gdec:E_joint_barycentre_corrected_w1__plx_cm_p20": {
+      "wow": 0.0013632088551607936,
+      "control_median": 0.0007939833085768907,
+      "control_p95": 0.007068104307989352,
+      "p_value_ge": 0.3773377337733773,
+      "frac_controls_below_1e-8": 0.014317180616740088
+    },
+    "beam_gdec:max_joint_barycentre_corrected_w1__plx_cm_p20": {
+      "wow": 0.0007509262087030886,
+      "control_median": 0.0004575765465544408,
+      "control_p95": 0.004288148144402179,
+      "p_value_ge": 0.38283828382838286,
+      "frac_controls_below_1e-8": 0.016519823788546256
+    },
+    "beam_gdec:E_joint_barycentre_corrected_w1__plx_cm_m20": {
+      "wow": 0.0019594149913431487,
+      "control_median": 0.0007368146601831038,
+      "control_p95": 0.006099280879762235,
+      "p_value_ge": 0.25412541254125415,
+      "frac_controls_below_1e-8": 0.016519823788546256
+    },
+    "beam_gdec:max_joint_barycentre_corrected_w1__plx_cm_m20": {
+      "wow": 0.0011907935204376462,
+      "control_median": 0.00041583834087114096,
+      "control_p95": 0.004006577849893554,
+      "p_value_ge": 0.24752475247524752,
+      "frac_controls_below_1e-8": 0.01762114537444934
+    },
+    "beam_gdec:E_joint_barycentre_corrected_w1__altev": {
+      "wow": 0.0012303097207359737,
+      "control_median": 0.0007435807094458337,
+      "control_p95": 0.00618324583876817,
+      "p_value_ge": 0.385038503850385,
+      "frac_controls_below_1e-8": 0.011013215859030838
+    },
+    "beam_gdec:max_joint_barycentre_corrected_w1__altev": {
+      "wow": 0.0005784118168808725,
+      "control_median": 0.0004366864433727266,
+      "control_p95": 0.004400213112670345,
+      "p_value_ge": 0.43784378437843785,
+      "frac_controls_below_1e-8": 0.011013215859030838
+    },
+    "beam_gdec:E_joint_barycentre_corrected_w1__indep": {
+      "wow": 0.0016865891266692166,
+      "control_median": 0.0007438271447095504,
+      "control_p95": 0.006654716224198448,
+      "p_value_ge": 0.3047304730473047,
+      "frac_controls_below_1e-8": 0.013215859030837005
+    },
+    "beam_gdec:max_joint_barycentre_corrected_w1__indep": {
+      "wow": 0.0010309794765196135,
+      "control_median": 0.0004301021100309241,
+      "control_p95": 0.004183872158963713,
+      "p_value_ge": 0.3047304730473047,
+      "frac_controls_below_1e-8": 0.013215859030837005
+    },
+    "beam_gdec:E_joint_barycentre_corrected_w10__rvclean": {
+      "wow": 0.018483232192559387,
+      "control_median": 0.007927950819191926,
+      "control_p95": 0.06517537740666816,
+      "p_value_ge": 0.28602860286028603,
+      "frac_controls_below_1e-8": 0.00881057268722467
+    },
+    "beam_gdec:max_joint_barycentre_corrected_w10__rvclean": {
+      "wow": 0.011101756724061183,
+      "control_median": 0.004401337844310913,
+      "control_p95": 0.03835624336832049,
+      "p_value_ge": 0.2816281628162816,
+      "frac_controls_below_1e-8": 0.00881057268722467
+    },
+    "beam_gdec:E_joint_barycentre_corrected_w10__plx_none": {
+      "wow": 0.020427475508365246,
+      "control_median": 0.005862753439377193,
+      "control_p95": 0.06230155988807631,
+      "p_value_ge": 0.23102310231023102,
+      "frac_controls_below_1e-8": 0.012114537444933921
+    },
+    "beam_gdec:max_joint_barycentre_corrected_w10__plx_none": {
+      "wow": 0.010593702525483214,
+      "control_median": 0.003491863356994145,
+      "control_p95": 0.04155843557130811,
+      "p_value_ge": 0.25192519251925194,
+      "frac_controls_below_1e-8": 0.012114537444933921
+    },
+    "beam_gdec:E_joint_barycentre_corrected_w10__plx_dr4_bias_syst": {
+      "wow": 0.017322017926942875,
+      "control_median": 0.010201974655015662,
+      "control_p95": 0.05587834215494412,
+      "p_value_ge": 0.33993399339933994,
+      "frac_controls_below_1e-8": 0.003303964757709251
+    },
+    "beam_gdec:max_joint_barycentre_corrected_w10__plx_dr4_bias_syst": {
+      "wow": 0.008477110747312494,
+      "control_median": 0.00496616858135159,
+      "control_p95": 0.034423511002118046,
+      "p_value_ge": 0.3388338833883388,
+      "frac_controls_below_1e-8": 0.003303964757709251
+    },
+    "beam_gdec:E_joint_barycentre_corrected_w10__plx_cm_p20": {
+      "wow": 0.015131442411453424,
+      "control_median": 0.008565880118281924,
+      "control_p95": 0.06933049219078966,
+      "p_value_ge": 0.3465346534653465,
+      "frac_controls_below_1e-8": 0.007709251101321586
+    },
+    "beam_gdec:max_joint_barycentre_corrected_w10__plx_cm_p20": {
+      "wow": 0.008591423642923765,
+      "control_median": 0.004648391530146085,
+      "control_p95": 0.04316475851459268,
+      "p_value_ge": 0.35753575357535755,
+      "frac_controls_below_1e-8": 0.00881057268722467
+    },
+    "beam_gdec:E_joint_barycentre_corrected_w10__plx_cm_m20": {
+      "wow": 0.02071496525946251,
+      "control_median": 0.007214489512556946,
+      "control_p95": 0.05949198629590967,
+      "p_value_ge": 0.24092409240924093,
+      "frac_controls_below_1e-8": 0.009911894273127754
+    },
+    "beam_gdec:max_joint_barycentre_corrected_w10__plx_cm_m20": {
+      "wow": 0.012084090697886324,
+      "control_median": 0.003998140723985232,
+      "control_p95": 0.043044556808519346,
+      "p_value_ge": 0.23212321232123212,
+      "frac_controls_below_1e-8": 0.009911894273127754
+    },
+    "beam_gdec:E_joint_barycentre_corrected_w10__altev": {
+      "wow": 0.012338995671986595,
+      "control_median": 0.007507991639579383,
+      "control_p95": 0.057646240172051555,
+      "p_value_ge": 0.37513751375137516,
+      "frac_controls_below_1e-8": 0.005506607929515419
+    },
+    "beam_gdec:max_joint_barycentre_corrected_w10__altev": {
+      "wow": 0.005473538629823273,
+      "control_median": 0.004415502097683604,
+      "control_p95": 0.03786462210671494,
+      "p_value_ge": 0.4521452145214521,
+      "frac_controls_below_1e-8": 0.005506607929515419
+    },
+    "beam_gdec:E_joint_barycentre_corrected_w10__indep": {
+      "wow": 0.0184832321925594,
+      "control_median": 0.008002438620801352,
+      "control_p95": 0.06438567530318254,
+      "p_value_ge": 0.28822882288228824,
+      "frac_controls_below_1e-8": 0.007709251101321586
+    },
+    "beam_gdec:max_joint_barycentre_corrected_w10__indep": {
+      "wow": 0.011101756724061189,
+      "control_median": 0.00440926019067737,
+      "control_p95": 0.03845632779615583,
+      "p_value_ge": 0.2838283828382838,
+      "frac_controls_below_1e-8": 0.007709251101321586
+    },
+    "anomaly:mendez2025_loc:E_exoplanet_candidates": {
+      "wow": 0.0,
+      "control_median": 0.0,
+      "control_p95": 4.465969130794979e-22,
+      "p_value_ge": 1.0
+    },
+    "anomaly:mendez2025_loc:E_ruwe_gt_1p4": {
+      "wow": 31.018040185104027,
+      "control_median": 26.231366581377724,
+      "control_p95": 42.0480969999464,
+      "p_value_ge": 0.2761276127612761
+    },
+    "anomaly:mendez2025_loc:E_variable": {
+      "wow": 145.66386441916893,
+      "control_median": 131.5597926034784,
+      "control_p95": 217.86741313566048,
+      "p_value_ge": 0.34763476347634764
+    },
+    "anomaly:mendez2025_loc:n_eff": {
+      "wow": 2439.005025380154,
+      "control_median": 1995.9184174156785,
+      "control_p95": 3257.7427222876563,
+      "p_value_ge": 0.2629262926292629
+    },
+    "anomaly:mendez2025_loc:E_nss_two_body_orbit": {
+      "wow": 5.045501754753306,
+      "control_median": 6.059768636943625,
+      "control_p95": 10.342388906752474,
+      "p_value_ge": 0.680968096809681
+    },
+    "anomaly:mendez2025_loc:E_nss_acceleration_astro": {
+      "wow": 2.1929257898659977,
+      "control_median": 4.118894609602463,
+      "control_p95": 7.890114752692274,
+      "p_value_ge": 0.8778877887788779
+    },
+    "anomaly:mendez2025_loc:E_ir_within_300pc": {
+      "wow": 4.870918359108445,
+      "control_median": 6.398240626094646,
+      "control_p95": 11.531651583981635,
+      "p_value_ge": 0.7260726072607261
+    },
+    "anomaly:mendez2025_loc:E_hephaistos_preselected": {
+      "wow": 0.0,
+      "control_median": 4.851288216667525e-18,
+      "control_p95": 0.8202335283877652,
+      "p_value_ge": 1.0
+    },
+    "anomaly:beam:E_exoplanet_candidates": {
+      "wow": 0.0,
+      "control_median": 0.0,
+      "control_p95": 0.2033911647889006,
+      "p_value_ge": 1.0
+    },
+    "anomaly:beam:E_ruwe_gt_1p4": {
+      "wow": 158.10041968504498,
+      "control_median": 142.12563745086828,
+      "control_p95": 226.5051395138037,
+      "p_value_ge": 0.3542354235423542
+    },
+    "anomaly:beam:E_variable": {
+      "wow": 746.3200862909567,
+      "control_median": 699.3610600047504,
+      "control_p95": 1223.9746265186523,
+      "p_value_ge": 0.42794279427942794
+    },
+    "anomaly:beam:n_eff": {
+      "wow": 12405.934154881397,
+      "control_median": 10671.743716441591,
+      "control_p95": 18011.320951893664,
+      "p_value_ge": 0.33223322332233224
+    },
+    "anomaly:beam:E_nss_two_body_orbit": {
+      "wow": 32.75107257129699,
+      "control_median": 33.597994900533266,
+      "control_p95": 47.38451112071276,
+      "p_value_ge": 0.5335533553355336
+    },
+    "anomaly:beam:E_nss_acceleration_astro": {
+      "wow": 15.359427191446969,
+      "control_median": 22.650672236345905,
+      "control_p95": 32.20778022861848,
+      "p_value_ge": 0.922992299229923
+    },
+    "anomaly:beam:E_ir_within_300pc": {
+      "wow": 26.75922406059446,
+      "control_median": 34.431397530039405,
+      "control_p95": 42.95748059313676,
+      "p_value_ge": 0.9372937293729373
+    },
+    "anomaly:beam:E_hephaistos_preselected": {
+      "wow": 0.0,
+      "control_median": 0.3029893360304361,
+      "control_p95": 1.7313242647820521,
+      "p_value_ge": 1.0
+    },
+    "anomaly:beam_gdec:E_exoplanet_candidates": {
+      "wow": 0.0,
+      "control_median": 0.0,
+      "control_p95": 0.20343326142750395,
+      "p_value_ge": 1.0
+    },
+    "anomaly:beam_gdec:E_ruwe_gt_1p4": {
+      "wow": 137.87894750556387,
+      "control_median": 121.08940907479678,
+      "control_p95": 194.04497823628287,
+      "p_value_ge": 0.32233223322332233
+    },
+    "anomaly:beam_gdec:E_variable": {
+      "wow": 643.7405192768839,
+      "control_median": 601.1249478860991,
+      "control_p95": 1045.2263230880988,
+      "p_value_ge": 0.41914191419141916
+    },
+    "anomaly:beam_gdec:n_eff": {
+      "wow": 10647.257331871922,
+      "control_median": 9152.121075400337,
+      "control_p95": 15418.633561979868,
+      "p_value_ge": 0.3278327832783278
+    },
+    "anomaly:beam_gdec:E_nss_two_body_orbit": {
+      "wow": 27.4130844519863,
+      "control_median": 28.73862752974397,
+      "control_p95": 40.68458558141156,
+      "p_value_ge": 0.5676567656765676
+    },
+    "anomaly:beam_gdec:E_nss_acceleration_astro": {
+      "wow": 13.54841488742296,
+      "control_median": 19.465277872292155,
+      "control_p95": 27.261334814551233,
+      "p_value_ge": 0.9185918591859186
+    },
+    "anomaly:beam_gdec:E_ir_within_300pc": {
+      "wow": 24.732510821474428,
+      "control_median": 29.6003620710835,
+      "control_p95": 36.63263820063687,
+      "p_value_ge": 0.8646864686468647
+    },
+    "anomaly:beam_gdec:E_hephaistos_preselected": {
+      "wow": 0.0,
+      "control_median": 0.26390318798208046,
+      "control_p95": 1.4097651340093256,
+      "p_value_ge": 1.0
+    }
+  },
+  "wow_l_deg": 11.74682401522037,
+  "subset_sizes": {
+    "all": 908,
+    "l_4_to_20": 150,
+    "l_positive": 597
+  },
+  "subsets": {
+    "l_4_to_20": {
+      "mendez2025_loc:n_eff": {
+        "control_median": 2648.3490483807072,
+        "control_p95": 4622.151700984652,
+        "p_value_ge": 0.6887417218543046
+      },
+      "mendez2025_loc:n_eff_with_rv": {
+        "control_median": 119.32056039733142,
+        "control_p95": 156.81210957150097,
+        "p_value_ge": 0.7483443708609272
+      },
+      "mendez2025_loc:E_ell_w1": {
+        "control_median": 0.6127852469220432,
+        "control_p95": 1.1501420522098498,
+        "p_value_ge": 0.423841059602649
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w1": {
+        "control_median": 9.777967987973408e-05,
+        "control_p95": 0.0028998857149360874,
+        "p_value_ge": 0.2052980132450331
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w1": {
+        "control_median": 7.573306682028187e-05,
+        "control_p95": 0.002647956107007842,
+        "p_value_ge": 0.17880794701986755
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w1__software_zero_point": {
+        "control_median": 7.86198472619971e-06,
+        "control_p95": 0.0009924051657684146,
+        "p_value_ge": 0.2119205298013245
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w1__software_zero_point": {
+        "control_median": 6.252821859739644e-06,
+        "control_p95": 0.0007695759600389949,
+        "p_value_ge": 0.2119205298013245
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w1__ehman1997": {
+        "control_median": 0.0023862361707562858,
+        "control_p95": 0.013454011391578605,
+        "p_value_ge": 0.847682119205298
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w1__ehman1997": {
+        "control_median": 0.0012430049301859305,
+        "control_p95": 0.01104985886098116,
+        "p_value_ge": 0.7350993377483444
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w1__kraus1994": {
+        "control_median": 0.0025449804223645327,
+        "control_p95": 0.014033630771993088,
+        "p_value_ge": 0.4304635761589404
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w1__kraus1994": {
+        "control_median": 0.0013701749442222829,
+        "control_p95": 0.009915588671119016,
+        "p_value_ge": 0.3708609271523179
+      },
+      "mendez2025_loc:E_joint_planet_orbit_uncorrected_w1": {
+        "control_median": 0.010251931222720296,
+        "control_p95": 0.04118504793902483,
+        "p_value_ge": 0.15894039735099338
+      },
+      "mendez2025_loc:max_joint_planet_orbit_uncorrected_w1": {
+        "control_median": 0.006517234034034334,
+        "control_p95": 0.025292746129427997,
+        "p_value_ge": 0.2185430463576159
+      },
+      "mendez2025_loc:E_joint_planet_orbit_uncorrected_w1__software_zero_point": {
+        "control_median": 0.0017925927026947188,
+        "control_p95": 0.025512346143615625,
+        "p_value_ge": 0.0728476821192053
+      },
+      "mendez2025_loc:max_joint_planet_orbit_uncorrected_w1__software_zero_point": {
+        "control_median": 0.0014993993532641079,
+        "control_p95": 0.01861221397536418,
+        "p_value_ge": 0.07947019867549669
+      },
+      "mendez2025_loc:E_joint_planet_orbit_uncorrected_w1__ehman1997": {
+        "control_median": 0.05554528618221105,
+        "control_p95": 0.12940697551536223,
+        "p_value_ge": 0.5761589403973509
+      },
+      "mendez2025_loc:max_joint_planet_orbit_uncorrected_w1__ehman1997": {
+        "control_median": 0.019544707540886826,
+        "control_p95": 0.034562270304986834,
+        "p_value_ge": 0.10596026490066225
+      },
+      "mendez2025_loc:E_joint_planet_orbit_uncorrected_w1__kraus1994": {
+        "control_median": 0.06783228547981453,
+        "control_p95": 0.13553121162925374,
+        "p_value_ge": 0.46357615894039733
+      },
+      "mendez2025_loc:max_joint_planet_orbit_uncorrected_w1__kraus1994": {
+        "control_median": 0.021330877501495114,
+        "control_p95": 0.03542983751426498,
+        "p_value_ge": 0.13245033112582782
+      },
+      "mendez2025_loc:E_ell_w10": {
+        "control_median": 6.197103697003607,
+        "control_p95": 11.238564949416128,
+        "p_value_ge": 0.4370860927152318
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w10": {
+        "control_median": 0.000988875959769779,
+        "control_p95": 0.026905266699127017,
+        "p_value_ge": 0.16556291390728478
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w10": {
+        "control_median": 0.000825736418905744,
+        "control_p95": 0.023958883426217867,
+        "p_value_ge": 0.17880794701986755
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w10__software_zero_point": {
+        "control_median": 6.533464661759859e-05,
+        "control_p95": 0.009448676101140462,
+        "p_value_ge": 0.18543046357615894
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w10__software_zero_point": {
+        "control_median": 5.815105822985924e-05,
+        "control_p95": 0.007912267905492302,
+        "p_value_ge": 0.16556291390728478
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w10__ehman1997": {
+        "control_median": 0.02385543638892514,
+        "control_p95": 0.11396789713774219,
+        "p_value_ge": 0.8807947019867549
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w10__ehman1997": {
+        "control_median": 0.012926646214189137,
+        "control_p95": 0.10352227166107905,
+        "p_value_ge": 0.8211920529801324
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w10__kraus1994": {
+        "control_median": 0.0258048952246365,
+        "control_p95": 0.1244941346899327,
+        "p_value_ge": 0.5033112582781457
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w10__kraus1994": {
+        "control_median": 0.014127149544767759,
+        "control_p95": 0.08947176299929609,
+        "p_value_ge": 0.48344370860927155
+      },
+      "mendez2025_loc:E_joint_planet_orbit_uncorrected_w10": {
+        "control_median": 0.11666018393621655,
+        "control_p95": 0.43854820130461974,
+        "p_value_ge": 0.17218543046357615
+      },
+      "mendez2025_loc:max_joint_planet_orbit_uncorrected_w10": {
+        "control_median": 0.06366678877222154,
+        "control_p95": 0.25239484482363966,
+        "p_value_ge": 0.2582781456953642
+      },
+      "mendez2025_loc:E_joint_planet_orbit_uncorrected_w10__software_zero_point": {
+        "control_median": 0.0165859898507881,
+        "control_p95": 0.24101558619904703,
+        "p_value_ge": 0.0728476821192053
+      },
+      "mendez2025_loc:max_joint_planet_orbit_uncorrected_w10__software_zero_point": {
+        "control_median": 0.014738895747888989,
+        "control_p95": 0.17388019385356396,
+        "p_value_ge": 0.09933774834437085
+      },
+      "mendez2025_loc:E_joint_planet_orbit_uncorrected_w10__ehman1997": {
+        "control_median": 0.5562293577723043,
+        "control_p95": 1.3001531476160268,
+        "p_value_ge": 0.6754966887417219
+      },
+      "mendez2025_loc:max_joint_planet_orbit_uncorrected_w10__ehman1997": {
+        "control_median": 0.19588685636788838,
+        "control_p95": 0.32942875998774174,
+        "p_value_ge": 0.2847682119205298
+      },
+      "mendez2025_loc:E_joint_planet_orbit_uncorrected_w10__kraus1994": {
+        "control_median": 0.7105209899394289,
+        "control_p95": 1.3695414399752102,
+        "p_value_ge": 0.5761589403973509
+      },
+      "mendez2025_loc:max_joint_planet_orbit_uncorrected_w10__kraus1994": {
+        "control_median": 0.19934465127440448,
+        "control_p95": 0.35236837258731735,
+        "p_value_ge": 0.33774834437086093
+      },
+      "mendez2025_loc:E_rv_barycentre_corrected": {
+        "control_median": 0.549302065123531,
+        "control_p95": 1.440822614866615,
+        "p_value_ge": 0.3443708609271523
+      },
+      "mendez2025_loc:E_rv_barycentre_corrected__software_zero_point": {
+        "control_median": 0.2561901107798085,
+        "control_p95": 0.7991580658961949,
+        "p_value_ge": 0.5562913907284768
+      },
+      "mendez2025_loc:E_rv_barycentre_corrected__ehman1997": {
+        "control_median": 2.4551825355534236,
+        "control_p95": 3.8232587737541093,
+        "p_value_ge": 0.7152317880794702
+      },
+      "mendez2025_loc:E_rv_barycentre_corrected__kraus1994": {
+        "control_median": 2.7830629748607474,
+        "control_p95": 4.190522938834294,
+        "p_value_ge": 0.6688741721854304
+      },
+      "mendez2025_loc:E_rv_planet_orbit_uncorrected": {
+        "control_median": 14.459450897466452,
+        "control_p95": 21.812438959195898,
+        "p_value_ge": 0.4370860927152318
+      },
+      "mendez2025_loc:E_rv_planet_orbit_uncorrected__software_zero_point": {
+        "control_median": 7.163397274825856,
+        "control_p95": 13.66405938554464,
+        "p_value_ge": 0.17218543046357615
+      },
+      "mendez2025_loc:E_rv_planet_orbit_uncorrected__ehman1997": {
+        "control_median": 48.79325971107163,
+        "control_p95": 63.128388409843076,
+        "p_value_ge": 0.8874172185430463
+      },
+      "mendez2025_loc:E_rv_planet_orbit_uncorrected__kraus1994": {
+        "control_median": 53.1762904063998,
+        "control_p95": 69.80626213681322,
+        "p_value_ge": 0.9337748344370861
+      },
+      "mendez2025_loc:E_rv_barycentre_corrected__nofloor": {
+        "control_median": 0.5493124216140435,
+        "control_p95": 1.4784740146042117,
+        "p_value_ge": 0.3443708609271523
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w1__nofloor": {
+        "control_median": 9.777967987973408e-05,
+        "control_p95": 0.0028998857149360874,
+        "p_value_ge": 0.2052980132450331
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w1__nofloor": {
+        "control_median": 7.573306682028187e-05,
+        "control_p95": 0.002647956107007842,
+        "p_value_ge": 0.17880794701986755
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w10__nofloor": {
+        "control_median": 0.000988875959769779,
+        "control_p95": 0.026905266699127017,
+        "p_value_ge": 0.16556291390728478
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w10__nofloor": {
+        "control_median": 0.000825736418905744,
+        "control_p95": 0.023958883426217867,
+        "p_value_ge": 0.17880794701986755
+      },
+      "mendez2025_loc:n_eff_rv_single": {
+        "control_median": 116.9524195453603,
+        "control_p95": 155.40438153671414,
+        "p_value_ge": 0.7615894039735099
+      },
+      "mendez2025_loc:n_eff_rv_systemic": {
+        "control_median": 0.8202507504108869,
+        "control_p95": 2.6818659731271532,
+        "p_value_ge": 0.5695364238410596
+      },
+      "mendez2025_loc:n_eff_rv_rv_variable": {
+        "control_median": 0.7516057264548649,
+        "control_p95": 2.5198116431795463,
+        "p_value_ge": 0.17218543046357615
+      },
+      "mendez2025_loc:E_rv_barycentre_corrected__rvclean": {
+        "control_median": 0.5470902643775826,
+        "control_p95": 1.440822614866615,
+        "p_value_ge": 0.33774834437086093
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w1__rvclean": {
+        "control_median": 9.777967987973408e-05,
+        "control_p95": 0.0028998857149360874,
+        "p_value_ge": 0.2052980132450331
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w1__rvclean": {
+        "control_median": 7.573306682028187e-05,
+        "control_p95": 0.002647956107007842,
+        "p_value_ge": 0.17880794701986755
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w1__plx_none": {
+        "control_median": 6.946801887558323e-05,
+        "control_p95": 0.0026567976787119306,
+        "p_value_ge": 0.13245033112582782
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w1__plx_none": {
+        "control_median": 4.9238785377155324e-05,
+        "control_p95": 0.002454218680176282,
+        "p_value_ge": 0.1456953642384106
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w1__plx_dr4_bias_syst": {
+        "control_median": 0.00018190216665763123,
+        "control_p95": 0.003067009678529823,
+        "p_value_ge": 0.23841059602649006
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w1__plx_dr4_bias_syst": {
+        "control_median": 0.00014029281881712113,
+        "control_p95": 0.00181085047322913,
+        "p_value_ge": 0.24503311258278146
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w1__plx_cm_p20": {
+        "control_median": 0.00011596527384604747,
+        "control_p95": 0.003226525903025453,
+        "p_value_ge": 0.25165562913907286
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w1__plx_cm_p20": {
+        "control_median": 8.886761682953091e-05,
+        "control_p95": 0.002582748688916732,
+        "p_value_ge": 0.2119205298013245
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w1__plx_cm_m20": {
+        "control_median": 7.914673898797006e-05,
+        "control_p95": 0.0025900681575092835,
+        "p_value_ge": 0.15894039735099338
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w1__plx_cm_m20": {
+        "control_median": 7.379519246465945e-05,
+        "control_p95": 0.002303011620408078,
+        "p_value_ge": 0.15894039735099338
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w1__altev": {
+        "control_median": 9.081972746441893e-05,
+        "control_p95": 0.002658678804986634,
+        "p_value_ge": 0.2582781456953642
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w1__altev": {
+        "control_median": 6.832087152475518e-05,
+        "control_p95": 0.0023768132263085125,
+        "p_value_ge": 0.23841059602649006
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w1__indep": {
+        "control_median": 9.777967970804445e-05,
+        "control_p95": 0.0028998850732654597,
+        "p_value_ge": 0.2052980132450331
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w1__indep": {
+        "control_median": 7.57330668202826e-05,
+        "control_p95": 0.0026479561070078448,
+        "p_value_ge": 0.17880794701986755
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w10__rvclean": {
+        "control_median": 0.000988875959769779,
+        "control_p95": 0.026905266699127017,
+        "p_value_ge": 0.16556291390728478
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w10__rvclean": {
+        "control_median": 0.000825736418905744,
+        "control_p95": 0.023958883426217867,
+        "p_value_ge": 0.17880794701986755
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w10__plx_none": {
+        "control_median": 0.0007004990815407801,
+        "control_p95": 0.024830929269997224,
+        "p_value_ge": 0.12582781456953643
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w10__plx_none": {
+        "control_median": 0.0006357805465352917,
+        "control_p95": 0.021738033054212753,
+        "p_value_ge": 0.152317880794702
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w10__plx_dr4_bias_syst": {
+        "control_median": 0.001770680600012432,
+        "control_p95": 0.029272900885274792,
+        "p_value_ge": 0.2185430463576159
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w10__plx_dr4_bias_syst": {
+        "control_median": 0.0013972040847462334,
+        "control_p95": 0.020054637598097193,
+        "p_value_ge": 0.1986754966887417
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w10__plx_cm_p20": {
+        "control_median": 0.0012028930898901119,
+        "control_p95": 0.03330096285094001,
+        "p_value_ge": 0.23841059602649006
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w10__plx_cm_p20": {
+        "control_median": 0.0010133550104854934,
+        "control_p95": 0.02775528431987255,
+        "p_value_ge": 0.1986754966887417
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w10__plx_cm_m20": {
+        "control_median": 0.0009083365865455086,
+        "control_p95": 0.024967981074296614,
+        "p_value_ge": 0.1456953642384106
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w10__plx_cm_m20": {
+        "control_median": 0.0006524779474816895,
+        "control_p95": 0.021953234161142487,
+        "p_value_ge": 0.12582781456953643
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w10__altev": {
+        "control_median": 0.0009171618209561876,
+        "control_p95": 0.0264164019373327,
+        "p_value_ge": 0.2781456953642384
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w10__altev": {
+        "control_median": 0.0007720696588391884,
+        "control_p95": 0.01911518028092575,
+        "p_value_ge": 0.23841059602649006
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w10__indep": {
+        "control_median": 0.0009888759592423888,
+        "control_p95": 0.026905266699126986,
+        "p_value_ge": 0.16556291390728478
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w10__indep": {
+        "control_median": 0.0008257364189057441,
+        "control_p95": 0.02395888342621786,
+        "p_value_ge": 0.17880794701986755
+      },
+      "beam:n_eff": {
+        "control_median": 13633.81920340789,
+        "control_p95": 24530.68023157674,
+        "p_value_ge": 0.6622516556291391
+      },
+      "beam:n_eff_with_rv": {
+        "control_median": 599.8714604767051,
+        "control_p95": 803.4025698210629,
+        "p_value_ge": 0.7483443708609272
+      },
+      "beam:E_ell_w1": {
+        "control_median": 3.086137574176366,
+        "control_p95": 6.057253713841128,
+        "p_value_ge": 0.5033112582781457
+      },
+      "beam:E_joint_barycentre_corrected_w1": {
+        "control_median": 0.0019565418086207884,
+        "control_p95": 0.009613129581499303,
+        "p_value_ge": 0.4966887417218543
+      },
+      "beam:max_joint_barycentre_corrected_w1": {
+        "control_median": 0.0009170711094006008,
+        "control_p95": 0.006171015523453225,
+        "p_value_ge": 0.3973509933774834
+      },
+      "beam:E_joint_barycentre_corrected_w1__software_zero_point": {
+        "control_median": 0.00041460383899220615,
+        "control_p95": 0.003747885540057873,
+        "p_value_ge": 0.5562913907284768
+      },
+      "beam:max_joint_barycentre_corrected_w1__software_zero_point": {
+        "control_median": 0.00026210832708242396,
+        "control_p95": 0.0029960801376816204,
+        "p_value_ge": 0.5298013245033113
+      },
+      "beam:E_joint_barycentre_corrected_w1__ehman1997": {
+        "control_median": 0.01607121089742024,
+        "control_p95": 0.03463360558639255,
+        "p_value_ge": 0.5827814569536424
+      },
+      "beam:max_joint_barycentre_corrected_w1__ehman1997": {
+        "control_median": 0.004243366124701215,
+        "control_p95": 0.019706030293199693,
+        "p_value_ge": 0.8079470198675497
+      },
+      "beam:E_joint_barycentre_corrected_w1__kraus1994": {
+        "control_median": 0.016506868605315694,
+        "control_p95": 0.04187280704711123,
+        "p_value_ge": 0.6556291390728477
+      },
+      "beam:max_joint_barycentre_corrected_w1__kraus1994": {
+        "control_median": 0.004220707063327319,
+        "control_p95": 0.01778396291550357,
+        "p_value_ge": 0.2847682119205298
+      },
+      "beam:E_joint_planet_orbit_uncorrected_w1": {
+        "control_median": 0.06391182949499975,
+        "control_p95": 0.13736661104677597,
+        "p_value_ge": 0.2582781456953642
+      },
+      "beam:max_joint_planet_orbit_uncorrected_w1": {
+        "control_median": 0.018308281513095166,
+        "control_p95": 0.033861434479699665,
+        "p_value_ge": 0.033112582781456956
+      },
+      "beam:E_joint_planet_orbit_uncorrected_w1__software_zero_point": {
+        "control_median": 0.024099880303169008,
+        "control_p95": 0.06857673311946054,
+        "p_value_ge": 0.19205298013245034
+      },
+      "beam:max_joint_planet_orbit_uncorrected_w1__software_zero_point": {
+        "control_median": 0.01103168961144825,
+        "control_p95": 0.02904417691150418,
+        "p_value_ge": 0.019867549668874173
+      },
+      "beam:E_joint_planet_orbit_uncorrected_w1__ehman1997": {
+        "control_median": 0.30643913670380885,
+        "control_p95": 0.44200632433931614,
+        "p_value_ge": 0.7814569536423841
+      },
+      "beam:max_joint_planet_orbit_uncorrected_w1__ehman1997": {
+        "control_median": 0.029684346880965082,
+        "control_p95": 0.06158623163828582,
+        "p_value_ge": 0.4304635761589404
+      },
+      "beam:E_joint_planet_orbit_uncorrected_w1__kraus1994": {
+        "control_median": 0.3319887192625397,
+        "control_p95": 0.48320242393469426,
+        "p_value_ge": 0.7682119205298014
+      },
+      "beam:max_joint_planet_orbit_uncorrected_w1__kraus1994": {
+        "control_median": 0.030133649312300732,
+        "control_p95": 0.06561090797381049,
+        "p_value_ge": 0.4370860927152318
+      },
+      "beam:E_ell_w10": {
+        "control_median": 30.64413891946434,
+        "control_p95": 60.457050783599534,
+        "p_value_ge": 0.4768211920529801
+      },
+      "beam:E_joint_barycentre_corrected_w10": {
+        "control_median": 0.019781434554679473,
+        "control_p95": 0.09824999972389,
+        "p_value_ge": 0.47019867549668876
+      },
+      "beam:max_joint_barycentre_corrected_w10": {
+        "control_median": 0.009041311094717532,
+        "control_p95": 0.0666900363390946,
+        "p_value_ge": 0.41721854304635764
+      },
+      "beam:E_joint_barycentre_corrected_w10__software_zero_point": {
+        "control_median": 0.004426331546070583,
+        "control_p95": 0.043078813004391786,
+        "p_value_ge": 0.4966887417218543
+      },
+      "beam:max_joint_barycentre_corrected_w10__software_zero_point": {
+        "control_median": 0.0025650852588665627,
+        "control_p95": 0.036673139672940384,
+        "p_value_ge": 0.5033112582781457
+      },
+      "beam:E_joint_barycentre_corrected_w10__ehman1997": {
+        "control_median": 0.15841794759531339,
+        "control_p95": 0.34807885055189836,
+        "p_value_ge": 0.6291390728476821
+      },
+      "beam:max_joint_barycentre_corrected_w10__ehman1997": {
+        "control_median": 0.04477598388714245,
+        "control_p95": 0.20653330443519888,
+        "p_value_ge": 0.7483443708609272
+      },
+      "beam:E_joint_barycentre_corrected_w10__kraus1994": {
+        "control_median": 0.16819481351188964,
+        "control_p95": 0.4110506875866336,
+        "p_value_ge": 0.6158940397350994
+      },
+      "beam:max_joint_barycentre_corrected_w10__kraus1994": {
+        "control_median": 0.04271785605602993,
+        "control_p95": 0.2042411224758154,
+        "p_value_ge": 0.3708609271523179
+      },
+      "beam:E_joint_planet_orbit_uncorrected_w10": {
+        "control_median": 0.6675464098540818,
+        "control_p95": 1.3640340695452928,
+        "p_value_ge": 0.31788079470198677
+      },
+      "beam:max_joint_planet_orbit_uncorrected_w10": {
+        "control_median": 0.19377592267272717,
+        "control_p95": 0.34689133258697413,
+        "p_value_ge": 0.07947019867549669
+      },
+      "beam:E_joint_planet_orbit_uncorrected_w10__software_zero_point": {
+        "control_median": 0.2528350739093548,
+        "control_p95": 0.7269146008863095,
+        "p_value_ge": 0.19205298013245034
+      },
+      "beam:max_joint_planet_orbit_uncorrected_w10__software_zero_point": {
+        "control_median": 0.11259197072638047,
+        "control_p95": 0.27405447728571064,
+        "p_value_ge": 0.039735099337748346
+      },
+      "beam:E_joint_planet_orbit_uncorrected_w10__ehman1997": {
+        "control_median": 3.0283173260451917,
+        "control_p95": 4.451518209777036,
+        "p_value_ge": 0.5231788079470199
+      },
+      "beam:max_joint_planet_orbit_uncorrected_w10__ehman1997": {
+        "control_median": 0.2906281745668762,
+        "control_p95": 0.46016544358842887,
+        "p_value_ge": 0.026490066225165563
+      },
+      "beam:E_joint_planet_orbit_uncorrected_w10__kraus1994": {
+        "control_median": 3.3645737832491327,
+        "control_p95": 5.149812368977867,
+        "p_value_ge": 0.4370860927152318
+      },
+      "beam:max_joint_planet_orbit_uncorrected_w10__kraus1994": {
+        "control_median": 0.30968417028156164,
+        "control_p95": 0.6430601024036997,
+        "p_value_ge": 0.039735099337748346
+      },
+      "beam:E_rv_barycentre_corrected": {
+        "control_median": 3.0591823635437265,
+        "control_p95": 5.251213388266499,
+        "p_value_ge": 0.7152317880794702
+      },
+      "beam:E_rv_barycentre_corrected__software_zero_point": {
+        "control_median": 1.4634359534743542,
+        "control_p95": 2.8475976323981906,
+        "p_value_ge": 0.5231788079470199
+      },
+      "beam:E_rv_barycentre_corrected__ehman1997": {
+        "control_median": 12.575232314315276,
+        "control_p95": 16.360964267132058,
+        "p_value_ge": 0.7019867549668874
+      },
+      "beam:E_rv_barycentre_corrected__kraus1994": {
+        "control_median": 14.331559772408685,
+        "control_p95": 18.682652579715942,
+        "p_value_ge": 0.7417218543046358
+      },
+      "beam:E_rv_planet_orbit_uncorrected": {
+        "control_median": 73.30606452015718,
+        "control_p95": 104.26518346136808,
+        "p_value_ge": 0.7284768211920529
+      },
+      "beam:E_rv_planet_orbit_uncorrected__software_zero_point": {
+        "control_median": 36.90842968026702,
+        "control_p95": 60.07666977553351,
+        "p_value_ge": 0.3509933774834437
+      },
+      "beam:E_rv_planet_orbit_uncorrected__ehman1997": {
+        "control_median": 246.89348268983858,
+        "control_p95": 315.96161718603616,
+        "p_value_ge": 0.7682119205298014
+      },
+      "beam:E_rv_planet_orbit_uncorrected__kraus1994": {
+        "control_median": 275.23272399186203,
+        "control_p95": 342.3911311343644,
+        "p_value_ge": 0.7947019867549668
+      },
+      "beam:E_rv_barycentre_corrected__nofloor": {
+        "control_median": 3.055756885479094,
+        "control_p95": 5.275525221845106,
+        "p_value_ge": 0.7218543046357616
+      },
+      "beam:E_joint_barycentre_corrected_w1__nofloor": {
+        "control_median": 0.0019565418086207884,
+        "control_p95": 0.009613129581499303,
+        "p_value_ge": 0.4966887417218543
+      },
+      "beam:max_joint_barycentre_corrected_w1__nofloor": {
+        "control_median": 0.0009170711094006008,
+        "control_p95": 0.006171015523453225,
+        "p_value_ge": 0.3973509933774834
+      },
+      "beam:E_joint_barycentre_corrected_w10__nofloor": {
+        "control_median": 0.019781434554679473,
+        "control_p95": 0.09824999565390669,
+        "p_value_ge": 0.47019867549668876
+      },
+      "beam:max_joint_barycentre_corrected_w10__nofloor": {
+        "control_median": 0.009041311094717532,
+        "control_p95": 0.0666900363390946,
+        "p_value_ge": 0.41721854304635764
+      },
+      "beam:n_eff_rv_single": {
+        "control_median": 592.2647766639907,
+        "control_p95": 791.4653157221811,
+        "p_value_ge": 0.7549668874172185
+      },
+      "beam:n_eff_rv_systemic": {
+        "control_median": 4.129660014355227,
+        "control_p95": 7.50746525033376,
+        "p_value_ge": 0.4304635761589404
+      },
+      "beam:n_eff_rv_rv_variable": {
+        "control_median": 4.268962081300563,
+        "control_p95": 7.99166254376115,
+        "p_value_ge": 0.19205298013245034
+      },
+      "beam:E_rv_barycentre_corrected__rvclean": {
+        "control_median": 3.0335932236293996,
+        "control_p95": 5.251213388266499,
+        "p_value_ge": 0.7086092715231788
+      },
+      "beam:E_joint_barycentre_corrected_w1__rvclean": {
+        "control_median": 0.0019565418086207884,
+        "control_p95": 0.009613129581499303,
+        "p_value_ge": 0.4966887417218543
+      },
+      "beam:max_joint_barycentre_corrected_w1__rvclean": {
+        "control_median": 0.0009170711094006008,
+        "control_p95": 0.006171015523453225,
+        "p_value_ge": 0.3973509933774834
+      },
+      "beam:E_joint_barycentre_corrected_w1__plx_none": {
+        "control_median": 0.001745607975453361,
+        "control_p95": 0.008191380708812908,
+        "p_value_ge": 0.39072847682119205
+      },
+      "beam:max_joint_barycentre_corrected_w1__plx_none": {
+        "control_median": 0.0009223599840990303,
+        "control_p95": 0.0049158684066823305,
+        "p_value_ge": 0.36423841059602646
+      },
+      "beam:E_joint_barycentre_corrected_w1__plx_dr4_bias_syst": {
+        "control_median": 0.0022270641544944454,
+        "control_p95": 0.007421167123846743,
+        "p_value_ge": 0.543046357615894
+      },
+      "beam:max_joint_barycentre_corrected_w1__plx_dr4_bias_syst": {
+        "control_median": 0.0009732108006892383,
+        "control_p95": 0.004145267287669025,
+        "p_value_ge": 0.4900662251655629
+      },
+      "beam:E_joint_barycentre_corrected_w1__plx_cm_p20": {
+        "control_median": 0.002188685181744896,
+        "control_p95": 0.00947407081761668,
+        "p_value_ge": 0.5695364238410596
+      },
+      "beam:max_joint_barycentre_corrected_w1__plx_cm_p20": {
+        "control_median": 0.0010184837115020553,
+        "control_p95": 0.006204689153115453,
+        "p_value_ge": 0.5231788079470199
+      },
+      "beam:E_joint_barycentre_corrected_w1__plx_cm_m20": {
+        "control_median": 0.0019174114365568852,
+        "control_p95": 0.009089956148967335,
+        "p_value_ge": 0.4503311258278146
+      },
+      "beam:max_joint_barycentre_corrected_w1__plx_cm_m20": {
+        "control_median": 0.0009821457503731996,
+        "control_p95": 0.006178647825279565,
+        "p_value_ge": 0.3841059602649007
+      },
+      "beam:E_joint_barycentre_corrected_w1__altev": {
+        "control_median": 0.001880097710503762,
+        "control_p95": 0.00947174340050531,
+        "p_value_ge": 0.543046357615894
+      },
+      "beam:max_joint_barycentre_corrected_w1__altev": {
+        "control_median": 0.0008624470736947455,
+        "control_p95": 0.006171015523453225,
+        "p_value_ge": 0.5827814569536424
+      },
+      "beam:E_joint_barycentre_corrected_w1__indep": {
+        "control_median": 0.001956541808620808,
+        "control_p95": 0.009613129581432858,
+        "p_value_ge": 0.4966887417218543
+      },
+      "beam:max_joint_barycentre_corrected_w1__indep": {
+        "control_median": 0.0009170711094006005,
+        "control_p95": 0.006171015523453214,
+        "p_value_ge": 0.3973509933774834
+      },
+      "beam:E_joint_barycentre_corrected_w10__rvclean": {
+        "control_median": 0.019781434554679473,
+        "control_p95": 0.09824999972389,
+        "p_value_ge": 0.47019867549668876
+      },
+      "beam:max_joint_barycentre_corrected_w10__rvclean": {
+        "control_median": 0.009041311094717532,
+        "control_p95": 0.0666900363390946,
+        "p_value_ge": 0.41721854304635764
+      },
+      "beam:E_joint_barycentre_corrected_w10__plx_none": {
+        "control_median": 0.018292775031776752,
+        "control_p95": 0.07964859446435019,
+        "p_value_ge": 0.3509933774834437
+      },
+      "beam:max_joint_barycentre_corrected_w10__plx_none": {
+        "control_median": 0.00825075597861788,
+        "control_p95": 0.04878451309144146,
+        "p_value_ge": 0.37748344370860926
+      },
+      "beam:E_joint_barycentre_corrected_w10__plx_dr4_bias_syst": {
+        "control_median": 0.02174243064171713,
+        "control_p95": 0.0750463351923317,
+        "p_value_ge": 0.543046357615894
+      },
+      "beam:max_joint_barycentre_corrected_w10__plx_dr4_bias_syst": {
+        "control_median": 0.009962441419829,
+        "control_p95": 0.043645670770038954,
+        "p_value_ge": 0.47019867549668876
+      },
+      "beam:E_joint_barycentre_corrected_w10__plx_cm_p20": {
+        "control_median": 0.01919600962245758,
+        "control_p95": 0.099963384998201,
+        "p_value_ge": 0.5298013245033113
+      },
+      "beam:max_joint_barycentre_corrected_w10__plx_cm_p20": {
+        "control_median": 0.010347802980245943,
+        "control_p95": 0.07116020876000524,
+        "p_value_ge": 0.48344370860927155
+      },
+      "beam:E_joint_barycentre_corrected_w10__plx_cm_m20": {
+        "control_median": 0.01906471461398323,
+        "control_p95": 0.08761497516580181,
+        "p_value_ge": 0.423841059602649
+      },
+      "beam:max_joint_barycentre_corrected_w10__plx_cm_m20": {
+        "control_median": 0.010312494736942457,
+        "control_p95": 0.0661170270872303,
+        "p_value_ge": 0.3509933774834437
+      },
+      "beam:E_joint_barycentre_corrected_w10__altev": {
+        "control_median": 0.018070541641254614,
+        "control_p95": 0.09934849636806244,
+        "p_value_ge": 0.5496688741721855
+      },
+      "beam:max_joint_barycentre_corrected_w10__altev": {
+        "control_median": 0.0089419058978371,
+        "control_p95": 0.06212265674406194,
+        "p_value_ge": 0.6026490066225165
+      },
+      "beam:E_joint_barycentre_corrected_w10__indep": {
+        "control_median": 0.019781330754997946,
+        "control_p95": 0.09824999970387756,
+        "p_value_ge": 0.47019867549668876
+      },
+      "beam:max_joint_barycentre_corrected_w10__indep": {
+        "control_median": 0.009041311094717534,
+        "control_p95": 0.0666900363390946,
+        "p_value_ge": 0.41721854304635764
+      },
+      "beam_gdec:n_eff": {
+        "control_median": 11707.057624016881,
+        "control_p95": 21019.360128304936,
+        "p_value_ge": 0.6622516556291391
+      },
+      "beam_gdec:n_eff_with_rv": {
+        "control_median": 512.1602798922212,
+        "control_p95": 685.7862813877719,
+        "p_value_ge": 0.7814569536423841
+      },
+      "beam_gdec:E_ell_w1": {
+        "control_median": 2.633021177112061,
+        "control_p95": 5.158413628472654,
+        "p_value_ge": 0.4900662251655629
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w1": {
+        "control_median": 0.001672028508868316,
+        "control_p95": 0.0072575833268992895,
+        "p_value_ge": 0.4966887417218543
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w1": {
+        "control_median": 0.0008672634776327249,
+        "control_p95": 0.00537552216381619,
+        "p_value_ge": 0.45695364238410596
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w1__software_zero_point": {
+        "control_median": 0.00036421777532159936,
+        "control_p95": 0.002928334949237389,
+        "p_value_ge": 0.6026490066225165
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w1__software_zero_point": {
+        "control_median": 0.00021836196417593227,
+        "control_p95": 0.002158916356601227,
+        "p_value_ge": 0.543046357615894
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w1__ehman1997": {
+        "control_median": 0.01375933652260602,
+        "control_p95": 0.028163005376922904,
+        "p_value_ge": 0.5960264900662252
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w1__ehman1997": {
+        "control_median": 0.00335238684659866,
+        "control_p95": 0.015323685859389563,
+        "p_value_ge": 0.7682119205298014
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w1__kraus1994": {
+        "control_median": 0.014092364928818775,
+        "control_p95": 0.03439776255247277,
+        "p_value_ge": 0.6357615894039735
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w1__kraus1994": {
+        "control_median": 0.003528620610903723,
+        "control_p95": 0.014551787917257817,
+        "p_value_ge": 0.2119205298013245
+      },
+      "beam_gdec:E_joint_planet_orbit_uncorrected_w1": {
+        "control_median": 0.05448473922338713,
+        "control_p95": 0.11556977638022585,
+        "p_value_ge": 0.13245033112582782
+      },
+      "beam_gdec:max_joint_planet_orbit_uncorrected_w1": {
+        "control_median": 0.014656877866138257,
+        "control_p95": 0.029786393127897878,
+        "p_value_ge": 0.019867549668874173
+      },
+      "beam_gdec:E_joint_planet_orbit_uncorrected_w1__software_zero_point": {
+        "control_median": 0.01995122556873534,
+        "control_p95": 0.05666491984492544,
+        "p_value_ge": 0.12582781456953643
+      },
+      "beam_gdec:max_joint_planet_orbit_uncorrected_w1__software_zero_point": {
+        "control_median": 0.008858874084229005,
+        "control_p95": 0.023947912312231288,
+        "p_value_ge": 0.013245033112582781
+      },
+      "beam_gdec:E_joint_planet_orbit_uncorrected_w1__ehman1997": {
+        "control_median": 0.26122699985643616,
+        "control_p95": 0.37012832045355276,
+        "p_value_ge": 0.7549668874172185
+      },
+      "beam_gdec:max_joint_planet_orbit_uncorrected_w1__ehman1997": {
+        "control_median": 0.02527767167244753,
+        "control_p95": 0.04938715089338311,
+        "p_value_ge": 0.31788079470198677
+      },
+      "beam_gdec:E_joint_planet_orbit_uncorrected_w1__kraus1994": {
+        "control_median": 0.28882425527699784,
+        "control_p95": 0.4185153183699928,
+        "p_value_ge": 0.7350993377483444
+      },
+      "beam_gdec:max_joint_planet_orbit_uncorrected_w1__kraus1994": {
+        "control_median": 0.026476148380133603,
+        "control_p95": 0.044145555657185136,
+        "p_value_ge": 0.32450331125827814
+      },
+      "beam_gdec:E_ell_w10": {
+        "control_median": 26.23730873211035,
+        "control_p95": 51.40888415152243,
+        "p_value_ge": 0.45695364238410596
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w10": {
+        "control_median": 0.016819835913116983,
+        "control_p95": 0.07084650721115354,
+        "p_value_ge": 0.47019867549668876
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w10": {
+        "control_median": 0.008376851893525038,
+        "control_p95": 0.04925494653126257,
+        "p_value_ge": 0.4370860927152318
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w10__software_zero_point": {
+        "control_median": 0.0038374536783422446,
+        "control_p95": 0.03253731398842889,
+        "p_value_ge": 0.5099337748344371
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w10__software_zero_point": {
+        "control_median": 0.002337219745299757,
+        "control_p95": 0.027438314770468427,
+        "p_value_ge": 0.4966887417218543
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w10__ehman1997": {
+        "control_median": 0.138092963415765,
+        "control_p95": 0.2798972359914766,
+        "p_value_ge": 0.6490066225165563
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w10__ehman1997": {
+        "control_median": 0.03874229121449349,
+        "control_p95": 0.17516680239287186,
+        "p_value_ge": 0.8940397350993378
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w10__kraus1994": {
+        "control_median": 0.1472456181729862,
+        "control_p95": 0.3500945170313875,
+        "p_value_ge": 0.5629139072847682
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w10__kraus1994": {
+        "control_median": 0.035767555487915284,
+        "control_p95": 0.1763018591812343,
+        "p_value_ge": 0.2980132450331126
+      },
+      "beam_gdec:E_joint_planet_orbit_uncorrected_w10": {
+        "control_median": 0.5743981787669598,
+        "control_p95": 1.137170620780509,
+        "p_value_ge": 0.1456953642384106
+      },
+      "beam_gdec:max_joint_planet_orbit_uncorrected_w10": {
+        "control_median": 0.1568552866804639,
+        "control_p95": 0.29471551754375497,
+        "p_value_ge": 0.033112582781456956
+      },
+      "beam_gdec:E_joint_planet_orbit_uncorrected_w10__software_zero_point": {
+        "control_median": 0.20044292839667163,
+        "control_p95": 0.6283819036091873,
+        "p_value_ge": 0.1456953642384106
+      },
+      "beam_gdec:max_joint_planet_orbit_uncorrected_w10__software_zero_point": {
+        "control_median": 0.08499200112916212,
+        "control_p95": 0.24830514364779063,
+        "p_value_ge": 0.026490066225165563
+      },
+      "beam_gdec:E_joint_planet_orbit_uncorrected_w10__ehman1997": {
+        "control_median": 2.5971597278684984,
+        "control_p95": 3.818790725252639,
+        "p_value_ge": 0.41721854304635764
+      },
+      "beam_gdec:max_joint_planet_orbit_uncorrected_w10__ehman1997": {
+        "control_median": 0.2551039223051305,
+        "control_p95": 0.3969142847524886,
+        "p_value_ge": 0.013245033112582781
+      },
+      "beam_gdec:E_joint_planet_orbit_uncorrected_w10__kraus1994": {
+        "control_median": 2.935352145859491,
+        "control_p95": 4.286402984051942,
+        "p_value_ge": 0.33774834437086093
+      },
+      "beam_gdec:max_joint_planet_orbit_uncorrected_w10__kraus1994": {
+        "control_median": 0.2684837782814481,
+        "control_p95": 0.4668686418864451,
+        "p_value_ge": 0.019867549668874173
+      },
+      "beam_gdec:E_rv_barycentre_corrected": {
+        "control_median": 2.6547946554757074,
+        "control_p95": 4.438398097456231,
+        "p_value_ge": 0.7748344370860927
+      },
+      "beam_gdec:E_rv_barycentre_corrected__software_zero_point": {
+        "control_median": 1.3257167609827363,
+        "control_p95": 2.369066699860649,
+        "p_value_ge": 0.5827814569536424
+      },
+      "beam_gdec:E_rv_barycentre_corrected__ehman1997": {
+        "control_median": 10.819424571270947,
+        "control_p95": 13.894610545531997,
+        "p_value_ge": 0.6887417218543046
+      },
+      "beam_gdec:E_rv_barycentre_corrected__kraus1994": {
+        "control_median": 12.159669207532763,
+        "control_p95": 15.587066384994335,
+        "p_value_ge": 0.8079470198675497
+      },
+      "beam_gdec:E_rv_planet_orbit_uncorrected": {
+        "control_median": 63.66779581959061,
+        "control_p95": 89.06550642009526,
+        "p_value_ge": 0.7152317880794702
+      },
+      "beam_gdec:E_rv_planet_orbit_uncorrected__software_zero_point": {
+        "control_median": 31.570624949304857,
+        "control_p95": 50.83763289188828,
+        "p_value_ge": 0.41721854304635764
+      },
+      "beam_gdec:E_rv_planet_orbit_uncorrected__ehman1997": {
+        "control_median": 212.93735538406065,
+        "control_p95": 268.3738780315935,
+        "p_value_ge": 0.7880794701986755
+      },
+      "beam_gdec:E_rv_planet_orbit_uncorrected__kraus1994": {
+        "control_median": 236.35326491974166,
+        "control_p95": 293.85214583901535,
+        "p_value_ge": 0.8079470198675497
+      },
+      "beam_gdec:E_rv_barycentre_corrected__nofloor": {
+        "control_median": 2.654794655468276,
+        "control_p95": 4.53192498021505,
+        "p_value_ge": 0.7748344370860927
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w1__nofloor": {
+        "control_median": 0.0016720213549760855,
+        "control_p95": 0.0072575833268951635,
+        "p_value_ge": 0.4966887417218543
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w1__nofloor": {
+        "control_median": 0.0008672634776327249,
+        "control_p95": 0.00537552216381619,
+        "p_value_ge": 0.45695364238410596
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w10__nofloor": {
+        "control_median": 0.016819835913116983,
+        "control_p95": 0.07084650721115354,
+        "p_value_ge": 0.47019867549668876
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w10__nofloor": {
+        "control_median": 0.008376851893525038,
+        "control_p95": 0.04925494653126257,
+        "p_value_ge": 0.4370860927152318
+      },
+      "beam_gdec:n_eff_rv_single": {
+        "control_median": 506.2942631301008,
+        "control_p95": 675.883928806083,
+        "p_value_ge": 0.7880794701986755
+      },
+      "beam_gdec:n_eff_rv_systemic": {
+        "control_median": 3.5481887990870673,
+        "control_p95": 6.562224916762714,
+        "p_value_ge": 0.5099337748344371
+      },
+      "beam_gdec:n_eff_rv_rv_variable": {
+        "control_median": 3.794368878229518,
+        "control_p95": 6.621284656132798,
+        "p_value_ge": 0.17880794701986755
+      },
+      "beam_gdec:E_rv_barycentre_corrected__rvclean": {
+        "control_median": 2.626016566281419,
+        "control_p95": 4.438398097456231,
+        "p_value_ge": 0.7615894039735099
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w1__rvclean": {
+        "control_median": 0.0016720284836095015,
+        "control_p95": 0.0072575833268992895,
+        "p_value_ge": 0.4966887417218543
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w1__rvclean": {
+        "control_median": 0.0008672634776327249,
+        "control_p95": 0.00537552216381619,
+        "p_value_ge": 0.45695364238410596
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w1__plx_none": {
+        "control_median": 0.001407316232303171,
+        "control_p95": 0.007003505609983672,
+        "p_value_ge": 0.37748344370860926
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w1__plx_none": {
+        "control_median": 0.0007888224324068735,
+        "control_p95": 0.00365898476014408,
+        "p_value_ge": 0.3708609271523179
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w1__plx_dr4_bias_syst": {
+        "control_median": 0.0018912690803996961,
+        "control_p95": 0.005809851961979078,
+        "p_value_ge": 0.5496688741721855
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w1__plx_dr4_bias_syst": {
+        "control_median": 0.0007956536162697101,
+        "control_p95": 0.0032743299951192347,
+        "p_value_ge": 0.4966887417218543
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w1__plx_cm_p20": {
+        "control_median": 0.0018211810310386038,
+        "control_p95": 0.0083032459987382,
+        "p_value_ge": 0.5827814569536424
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w1__plx_cm_p20": {
+        "control_median": 0.0009132806058069792,
+        "control_p95": 0.004587693379671345,
+        "p_value_ge": 0.5496688741721855
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w1__plx_cm_m20": {
+        "control_median": 0.0015287779083852314,
+        "control_p95": 0.006382056982100349,
+        "p_value_ge": 0.4304635761589404
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w1__plx_cm_m20": {
+        "control_median": 0.0009292311523787092,
+        "control_p95": 0.0043127183545391135,
+        "p_value_ge": 0.3708609271523179
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w1__altev": {
+        "control_median": 0.0017123448874312094,
+        "control_p95": 0.007036270551155718,
+        "p_value_ge": 0.5695364238410596
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w1__altev": {
+        "control_median": 0.0008455571342481481,
+        "control_p95": 0.005343285501235411,
+        "p_value_ge": 0.5761589403973509
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w1__indep": {
+        "control_median": 0.001672028508823063,
+        "control_p95": 0.007257583326848278,
+        "p_value_ge": 0.4966887417218543
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w1__indep": {
+        "control_median": 0.0008672634776327247,
+        "control_p95": 0.005375522163816198,
+        "p_value_ge": 0.45695364238410596
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w10__rvclean": {
+        "control_median": 0.016819835913116983,
+        "control_p95": 0.07084650721115354,
+        "p_value_ge": 0.47019867549668876
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w10__rvclean": {
+        "control_median": 0.008376851893525038,
+        "control_p95": 0.04925494653126257,
+        "p_value_ge": 0.4370860927152318
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w10__plx_none": {
+        "control_median": 0.013926757787088219,
+        "control_p95": 0.06701437906073951,
+        "p_value_ge": 0.3576158940397351
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w10__plx_none": {
+        "control_median": 0.00732214875147371,
+        "control_p95": 0.04073406480643567,
+        "p_value_ge": 0.3576158940397351
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w10__plx_dr4_bias_syst": {
+        "control_median": 0.018383838465466623,
+        "control_p95": 0.06010580260393187,
+        "p_value_ge": 0.5231788079470199
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w10__plx_dr4_bias_syst": {
+        "control_median": 0.00794390215514643,
+        "control_p95": 0.031467403398690336,
+        "p_value_ge": 0.46357615894039733
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w10__plx_cm_p20": {
+        "control_median": 0.01800022378028327,
+        "control_p95": 0.08107535398909424,
+        "p_value_ge": 0.5496688741721855
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w10__plx_cm_p20": {
+        "control_median": 0.00946049137149865,
+        "control_p95": 0.05394450215783883,
+        "p_value_ge": 0.5298013245033113
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w10__plx_cm_m20": {
+        "control_median": 0.015150467970438487,
+        "control_p95": 0.06448619121094903,
+        "p_value_ge": 0.3973509933774834
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w10__plx_cm_m20": {
+        "control_median": 0.008489506962269565,
+        "control_p95": 0.043679640738284176,
+        "p_value_ge": 0.3443708609271523
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w10__altev": {
+        "control_median": 0.016006256416541315,
+        "control_p95": 0.07270439792723551,
+        "p_value_ge": 0.5496688741721855
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w10__altev": {
+        "control_median": 0.007605564265472265,
+        "control_p95": 0.04628224797212887,
+        "p_value_ge": 0.6158940397350994
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w10__indep": {
+        "control_median": 0.016819629060596926,
+        "control_p95": 0.07084650720940887,
+        "p_value_ge": 0.47019867549668876
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w10__indep": {
+        "control_median": 0.008376851893525042,
+        "control_p95": 0.04925494653126257,
+        "p_value_ge": 0.4370860927152318
+      }
+    },
+    "l_positive": {
+      "mendez2025_loc:n_eff": {
+        "control_median": 2091.87311743129,
+        "control_p95": 3453.8296492592067,
+        "p_value_ge": 0.29264214046822745
+      },
+      "mendez2025_loc:n_eff_with_rv": {
+        "control_median": 104.78521998544872,
+        "control_p95": 143.39852730138114,
+        "p_value_ge": 0.5066889632107023
+      },
+      "mendez2025_loc:E_ell_w1": {
+        "control_median": 0.33786049436535814,
+        "control_p95": 0.8952922072749406,
+        "p_value_ge": 0.14381270903010032
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w1": {
+        "control_median": 5.448369471712472e-06,
+        "control_p95": 0.0021222001276574483,
+        "p_value_ge": 0.10535117056856187
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w1": {
+        "control_median": 3.879424022344926e-06,
+        "control_p95": 0.00185106705992971,
+        "p_value_ge": 0.09531772575250837
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w1__software_zero_point": {
+        "control_median": 5.8344753408058905e-08,
+        "control_p95": 0.0004259774011503136,
+        "p_value_ge": 0.11371237458193979
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w1__software_zero_point": {
+        "control_median": 4.834857972210858e-08,
+        "control_p95": 0.0003815956768980259,
+        "p_value_ge": 0.11872909698996656
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w1__ehman1997": {
+        "control_median": 0.0006747768604808476,
+        "control_p95": 0.00816450281748678,
+        "p_value_ge": 0.520066889632107
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w1__ehman1997": {
+        "control_median": 0.0004388610593818621,
+        "control_p95": 0.006818130263701475,
+        "p_value_ge": 0.4698996655518395
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w1__kraus1994": {
+        "control_median": 0.0008444451876961453,
+        "control_p95": 0.011589407759486773,
+        "p_value_ge": 0.23745819397993312
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w1__kraus1994": {
+        "control_median": 0.0005354122817419408,
+        "control_p95": 0.009077514509161253,
+        "p_value_ge": 0.23745819397993312
+      },
+      "mendez2025_loc:E_joint_planet_orbit_uncorrected_w1": {
+        "control_median": 0.0027161917826357064,
+        "control_p95": 0.03804431359580439,
+        "p_value_ge": 0.09866220735785954
+      },
+      "mendez2025_loc:max_joint_planet_orbit_uncorrected_w1": {
+        "control_median": 0.0021466785206228104,
+        "control_p95": 0.02843397180656056,
+        "p_value_ge": 0.15217391304347827
+      },
+      "mendez2025_loc:E_joint_planet_orbit_uncorrected_w1__software_zero_point": {
+        "control_median": 0.0001842797779974113,
+        "control_p95": 0.021375380616890094,
+        "p_value_ge": 0.051839464882943144
+      },
+      "mendez2025_loc:max_joint_planet_orbit_uncorrected_w1__software_zero_point": {
+        "control_median": 0.00012844938293916946,
+        "control_p95": 0.018020150236226593,
+        "p_value_ge": 0.05852842809364549
+      },
+      "mendez2025_loc:E_joint_planet_orbit_uncorrected_w1__ehman1997": {
+        "control_median": 0.03363653688583747,
+        "control_p95": 0.10508665213039081,
+        "p_value_ge": 0.33612040133779264
+      },
+      "mendez2025_loc:max_joint_planet_orbit_uncorrected_w1__ehman1997": {
+        "control_median": 0.015848857144199775,
+        "control_p95": 0.05279343882622533,
+        "p_value_ge": 0.17725752508361203
+      },
+      "mendez2025_loc:E_joint_planet_orbit_uncorrected_w1__kraus1994": {
+        "control_median": 0.040204351669739895,
+        "control_p95": 0.11193754850483992,
+        "p_value_ge": 0.23411371237458195
+      },
+      "mendez2025_loc:max_joint_planet_orbit_uncorrected_w1__kraus1994": {
+        "control_median": 0.01774561608668966,
+        "control_p95": 0.056466745519565556,
+        "p_value_ge": 0.2157190635451505
+      },
+      "mendez2025_loc:E_ell_w10": {
+        "control_median": 3.4292620917297434,
+        "control_p95": 8.918022665441915,
+        "p_value_ge": 0.14715719063545152
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w10": {
+        "control_median": 4.047686023145531e-05,
+        "control_p95": 0.020262743151374375,
+        "p_value_ge": 0.09197324414715718
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w10": {
+        "control_median": 3.6263703548580446e-05,
+        "control_p95": 0.01798174367761178,
+        "p_value_ge": 0.09698996655518395
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w10__software_zero_point": {
+        "control_median": 5.919494970188547e-07,
+        "control_p95": 0.0049243833403091455,
+        "p_value_ge": 0.09531772575250837
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w10__software_zero_point": {
+        "control_median": 5.46169929428012e-07,
+        "control_p95": 0.004009288341371577,
+        "p_value_ge": 0.0903010033444816
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w10__ehman1997": {
+        "control_median": 0.007468746800327365,
+        "control_p95": 0.08048685300825749,
+        "p_value_ge": 0.5719063545150501
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w10__ehman1997": {
+        "control_median": 0.004769809529145154,
+        "control_p95": 0.06933230722001611,
+        "p_value_ge": 0.5518394648829431
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w10__kraus1994": {
+        "control_median": 0.008792980460816086,
+        "control_p95": 0.10503569780106906,
+        "p_value_ge": 0.2842809364548495
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w10__kraus1994": {
+        "control_median": 0.005894913836129168,
+        "control_p95": 0.08480701190164357,
+        "p_value_ge": 0.3076923076923077
+      },
+      "mendez2025_loc:E_joint_planet_orbit_uncorrected_w10": {
+        "control_median": 0.03352231125121331,
+        "control_p95": 0.36690672320494244,
+        "p_value_ge": 0.11872909698996656
+      },
+      "mendez2025_loc:max_joint_planet_orbit_uncorrected_w10": {
+        "control_median": 0.025612918171614252,
+        "control_p95": 0.2987949533507244,
+        "p_value_ge": 0.1939799331103679
+      },
+      "mendez2025_loc:E_joint_planet_orbit_uncorrected_w10__software_zero_point": {
+        "control_median": 0.001962563729376239,
+        "control_p95": 0.18783907406923542,
+        "p_value_ge": 0.048494983277591976
+      },
+      "mendez2025_loc:max_joint_planet_orbit_uncorrected_w10__software_zero_point": {
+        "control_median": 0.0016763082749525829,
+        "control_p95": 0.16918892309127223,
+        "p_value_ge": 0.06856187290969899
+      },
+      "mendez2025_loc:E_joint_planet_orbit_uncorrected_w10__ehman1997": {
+        "control_median": 0.3547584350297895,
+        "control_p95": 1.000181723213782,
+        "p_value_ge": 0.4080267558528428
+      },
+      "mendez2025_loc:max_joint_planet_orbit_uncorrected_w10__ehman1997": {
+        "control_median": 0.16912095827245913,
+        "control_p95": 0.47808157407991214,
+        "p_value_ge": 0.3093645484949833
+      },
+      "mendez2025_loc:E_joint_planet_orbit_uncorrected_w10__kraus1994": {
+        "control_median": 0.3965486755125176,
+        "control_p95": 1.1125062407412576,
+        "p_value_ge": 0.30434782608695654
+      },
+      "mendez2025_loc:max_joint_planet_orbit_uncorrected_w10__kraus1994": {
+        "control_median": 0.18260533325466718,
+        "control_p95": 0.5173742836386245,
+        "p_value_ge": 0.35785953177257523
+      },
+      "mendez2025_loc:E_rv_barycentre_corrected": {
+        "control_median": 0.4397173209920675,
+        "control_p95": 1.2331344259749024,
+        "p_value_ge": 0.20903010033444816
+      },
+      "mendez2025_loc:E_rv_barycentre_corrected__software_zero_point": {
+        "control_median": 0.19462144921300606,
+        "control_p95": 0.6272463797421235,
+        "p_value_ge": 0.4013377926421405
+      },
+      "mendez2025_loc:E_rv_barycentre_corrected__ehman1997": {
+        "control_median": 2.245824865252006,
+        "control_p95": 3.5796624503126413,
+        "p_value_ge": 0.5702341137123745
+      },
+      "mendez2025_loc:E_rv_barycentre_corrected__kraus1994": {
+        "control_median": 2.690686542039173,
+        "control_p95": 4.301145673049318,
+        "p_value_ge": 0.6120401337792643
+      },
+      "mendez2025_loc:E_rv_planet_orbit_uncorrected": {
+        "control_median": 11.837266153375936,
+        "control_p95": 19.432165474915532,
+        "p_value_ge": 0.21237458193979933
+      },
+      "mendez2025_loc:E_rv_planet_orbit_uncorrected__software_zero_point": {
+        "control_median": 5.631443337826804,
+        "control_p95": 10.793568854032722,
+        "p_value_ge": 0.07357859531772576
+      },
+      "mendez2025_loc:E_rv_planet_orbit_uncorrected__ehman1997": {
+        "control_median": 44.972748799401714,
+        "control_p95": 60.64670366141657,
+        "p_value_ge": 0.774247491638796
+      },
+      "mendez2025_loc:E_rv_planet_orbit_uncorrected__kraus1994": {
+        "control_median": 51.26664443508173,
+        "control_p95": 68.48343416081912,
+        "p_value_ge": 0.8862876254180602
+      },
+      "mendez2025_loc:E_rv_barycentre_corrected__nofloor": {
+        "control_median": 0.4397173209920675,
+        "control_p95": 1.2298090072642103,
+        "p_value_ge": 0.20903010033444816
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w1__nofloor": {
+        "control_median": 4.707230602366023e-06,
+        "control_p95": 0.0021222001276574483,
+        "p_value_ge": 0.10535117056856187
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w1__nofloor": {
+        "control_median": 3.8625879360752796e-06,
+        "control_p95": 0.00185106705992971,
+        "p_value_ge": 0.09531772575250837
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w10__nofloor": {
+        "control_median": 4.025696926799315e-05,
+        "control_p95": 0.020262743151374375,
+        "p_value_ge": 0.09197324414715718
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w10__nofloor": {
+        "control_median": 3.619988800572415e-05,
+        "control_p95": 0.01798174367761178,
+        "p_value_ge": 0.09698996655518395
+      },
+      "mendez2025_loc:n_eff_rv_single": {
+        "control_median": 102.91469305029037,
+        "control_p95": 141.18441753528012,
+        "p_value_ge": 0.520066889632107
+      },
+      "mendez2025_loc:n_eff_rv_systemic": {
+        "control_median": 0.6456348289466876,
+        "control_p95": 2.206760128804573,
+        "p_value_ge": 0.5066889632107023
+      },
+      "mendez2025_loc:n_eff_rv_rv_variable": {
+        "control_median": 0.7355350294471905,
+        "control_p95": 2.4360371272756445,
+        "p_value_ge": 0.17391304347826086
+      },
+      "mendez2025_loc:E_rv_barycentre_corrected__rvclean": {
+        "control_median": 0.4271269805608615,
+        "control_p95": 1.2326778834522565,
+        "p_value_ge": 0.2040133779264214
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w1__rvclean": {
+        "control_median": 4.707230602366023e-06,
+        "control_p95": 0.001965508725981911,
+        "p_value_ge": 0.10367892976588629
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w1__rvclean": {
+        "control_median": 3.8625879360752796e-06,
+        "control_p95": 0.0017100815337535928,
+        "p_value_ge": 0.09364548494983277
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w1__plx_none": {
+        "control_median": 3.1464502011636967e-06,
+        "control_p95": 0.0018233208896261796,
+        "p_value_ge": 0.06856187290969899
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w1__plx_none": {
+        "control_median": 2.607393509110229e-06,
+        "control_p95": 0.001506318539005739,
+        "p_value_ge": 0.07190635451505016
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w1__plx_dr4_bias_syst": {
+        "control_median": 1.622202625243898e-05,
+        "control_p95": 0.0022217022801854875,
+        "p_value_ge": 0.13043478260869565
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w1__plx_dr4_bias_syst": {
+        "control_median": 1.2394680476782158e-05,
+        "control_p95": 0.0018310630012291806,
+        "p_value_ge": 0.1354515050167224
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w1__plx_cm_p20": {
+        "control_median": 5.944290530768322e-06,
+        "control_p95": 0.0023264983191925047,
+        "p_value_ge": 0.13043478260869565
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w1__plx_cm_p20": {
+        "control_median": 5.002809946494428e-06,
+        "control_p95": 0.002094201067628642,
+        "p_value_ge": 0.11371237458193979
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w1__plx_cm_m20": {
+        "control_median": 3.4983039393459503e-06,
+        "control_p95": 0.001802590204068582,
+        "p_value_ge": 0.08193979933110368
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w1__plx_cm_m20": {
+        "control_median": 3.277687289868155e-06,
+        "control_p95": 0.0016004662612117714,
+        "p_value_ge": 0.08361204013377926
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w1__altev": {
+        "control_median": 5.448184373344605e-06,
+        "control_p95": 0.0021762990418118695,
+        "p_value_ge": 0.13879598662207357
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w1__altev": {
+        "control_median": 4.233389703535919e-06,
+        "control_p95": 0.0017344415682685945,
+        "p_value_ge": 0.1354515050167224
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w1__indep": {
+        "control_median": 5.448369471711117e-06,
+        "control_p95": 0.0021222001276549156,
+        "p_value_ge": 0.10535117056856187
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w1__indep": {
+        "control_median": 3.879424022344926e-06,
+        "control_p95": 0.0018510670599297101,
+        "p_value_ge": 0.09531772575250837
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w10__rvclean": {
+        "control_median": 4.025696926799315e-05,
+        "control_p95": 0.02004951382336494,
+        "p_value_ge": 0.0903010033444816
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w10__rvclean": {
+        "control_median": 3.619988800572415e-05,
+        "control_p95": 0.017812487122716623,
+        "p_value_ge": 0.09531772575250837
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w10__plx_none": {
+        "control_median": 3.4281031811740646e-05,
+        "control_p95": 0.017224745917551465,
+        "p_value_ge": 0.06521739130434782
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w10__plx_none": {
+        "control_median": 2.7914983814226856e-05,
+        "control_p95": 0.014855143577963472,
+        "p_value_ge": 0.07692307692307693
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w10__plx_dr4_bias_syst": {
+        "control_median": 0.00014425006706251335,
+        "control_p95": 0.022019586224740203,
+        "p_value_ge": 0.12040133779264214
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w10__plx_dr4_bias_syst": {
+        "control_median": 0.00010603863786856686,
+        "control_p95": 0.017808679989202478,
+        "p_value_ge": 0.12207357859531773
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w10__plx_cm_p20": {
+        "control_median": 7.089691346479491e-05,
+        "control_p95": 0.023767318201078157,
+        "p_value_ge": 0.12876254180602006
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w10__plx_cm_p20": {
+        "control_median": 5.5519417876262444e-05,
+        "control_p95": 0.021203903135474628,
+        "p_value_ge": 0.11371237458193979
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w10__plx_cm_m20": {
+        "control_median": 3.734525042734095e-05,
+        "control_p95": 0.019268456938109604,
+        "p_value_ge": 0.07859531772575251
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w10__plx_cm_m20": {
+        "control_median": 3.400196430243011e-05,
+        "control_p95": 0.01684448122053264,
+        "p_value_ge": 0.07525083612040134
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w10__altev": {
+        "control_median": 4.350028029158222e-05,
+        "control_p95": 0.019017389369129382,
+        "p_value_ge": 0.15384615384615385
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w10__altev": {
+        "control_median": 3.7115789237888286e-05,
+        "control_p95": 0.01725031109308121,
+        "p_value_ge": 0.15551839464882944
+      },
+      "mendez2025_loc:E_joint_barycentre_corrected_w10__indep": {
+        "control_median": 4.0476860231451e-05,
+        "control_p95": 0.020262743151370884,
+        "p_value_ge": 0.09197324414715718
+      },
+      "mendez2025_loc:max_joint_barycentre_corrected_w10__indep": {
+        "control_median": 3.6263703548580446e-05,
+        "control_p95": 0.01798174367761178,
+        "p_value_ge": 0.09698996655518395
+      },
+      "beam:n_eff": {
+        "control_median": 9702.275690523857,
+        "control_p95": 18049.17852542643,
+        "p_value_ge": 0.2525083612040134
+      },
+      "beam:n_eff_with_rv": {
+        "control_median": 499.26629358882525,
+        "control_p95": 699.7770132989816,
+        "p_value_ge": 0.3411371237458194
+      },
+      "beam:E_ell_w1": {
+        "control_median": 1.4697031007110914,
+        "control_p95": 4.656122310243648,
+        "p_value_ge": 0.1688963210702341
+      },
+      "beam:E_joint_barycentre_corrected_w1": {
+        "control_median": 0.0004969306488172488,
+        "control_p95": 0.007592259379661704,
+        "p_value_ge": 0.24749163879598662
+      },
+      "beam:max_joint_barycentre_corrected_w1": {
+        "control_median": 0.00032094353223907044,
+        "control_p95": 0.005345121027915385,
+        "p_value_ge": 0.24247491638795987
+      },
+      "beam:E_joint_barycentre_corrected_w1__software_zero_point": {
+        "control_median": 5.871381407972301e-05,
+        "control_p95": 0.0026136959976249645,
+        "p_value_ge": 0.28929765886287623
+      },
+      "beam:max_joint_barycentre_corrected_w1__software_zero_point": {
+        "control_median": 4.56199796628187e-05,
+        "control_p95": 0.0019402108633739398,
+        "p_value_ge": 0.3093645484949833
+      },
+      "beam:E_joint_barycentre_corrected_w1__ehman1997": {
+        "control_median": 0.007308510956993886,
+        "control_p95": 0.0312457090343183,
+        "p_value_ge": 0.25752508361204013
+      },
+      "beam:max_joint_barycentre_corrected_w1__ehman1997": {
+        "control_median": 0.0028459675639057594,
+        "control_p95": 0.016672194250392527,
+        "p_value_ge": 0.5785953177257525
+      },
+      "beam:E_joint_barycentre_corrected_w1__kraus1994": {
+        "control_median": 0.008511203024283426,
+        "control_p95": 0.03848611127661593,
+        "p_value_ge": 0.3494983277591973
+      },
+      "beam:max_joint_barycentre_corrected_w1__kraus1994": {
+        "control_median": 0.0033186084095232367,
+        "control_p95": 0.021874183317809655,
+        "p_value_ge": 0.225752508361204
+      },
+      "beam:E_joint_planet_orbit_uncorrected_w1": {
+        "control_median": 0.03944552985509331,
+        "control_p95": 0.11097241421460449,
+        "p_value_ge": 0.13210702341137123
+      },
+      "beam:max_joint_planet_orbit_uncorrected_w1": {
+        "control_median": 0.015643772118244956,
+        "control_p95": 0.05010163614594753,
+        "p_value_ge": 0.12207357859531773
+      },
+      "beam:E_joint_planet_orbit_uncorrected_w1__software_zero_point": {
+        "control_median": 0.00990343138602372,
+        "control_p95": 0.0649976387078666,
+        "p_value_ge": 0.10367892976588629
+      },
+      "beam:max_joint_planet_orbit_uncorrected_w1__software_zero_point": {
+        "control_median": 0.005067572727267566,
+        "control_p95": 0.0365588078580959,
+        "p_value_ge": 0.05518394648829431
+      },
+      "beam:E_joint_planet_orbit_uncorrected_w1__ehman1997": {
+        "control_median": 0.18344268918339846,
+        "control_p95": 0.40192986912729917,
+        "p_value_ge": 0.3494983277591973
+      },
+      "beam:max_joint_planet_orbit_uncorrected_w1__ehman1997": {
+        "control_median": 0.03510398942631576,
+        "control_p95": 0.08419636557453727,
+        "p_value_ge": 0.6053511705685619
+      },
+      "beam:E_joint_planet_orbit_uncorrected_w1__kraus1994": {
+        "control_median": 0.19802485377162912,
+        "control_p95": 0.43372265400211124,
+        "p_value_ge": 0.32274247491638797
+      },
+      "beam:max_joint_planet_orbit_uncorrected_w1__kraus1994": {
+        "control_median": 0.03595307849070376,
+        "control_p95": 0.08621921396366021,
+        "p_value_ge": 0.637123745819398
+      },
+      "beam:E_ell_w10": {
+        "control_median": 14.912794207719239,
+        "control_p95": 47.29532772972309,
+        "p_value_ge": 0.15551839464882944
+      },
+      "beam:E_joint_barycentre_corrected_w10": {
+        "control_median": 0.005247204143450529,
+        "control_p95": 0.07557034807823396,
+        "p_value_ge": 0.23578595317725753
+      },
+      "beam:max_joint_barycentre_corrected_w10": {
+        "control_median": 0.0031699166301043624,
+        "control_p95": 0.05109885691072594,
+        "p_value_ge": 0.23745819397993312
+      },
+      "beam:E_joint_barycentre_corrected_w10__software_zero_point": {
+        "control_median": 0.0006576218365064565,
+        "control_p95": 0.025544003738777445,
+        "p_value_ge": 0.23578595317725753
+      },
+      "beam:max_joint_barycentre_corrected_w10__software_zero_point": {
+        "control_median": 0.0004883066658104516,
+        "control_p95": 0.02036869365885879,
+        "p_value_ge": 0.2625418060200669
+      },
+      "beam:E_joint_barycentre_corrected_w10__ehman1997": {
+        "control_median": 0.07208806321871841,
+        "control_p95": 0.30881233692956384,
+        "p_value_ge": 0.28762541806020064
+      },
+      "beam:max_joint_barycentre_corrected_w10__ehman1997": {
+        "control_median": 0.02947803505757797,
+        "control_p95": 0.16210311654618895,
+        "p_value_ge": 0.5284280936454849
+      },
+      "beam:E_joint_barycentre_corrected_w10__kraus1994": {
+        "control_median": 0.08698560465406302,
+        "control_p95": 0.36133146429382274,
+        "p_value_ge": 0.3177257525083612
+      },
+      "beam:max_joint_barycentre_corrected_w10__kraus1994": {
+        "control_median": 0.034610126910871016,
+        "control_p95": 0.19936368083095737,
+        "p_value_ge": 0.2976588628762542
+      },
+      "beam:E_joint_planet_orbit_uncorrected_w10": {
+        "control_median": 0.4032356209846035,
+        "control_p95": 1.0851223867760207,
+        "p_value_ge": 0.16220735785953178
+      },
+      "beam:max_joint_planet_orbit_uncorrected_w10": {
+        "control_median": 0.1697929671564267,
+        "control_p95": 0.47844804984952777,
+        "p_value_ge": 0.16220735785953178
+      },
+      "beam:E_joint_planet_orbit_uncorrected_w10__software_zero_point": {
+        "control_median": 0.0978627929966514,
+        "control_p95": 0.6776463499175395,
+        "p_value_ge": 0.09531772575250837
+      },
+      "beam:max_joint_planet_orbit_uncorrected_w10__software_zero_point": {
+        "control_median": 0.05806258756791202,
+        "control_p95": 0.3817929436466025,
+        "p_value_ge": 0.06521739130434782
+      },
+      "beam:E_joint_planet_orbit_uncorrected_w10__ehman1997": {
+        "control_median": 1.8463045269146718,
+        "control_p95": 4.023414816141566,
+        "p_value_ge": 0.19230769230769232
+      },
+      "beam:max_joint_planet_orbit_uncorrected_w10__ehman1997": {
+        "control_median": 0.3442983418564002,
+        "control_p95": 0.7169410229044881,
+        "p_value_ge": 0.05016722408026756
+      },
+      "beam:E_joint_planet_orbit_uncorrected_w10__kraus1994": {
+        "control_median": 1.9916596894819327,
+        "control_p95": 4.416537927946895,
+        "p_value_ge": 0.15384615384615385
+      },
+      "beam:max_joint_planet_orbit_uncorrected_w10__kraus1994": {
+        "control_median": 0.3596914898944111,
+        "control_p95": 0.7365400478745808,
+        "p_value_ge": 0.03177257525083612
+      },
+      "beam:E_rv_barycentre_corrected": {
+        "control_median": 2.3532616545789837,
+        "control_p95": 4.723498314123371,
+        "p_value_ge": 0.3745819397993311
+      },
+      "beam:E_rv_barycentre_corrected__software_zero_point": {
+        "control_median": 1.099072782355004,
+        "control_p95": 2.3863109745258786,
+        "p_value_ge": 0.2826086956521739
+      },
+      "beam:E_rv_barycentre_corrected__ehman1997": {
+        "control_median": 10.75341034131095,
+        "control_p95": 15.371705996583911,
+        "p_value_ge": 0.362876254180602
+      },
+      "beam:E_rv_barycentre_corrected__kraus1994": {
+        "control_median": 12.932729629607884,
+        "control_p95": 17.535970754539782,
+        "p_value_ge": 0.5133779264214047
+      },
+      "beam:E_rv_planet_orbit_uncorrected": {
+        "control_median": 56.0301136031516,
+        "control_p95": 93.52895618426409,
+        "p_value_ge": 0.28595317725752506
+      },
+      "beam:E_rv_planet_orbit_uncorrected__software_zero_point": {
+        "control_median": 27.16687399537976,
+        "control_p95": 50.91938119921098,
+        "p_value_ge": 0.1354515050167224
+      },
+      "beam:E_rv_planet_orbit_uncorrected__ehman1997": {
+        "control_median": 211.77966320229717,
+        "control_p95": 285.2087190385004,
+        "p_value_ge": 0.4013377926421405
+      },
+      "beam:E_rv_planet_orbit_uncorrected__kraus1994": {
+        "control_median": 241.37831421237445,
+        "control_p95": 322.61473802710526,
+        "p_value_ge": 0.5317725752508361
+      },
+      "beam:E_rv_barycentre_corrected__nofloor": {
+        "control_median": 2.3603171322489427,
+        "control_p95": 4.8374983913706515,
+        "p_value_ge": 0.3762541806020067
+      },
+      "beam:E_joint_barycentre_corrected_w1__nofloor": {
+        "control_median": 0.0004969306488172488,
+        "control_p95": 0.007592259373103861,
+        "p_value_ge": 0.24749163879598662
+      },
+      "beam:max_joint_barycentre_corrected_w1__nofloor": {
+        "control_median": 0.00032094353223907044,
+        "control_p95": 0.005345121027915385,
+        "p_value_ge": 0.24247491638795987
+      },
+      "beam:E_joint_barycentre_corrected_w10__nofloor": {
+        "control_median": 0.005247204143450529,
+        "control_p95": 0.07557034807823396,
+        "p_value_ge": 0.23578595317725753
+      },
+      "beam:max_joint_barycentre_corrected_w10__nofloor": {
+        "control_median": 0.0031699166301043624,
+        "control_p95": 0.05109885691072594,
+        "p_value_ge": 0.23745819397993312
+      },
+      "beam:n_eff_rv_single": {
+        "control_median": 491.8967753018987,
+        "control_p95": 692.7644015572586,
+        "p_value_ge": 0.35785953177257523
+      },
+      "beam:n_eff_rv_systemic": {
+        "control_median": 3.5619198186195247,
+        "control_p95": 6.900425409296056,
+        "p_value_ge": 0.30267558528428096
+      },
+      "beam:n_eff_rv_rv_variable": {
+        "control_median": 3.932362311785751,
+        "control_p95": 7.413753583396767,
+        "p_value_ge": 0.11204013377926421
+      },
+      "beam:E_rv_barycentre_corrected__rvclean": {
+        "control_median": 2.334515004024648,
+        "control_p95": 4.7012898026489305,
+        "p_value_ge": 0.36789297658862874
+      },
+      "beam:E_joint_barycentre_corrected_w1__rvclean": {
+        "control_median": 0.00048741776757499556,
+        "control_p95": 0.007592259379661704,
+        "p_value_ge": 0.24414715719063546
+      },
+      "beam:max_joint_barycentre_corrected_w1__rvclean": {
+        "control_median": 0.0003144134259386523,
+        "control_p95": 0.005345121027915385,
+        "p_value_ge": 0.2391304347826087
+      },
+      "beam:E_joint_barycentre_corrected_w1__plx_none": {
+        "control_median": 0.0004134002732176355,
+        "control_p95": 0.006498559685434646,
+        "p_value_ge": 0.1806020066889632
+      },
+      "beam:max_joint_barycentre_corrected_w1__plx_none": {
+        "control_median": 0.00029403416204636253,
+        "control_p95": 0.004596139990751427,
+        "p_value_ge": 0.1956521739130435
+      },
+      "beam:E_joint_barycentre_corrected_w1__plx_dr4_bias_syst": {
+        "control_median": 0.0008121110622609156,
+        "control_p95": 0.006466321460415416,
+        "p_value_ge": 0.3110367892976589
+      },
+      "beam:max_joint_barycentre_corrected_w1__plx_dr4_bias_syst": {
+        "control_median": 0.00047441291973024114,
+        "control_p95": 0.003972437807347697,
+        "p_value_ge": 0.3093645484949833
+      },
+      "beam:E_joint_barycentre_corrected_w1__plx_cm_p20": {
+        "control_median": 0.0005738276550979119,
+        "control_p95": 0.00781061491003716,
+        "p_value_ge": 0.32608695652173914
+      },
+      "beam:max_joint_barycentre_corrected_w1__plx_cm_p20": {
+        "control_median": 0.0003942890678430139,
+        "control_p95": 0.005108135667313016,
+        "p_value_ge": 0.3311036789297659
+      },
+      "beam:E_joint_barycentre_corrected_w1__plx_cm_m20": {
+        "control_median": 0.00045398083642778444,
+        "control_p95": 0.00697014642475741,
+        "p_value_ge": 0.21237458193979933
+      },
+      "beam:max_joint_barycentre_corrected_w1__plx_cm_m20": {
+        "control_median": 0.00029441658766962144,
+        "control_p95": 0.004938927106097042,
+        "p_value_ge": 0.20903010033444816
+      },
+      "beam:E_joint_barycentre_corrected_w1__altev": {
+        "control_median": 0.0005388853199535656,
+        "control_p95": 0.007989775758933105,
+        "p_value_ge": 0.3177257525083612
+      },
+      "beam:max_joint_barycentre_corrected_w1__altev": {
+        "control_median": 0.0003426075215537233,
+        "control_p95": 0.005956745851692452,
+        "p_value_ge": 0.3729096989966555
+      },
+      "beam:E_joint_barycentre_corrected_w1__indep": {
+        "control_median": 0.0004969306488167158,
+        "control_p95": 0.007592259378251301,
+        "p_value_ge": 0.24749163879598662
+      },
+      "beam:max_joint_barycentre_corrected_w1__indep": {
+        "control_median": 0.00032094353223807313,
+        "control_p95": 0.005345121027915395,
+        "p_value_ge": 0.24247491638795987
+      },
+      "beam:E_joint_barycentre_corrected_w10__rvclean": {
+        "control_median": 0.005018241688110851,
+        "control_p95": 0.07557034807823396,
+        "p_value_ge": 0.23244147157190637
+      },
+      "beam:max_joint_barycentre_corrected_w10__rvclean": {
+        "control_median": 0.0030942304233610995,
+        "control_p95": 0.05109885691072594,
+        "p_value_ge": 0.23411371237458195
+      },
+      "beam:E_joint_barycentre_corrected_w10__plx_none": {
+        "control_median": 0.003789140726288004,
+        "control_p95": 0.059116338680350725,
+        "p_value_ge": 0.18227424749163879
+      },
+      "beam:max_joint_barycentre_corrected_w10__plx_none": {
+        "control_median": 0.0025267020973112264,
+        "control_p95": 0.04584140575523193,
+        "p_value_ge": 0.20735785953177258
+      },
+      "beam:E_joint_barycentre_corrected_w10__plx_dr4_bias_syst": {
+        "control_median": 0.008410457147248666,
+        "control_p95": 0.06821017356267746,
+        "p_value_ge": 0.28595317725752506
+      },
+      "beam:max_joint_barycentre_corrected_w10__plx_dr4_bias_syst": {
+        "control_median": 0.004673272553368946,
+        "control_p95": 0.04149134696902958,
+        "p_value_ge": 0.31270903010033446
+      },
+      "beam:E_joint_barycentre_corrected_w10__plx_cm_p20": {
+        "control_median": 0.0058433991748053915,
+        "control_p95": 0.08035476969886289,
+        "p_value_ge": 0.29431438127090304
+      },
+      "beam:max_joint_barycentre_corrected_w10__plx_cm_p20": {
+        "control_median": 0.003882856804807295,
+        "control_p95": 0.05653562641311281,
+        "p_value_ge": 0.30267558528428096
+      },
+      "beam:E_joint_barycentre_corrected_w10__plx_cm_m20": {
+        "control_median": 0.004844657731809242,
+        "control_p95": 0.06933149153403972,
+        "p_value_ge": 0.205685618729097
+      },
+      "beam:max_joint_barycentre_corrected_w10__plx_cm_m20": {
+        "control_median": 0.00294336912715772,
+        "control_p95": 0.052863770045580856,
+        "p_value_ge": 0.1956521739130435
+      },
+      "beam:E_joint_barycentre_corrected_w10__altev": {
+        "control_median": 0.005449543689243625,
+        "control_p95": 0.06961028105184751,
+        "p_value_ge": 0.31605351170568563
+      },
+      "beam:max_joint_barycentre_corrected_w10__altev": {
+        "control_median": 0.0031699166301043624,
+        "control_p95": 0.046030380404825155,
+        "p_value_ge": 0.38461538461538464
+      },
+      "beam:E_joint_barycentre_corrected_w10__indep": {
+        "control_median": 0.0052472041434487105,
+        "control_p95": 0.07557034807823396,
+        "p_value_ge": 0.23578595317725753
+      },
+      "beam:max_joint_barycentre_corrected_w10__indep": {
+        "control_median": 0.0031699166301043637,
+        "control_p95": 0.05109885691072594,
+        "p_value_ge": 0.23745819397993312
+      },
+      "beam_gdec:n_eff": {
+        "control_median": 8304.19540279967,
+        "control_p95": 15457.291729266419,
+        "p_value_ge": 0.2508361204013378
+      },
+      "beam_gdec:n_eff_with_rv": {
+        "control_median": 428.3512505578691,
+        "control_p95": 600.9146839283226,
+        "p_value_ge": 0.362876254180602
+      },
+      "beam_gdec:E_ell_w1": {
+        "control_median": 1.2559168667721563,
+        "control_p95": 3.989777838769431,
+        "p_value_ge": 0.16220735785953178
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w1": {
+        "control_median": 0.0004524590083186151,
+        "control_p95": 0.0065654199235265975,
+        "p_value_ge": 0.25418060200668896
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w1": {
+        "control_median": 0.0002986769350616871,
+        "control_p95": 0.004084157101727567,
+        "p_value_ge": 0.27424749163879597
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w1__software_zero_point": {
+        "control_median": 5.7525515610545866e-05,
+        "control_p95": 0.002101924757550909,
+        "p_value_ge": 0.31605351170568563
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w1__software_zero_point": {
+        "control_median": 4.260237442954283e-05,
+        "control_p95": 0.001691552596192653,
+        "p_value_ge": 0.3210702341137124
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w1__ehman1997": {
+        "control_median": 0.0064136363147035465,
+        "control_p95": 0.02462607137973393,
+        "p_value_ge": 0.26421404682274247
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w1__ehman1997": {
+        "control_median": 0.0023962472395571512,
+        "control_p95": 0.013380118250189853,
+        "p_value_ge": 0.560200668896321
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w1__kraus1994": {
+        "control_median": 0.0076571939888103345,
+        "control_p95": 0.03195763591593969,
+        "p_value_ge": 0.32441471571906355
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w1__kraus1994": {
+        "control_median": 0.0028057466994040924,
+        "control_p95": 0.018289698693039747,
+        "p_value_ge": 0.18561872909698995
+      },
+      "beam_gdec:E_joint_planet_orbit_uncorrected_w1": {
+        "control_median": 0.03314752625391606,
+        "control_p95": 0.09537284275506455,
+        "p_value_ge": 0.06020066889632107
+      },
+      "beam_gdec:max_joint_planet_orbit_uncorrected_w1": {
+        "control_median": 0.012905352290992409,
+        "control_p95": 0.043146090463711456,
+        "p_value_ge": 0.08695652173913043
+      },
+      "beam_gdec:E_joint_planet_orbit_uncorrected_w1__software_zero_point": {
+        "control_median": 0.00877126392076913,
+        "control_p95": 0.053920760140372635,
+        "p_value_ge": 0.0802675585284281
+      },
+      "beam_gdec:max_joint_planet_orbit_uncorrected_w1__software_zero_point": {
+        "control_median": 0.00463975560302066,
+        "control_p95": 0.028828846232709163,
+        "p_value_ge": 0.038461538461538464
+      },
+      "beam_gdec:E_joint_planet_orbit_uncorrected_w1__ehman1997": {
+        "control_median": 0.15498333029008882,
+        "control_p95": 0.3395082098440523,
+        "p_value_ge": 0.32608695652173914
+      },
+      "beam_gdec:max_joint_planet_orbit_uncorrected_w1__ehman1997": {
+        "control_median": 0.029445903442201268,
+        "control_p95": 0.07078941724513817,
+        "p_value_ge": 0.5066889632107023
+      },
+      "beam_gdec:E_joint_planet_orbit_uncorrected_w1__kraus1994": {
+        "control_median": 0.1709684297540966,
+        "control_p95": 0.38054990584375964,
+        "p_value_ge": 0.29264214046822745
+      },
+      "beam_gdec:max_joint_planet_orbit_uncorrected_w1__kraus1994": {
+        "control_median": 0.030462929755159088,
+        "control_p95": 0.07842885914986801,
+        "p_value_ge": 0.5250836120401338
+      },
+      "beam_gdec:E_ell_w10": {
+        "control_median": 12.701876134153643,
+        "control_p95": 40.23192321621939,
+        "p_value_ge": 0.1505016722408027
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w10": {
+        "control_median": 0.004789563918618787,
+        "control_p95": 0.058078283293706685,
+        "p_value_ge": 0.24749163879598662
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w10": {
+        "control_median": 0.0029850993980827622,
+        "control_p95": 0.03812399779327564,
+        "p_value_ge": 0.26421404682274247
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w10__software_zero_point": {
+        "control_median": 0.000598016817022646,
+        "control_p95": 0.023561772476808785,
+        "p_value_ge": 0.2608695652173913
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w10__software_zero_point": {
+        "control_median": 0.00044219796432332,
+        "control_p95": 0.01628262770104355,
+        "p_value_ge": 0.26421404682274247
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w10__ehman1997": {
+        "control_median": 0.06356086175609654,
+        "control_p95": 0.25891671718623593,
+        "p_value_ge": 0.2976588628762542
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w10__ehman1997": {
+        "control_median": 0.024018809850824895,
+        "control_p95": 0.13119959432030096,
+        "p_value_ge": 0.6304347826086957
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w10__kraus1994": {
+        "control_median": 0.07607870403333447,
+        "control_p95": 0.31409702591259286,
+        "p_value_ge": 0.2842809364548495
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w10__kraus1994": {
+        "control_median": 0.029575419975481767,
+        "control_p95": 0.17604935342040834,
+        "p_value_ge": 0.25752508361204013
+      },
+      "beam_gdec:E_joint_planet_orbit_uncorrected_w10": {
+        "control_median": 0.34889236250918626,
+        "control_p95": 0.9255531950273705,
+        "p_value_ge": 0.07023411371237458
+      },
+      "beam_gdec:max_joint_planet_orbit_uncorrected_w10": {
+        "control_median": 0.14008885684414474,
+        "control_p95": 0.4002072534476661,
+        "p_value_ge": 0.1020066889632107
+      },
+      "beam_gdec:E_joint_planet_orbit_uncorrected_w10__software_zero_point": {
+        "control_median": 0.0910577771582492,
+        "control_p95": 0.5564084830210326,
+        "p_value_ge": 0.08193979933110368
+      },
+      "beam_gdec:max_joint_planet_orbit_uncorrected_w10__software_zero_point": {
+        "control_median": 0.04921116592722653,
+        "control_p95": 0.2765825087510537,
+        "p_value_ge": 0.048494983277591976
+      },
+      "beam_gdec:E_joint_planet_orbit_uncorrected_w10__ehman1997": {
+        "control_median": 1.5636913678846027,
+        "control_p95": 3.4359570636239374,
+        "p_value_ge": 0.14715719063545152
+      },
+      "beam_gdec:max_joint_planet_orbit_uncorrected_w10__ehman1997": {
+        "control_median": 0.28997793543540606,
+        "control_p95": 0.605091630488941,
+        "p_value_ge": 0.021739130434782608
+      },
+      "beam_gdec:E_joint_planet_orbit_uncorrected_w10__kraus1994": {
+        "control_median": 1.7117585829863096,
+        "control_p95": 3.828930959677579,
+        "p_value_ge": 0.11371237458193979
+      },
+      "beam_gdec:max_joint_planet_orbit_uncorrected_w10__kraus1994": {
+        "control_median": 0.3012960494309651,
+        "control_p95": 0.6423146916523401,
+        "p_value_ge": 0.01839464882943144
+      },
+      "beam_gdec:E_rv_barycentre_corrected": {
+        "control_median": 2.0197467652707264,
+        "control_p95": 4.053743464705389,
+        "p_value_ge": 0.3963210702341137
+      },
+      "beam_gdec:E_rv_barycentre_corrected__software_zero_point": {
+        "control_median": 0.9542440352267326,
+        "control_p95": 1.9978990580843656,
+        "p_value_ge": 0.3277591973244147
+      },
+      "beam_gdec:E_rv_barycentre_corrected__ehman1997": {
+        "control_median": 9.208403135095491,
+        "control_p95": 13.034760339677522,
+        "p_value_ge": 0.3762541806020067
+      },
+      "beam_gdec:E_rv_barycentre_corrected__kraus1994": {
+        "control_median": 11.060571010739626,
+        "control_p95": 15.124007960728646,
+        "p_value_ge": 0.6387959866220736
+      },
+      "beam_gdec:E_rv_planet_orbit_uncorrected": {
+        "control_median": 47.58147928506645,
+        "control_p95": 79.70258294734879,
+        "p_value_ge": 0.27591973244147155
+      },
+      "beam_gdec:E_rv_planet_orbit_uncorrected__software_zero_point": {
+        "control_median": 23.350056612095564,
+        "control_p95": 43.50948262215495,
+        "p_value_ge": 0.15551839464882944
+      },
+      "beam_gdec:E_rv_planet_orbit_uncorrected__ehman1997": {
+        "control_median": 181.49200635966938,
+        "control_p95": 245.40910720429682,
+        "p_value_ge": 0.43478260869565216
+      },
+      "beam_gdec:E_rv_planet_orbit_uncorrected__kraus1994": {
+        "control_median": 207.0705397364224,
+        "control_p95": 275.91438049146365,
+        "p_value_ge": 0.5535117056856187
+      },
+      "beam_gdec:E_rv_barycentre_corrected__nofloor": {
+        "control_median": 2.021257962240795,
+        "control_p95": 4.060428403134225,
+        "p_value_ge": 0.39297658862876256
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w1__nofloor": {
+        "control_median": 0.0004524590083186151,
+        "control_p95": 0.0065654199235265975,
+        "p_value_ge": 0.25418060200668896
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w1__nofloor": {
+        "control_median": 0.0002986769350616871,
+        "control_p95": 0.004084157101727567,
+        "p_value_ge": 0.27424749163879597
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w10__nofloor": {
+        "control_median": 0.00478898310523977,
+        "control_p95": 0.058078283293706685,
+        "p_value_ge": 0.24749163879598662
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w10__nofloor": {
+        "control_median": 0.0029850993980827622,
+        "control_p95": 0.03812399779327564,
+        "p_value_ge": 0.26421404682274247
+      },
+      "beam_gdec:n_eff_rv_single": {
+        "control_median": 421.1551799704583,
+        "control_p95": 594.4995149938168,
+        "p_value_ge": 0.3745819397993311
+      },
+      "beam_gdec:n_eff_rv_systemic": {
+        "control_median": 3.115169294984779,
+        "control_p95": 5.971064256909778,
+        "p_value_ge": 0.38294314381270905
+      },
+      "beam_gdec:n_eff_rv_rv_variable": {
+        "control_median": 3.31377068489755,
+        "control_p95": 6.296256635400988,
+        "p_value_ge": 0.11872909698996656
+      },
+      "beam_gdec:E_rv_barycentre_corrected__rvclean": {
+        "control_median": 1.9958991252067735,
+        "control_p95": 4.04460716606506,
+        "p_value_ge": 0.3879598662207358
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w1__rvclean": {
+        "control_median": 0.00045157868324073006,
+        "control_p95": 0.0065654199235265975,
+        "p_value_ge": 0.2508361204013378
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w1__rvclean": {
+        "control_median": 0.00029479277411168496,
+        "control_p95": 0.004084157101727567,
+        "p_value_ge": 0.2709030100334448
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w1__plx_none": {
+        "control_median": 0.0003794987130905694,
+        "control_p95": 0.0053527587425620275,
+        "p_value_ge": 0.1939799331103679
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w1__plx_none": {
+        "control_median": 0.0002390397774629557,
+        "control_p95": 0.0037952923028246664,
+        "p_value_ge": 0.20735785953177258
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w1__plx_dr4_bias_syst": {
+        "control_median": 0.0007573768584998902,
+        "control_p95": 0.004992607479833605,
+        "p_value_ge": 0.31270903010033446
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w1__plx_dr4_bias_syst": {
+        "control_median": 0.00040432134346587626,
+        "control_p95": 0.0032077309300247445,
+        "p_value_ge": 0.3377926421404682
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w1__plx_cm_p20": {
+        "control_median": 0.0005097407067955587,
+        "control_p95": 0.006561752917646667,
+        "p_value_ge": 0.33444816053511706
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w1__plx_cm_p20": {
+        "control_median": 0.0003556727764895113,
+        "control_p95": 0.004309373385358618,
+        "p_value_ge": 0.34448160535117056
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w1__plx_cm_m20": {
+        "control_median": 0.00042396247367694625,
+        "control_p95": 0.00581611231149821,
+        "p_value_ge": 0.21237458193979933
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w1__plx_cm_m20": {
+        "control_median": 0.00026358251204422484,
+        "control_p95": 0.0038541473727647063,
+        "p_value_ge": 0.21906354515050167
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w1__altev": {
+        "control_median": 0.00048543052240214836,
+        "control_p95": 0.00647541853844823,
+        "p_value_ge": 0.33612040133779264
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w1__altev": {
+        "control_median": 0.00031545357476554537,
+        "control_p95": 0.0043404050657412565,
+        "p_value_ge": 0.38294314381270905
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w1__indep": {
+        "control_median": 0.00045245787075519535,
+        "control_p95": 0.006565419923509026,
+        "p_value_ge": 0.25418060200668896
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w1__indep": {
+        "control_median": 0.00029867693506168785,
+        "control_p95": 0.004084157101727566,
+        "p_value_ge": 0.27424749163879597
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w10__rvclean": {
+        "control_median": 0.0046976735930351204,
+        "control_p95": 0.05807828329370666,
+        "p_value_ge": 0.24414715719063546
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w10__rvclean": {
+        "control_median": 0.0028996455428598363,
+        "control_p95": 0.03812399779327564,
+        "p_value_ge": 0.2608695652173913
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w10__plx_none": {
+        "control_median": 0.003638168816233289,
+        "control_p95": 0.05015488229950907,
+        "p_value_ge": 0.20066889632107024
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w10__plx_none": {
+        "control_median": 0.00225754367408879,
+        "control_p95": 0.039416923590214745,
+        "p_value_ge": 0.21070234113712374
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w10__plx_dr4_bias_syst": {
+        "control_median": 0.007425312746802015,
+        "control_p95": 0.054582597629195984,
+        "p_value_ge": 0.28762541806020064
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w10__plx_dr4_bias_syst": {
+        "control_median": 0.0038445128021539765,
+        "control_p95": 0.03461835295237374,
+        "p_value_ge": 0.3177257525083612
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w10__plx_cm_p20": {
+        "control_median": 0.005579835818370186,
+        "control_p95": 0.0659619560352346,
+        "p_value_ge": 0.2976588628762542
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w10__plx_cm_p20": {
+        "control_median": 0.0034720415325706286,
+        "control_p95": 0.042171393765416565,
+        "p_value_ge": 0.3210702341137124
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w10__plx_cm_m20": {
+        "control_median": 0.004141024311228404,
+        "control_p95": 0.0559898853554227,
+        "p_value_ge": 0.21070234113712374
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w10__plx_cm_m20": {
+        "control_median": 0.0025793200729430925,
+        "control_p95": 0.043311304141736916,
+        "p_value_ge": 0.21070234113712374
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w10__altev": {
+        "control_median": 0.004766593830286679,
+        "control_p95": 0.054803947727332075,
+        "p_value_ge": 0.32274247491638797
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w10__altev": {
+        "control_median": 0.003005131847261638,
+        "control_p95": 0.03697089118273575,
+        "p_value_ge": 0.39297658862876256
+      },
+      "beam_gdec:E_joint_barycentre_corrected_w10__indep": {
+        "control_median": 0.004789563918618794,
+        "control_p95": 0.05807828329211828,
+        "p_value_ge": 0.24749163879598662
+      },
+      "beam_gdec:max_joint_barycentre_corrected_w10__indep": {
+        "control_median": 0.0029850993980827622,
+        "control_p95": 0.03812399779327564,
+        "p_value_ge": 0.26421404682274247
+      }
+    }
+  },
+  "familywise": {
+    "all": {
+      "n_statistics": 228,
+      "wow_min_p": 0.015401540154015401,
+      "wow_min_p_statistic": "beam_gdec:max_joint_planet_orbit_uncorrected_w10__kraus1994",
+      "familywise_p": 0.39053905390539057
+    },
+    "strict_tolerance": {
+      "n_statistics": 168,
+      "wow_min_p": 0.05720572057205721,
+      "wow_min_p_statistic": "mendez2025_loc:E_joint_barycentre_corrected_w1__plx_none",
+      "familywise_p": 0.6028602860286029
+    },
+    "primary_velocity_strict": {
+      "n_statistics": 21,
+      "wow_min_p": 0.0858085808580858,
+      "wow_min_p_statistic": "mendez2025_loc:E_joint_barycentre_corrected_w10",
+      "familywise_p": 0.3146314631463146
+    }
+  },
+  "n_controls_with_anomalies": 908,
+  "wow_anomaly_flags": {
+    "exoplanet_candidates": [],
+    "hephaistos_preselected_dr3": [
+      6765810274284056064
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "endpoint": "https://gea.esac.esa.int/tap-server/tap",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/47567027-f61b-11f1-8544-bc97e148b76b-O",
+  "adql": "SELECT source_id, gaia_candidate_id, gaia_confirmed_id, known_system, origin, solution_type FROM gaiadr4.gaia_exoplanet_candidates",
+  "attempt": 1,
+  "retrieved_utc": "2026-12-12T11:00:55.686158+00:00",
+  "n_bytes": 617605
+}

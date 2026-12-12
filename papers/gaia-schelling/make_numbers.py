@@ -113,6 +113,8 @@ def main(argv=None):
           macro("ChanKms", f(C.CHANNEL_KMS, 2)),
           macro("TolBary", f(C.RV_TOLERANCES["barycentre_corrected"], 2)),
           macro("TolOrbit", f(C.RV_TOLERANCES["planet_orbit_uncorrected"], 2)),
+          macro("RvFloor", f(C.RV_ERROR_FLOOR_KMS, 1)),
+          macro("PlxCmShift", f(C.PARALLAX_COMMON_SHIFT_MAS, 2)),
           macro("LOPeak", f(wv["120.1"]["f2LO_printed_mhz"], 3))]
     names = {"earth_targeted_topocentric": "Earth", "lsr_schoenrich2010": "Lsr",
              "galactic_rest_astropy_v4": "Gal", "cmb_planck2018": "Cmb"}
@@ -348,6 +350,40 @@ def revision_macros(frame, wow, ctl, inj, wf, stars) -> list[str]:
         kk = f"E_joint_barycentre_corrected_w{w}"
         r = ctl["metrics"].get(f"beam_gdec:{kk}") if ctl else None
         m += [macro(f"EJoint{wn}Gdec", g(sg.get(kk))), macro(f"EJoint{wn}GdecP", f(r["p_value_ge"], 2) if r else PENDING)]
+    # control calibration of every sensitivity variant (same treatment on the controls):
+    # parallax treatments, independent-events union, alternative supernova constants,
+    # common-mode parallax shifts, and the RV-error floor removed
+    for tag, nm, with_value in (("plx_none", "PlxNone", False), ("plx_dr4_bias_syst", "PlxSyst", False),
+                                ("indep", "Indep", False), ("altev", "AltEvVar", True),
+                                ("plx_cm_p20", "CmPlus", True), ("plx_cm_m20", "CmMinus", True),
+                                ("nofloor", "Nofloor", True)):
+        kk = f"E_joint_barycentre_corrected_w1__{tag}"
+        r = ctl["metrics"].get(f"beam:{kk}") if ctl else None
+        if with_value:  # value macros for the pre-existing tags were emitted in the loop above
+            m.append(macro(f"EJointOneBeam{nm}", g(sb.get(kk))))
+        m.append(macro(f"EJointOneBeam{nm}P", f(r["p_value_ge"], 2) if r else PENDING))
+    # systemic-velocity audit from the star table itself, and the stellar classification of
+    # the radial-velocity sample (classprob_dsc_combmod_star)
+    sid_all = np.asarray(stars["source_id"]).astype(np.int64)
+    has_sys = np.array([str(v).strip().lower() in ("true", "1") for v in stars["has_systemic_rv"]]) \
+        if "has_systemic_rv" in stars.colnames else np.zeros(len(stars), bool)
+    n_sys_diff = 0
+    if "radial_velocity_sys" in stars.colnames:
+        rv_c = np.asarray(stars["radial_velocity"], float)
+        rv_s = np.asarray(stars["radial_velocity_sys"], float)
+        n_sys_diff = int((has_sys & np.isfinite(rv_s) & np.isfinite(rv_c) & (np.abs(rv_s - rv_c) > 1e-4)).sum())
+    m += [macro("NSysStars", str(int(has_sys.sum()))),
+          macro("NSysDiff", str(n_sys_diff))]
+    rv_fin = np.isfinite(np.asarray(stars["radial_velocity"], float))
+    if "classprob_dsc_combmod_star" in stars.colnames:
+        cp = np.asarray(stars["classprob_dsc_combmod_star"], float)
+        cp_rv = cp[rv_fin & np.isfinite(cp)]
+        m += [macro("NRvStarsFinite", f"{int(rv_fin.sum()):,}".replace(",", "{,}")),
+              macro("NRvClassprobFinite", f"{cp_rv.size:,}".replace(",", "{,}")),
+              macro("NRvClassprobOne", f"{int((cp_rv == 1.0).sum()):,}".replace(",", "{,}"))]
+    else:
+        m += [macro("NRvStarsFinite", PENDING), macro("NRvClassprobFinite", PENDING),
+              macro("NRvClassprobOne", PENDING)]
     m += [macro("NEffGdec", thou(wow["summary"]["beam_gdec"]["n_eff"])),
           macro("NRvSingle", thou(sb["n_eff_rv_single"])), macro("NRvSystemic", g(sb["n_eff_rv_systemic"], 2)),
           macro("NRvVariable", g(sb["n_eff_rv_rv_variable"], 2)),
@@ -421,6 +457,11 @@ def revision_macros(frame, wow, ctl, inj, wf, stars) -> list[str]:
               macro("GeoMaxDp", g(max(v["max_abs_dp_ell"] for v in gc["effect_on_statistics"].values()), 2)),
               macro("GeoJointBefore", g(gc["effect_on_statistics"]["w1"]["E_joint_contrib_before"], 3)),
               macro("GeoJointAfter", g(gc["effect_on_statistics"]["w1"]["E_joint_contrib_after"], 3))]
+        full = all("max_abs_dp_ell_full" in v for v in gc["effect_on_statistics"].values())
+        m += [macro("GeoMaxDtauRadial", g(gc.get("max_dtau_radial_yr"), 2) if full else PENDING),
+              macro("GeoMaxDtauTangential", g(gc.get("max_dtau_tangential_yr"), 2) if full else PENDING),
+              macro("GeoMaxDpFull", g(max(v["max_abs_dp_ell_full"] for v in gc["effect_on_statistics"].values()), 2) if full else PENDING),
+              macro("GeoJointAfterFull", g(gc["effect_on_statistics"]["w1"]["E_joint_contrib_after_full"], 3) if full else PENDING)]
     return m
 
 
@@ -464,6 +505,8 @@ def write_tables(wf: Path):
     if not p.exists():
         return
     t = Table.read(str(p), format="ascii.csv")
+    from research.gaia_dr4 import joint as _J
+    eff_rv, eff_rve = _J.effective_rv(t)
     poe = np.nan_to_num(np.asarray(t["parallax_over_error"], float))
     mb = np.asarray(t["m_beam"], float)
     out = []
@@ -471,8 +514,8 @@ def write_tables(wf: Path):
         pe = np.nan_to_num(np.asarray(t[f"p_ell_{e['name']}_w10"], float))
         sel = np.flatnonzero((poe > 20) & (pe > 0.5) & (mb > 0.05))
         for i in sel:
-            rv = t["radial_velocity"][i]
-            rvs = "--" if not np.isfinite(float(rv)) else f"${float(rv):+.1f}\\pm{float(t['radial_velocity_error'][i]):.1f}$"
+            rv = eff_rv[i]
+            rvs = "--" if not np.isfinite(float(rv)) else f"${float(rv):+.1f}\\pm{float(eff_rve[i]):.1f}$"
             out.append(f"{t['source_id'][i]} & {event_label(e['name'])} & {1000 * t['d_med_kpc'][i]:.2f} & "
                        f"{t['tcross_' + e['name']][i]:.1f} & {pe[i]:.2f} & {mb[i]:.2f} & {rvs} \\\\")
     (tdir / "near_coincidences.tex").write_text("\n".join(out) + ("\n" if out else "% none\n"), encoding="utf-8")
