@@ -1,0 +1,53 @@
+{
+  "ref_epoch": 2017.5,
+  "n_stars": 457,
+  "min_beam_weight": 0.5,
+  "events": {
+    "SN1006": {
+      "max_dtau_motion_yr": 43830.0465094608,
+      "median_dtau_motion_yr": 489.92325100888684,
+      "median_sigma_tau_from_event_distance_yr": 65.14684684257907,
+      "max_ratio_motion_to_event_spread": 186.65987122615383,
+      "max_dtau_per_arcmin_event_position_yr": 2.0587668455985897
+    },
+    "Crab_SN1054": {
+      "max_dtau_motion_yr": 49409.844762049586,
+      "median_dtau_motion_yr": 967.6705500177079,
+      "median_sigma_tau_from_event_distance_yr": 12.292677541593955,
+      "max_ratio_motion_to_event_spread": 1776.9837615139154,
+      "max_dtau_per_arcmin_event_position_yr": 0.6732755776949709
+    },
+    "SN1181_Pa30": {
+      "max_dtau_motion_yr": 47009.37913895563,
+      "median_dtau_motion_yr": 822.2143202541658,
+      "median_sigma_tau_from_event_distance_yr": 35.888314305649025,
+      "max_ratio_motion_to_event_spread": 501.24674871508245,
+      "max_dtau_per_arcmin_event_position_yr": 1.8406193878951818
+    },
+    "Tycho_SN1572": {
+      "max_dtau_motion_yr": 45076.10487190509,
+      "median_dtau_motion_yr": 768.1910227169006,
+      "median_sigma_tau_from_event_distance_yr": 88.34691997026096,
+      "max_ratio_motion_to_event_spread": 160.40409322209467,
+      "max_dtau_per_arcmin_event_position_yr": 2.585122536910241
+    },
+    "Kepler_SN1604": {
+      "max_dtau_motion_yr": 38738.4722625368,
+      "median_dtau_motion_yr": 91.95839913186373,
+      "median_sigma_tau_from_event_distance_yr": 34.9784864435355,
+      "max_ratio_motion_to_event_spread": 51.587863178133965,
+      "max_dtau_per_arcmin_event_position_yr": 4.838568695648273
+    },
+    "CasA": {
+      "max_dtau_motion_yr": 43577.79721980934,
+      "median_dtau_motion_yr": 720.3050089750716,
+      "median_sigma_tau_from_event_distance_yr": 45.25041298034549,
+      "max_ratio_motion_to_event_spread": 281.72583063575325,
+      "max_dtau_per_arcmin_event_position_yr": 2.9020756902496094
+    }
+  },
+  "max_dtau_motion_yr": 49409.844762049586,
+  "max_ratio_motion_to_event_spread": 1776.9837615139154,
+  "max_dtau_per_arcmin_yr": 4.838568695648273,
+  "doppler_convention_difference_kms": 0.011768140858862353
+}

@@ -1,18 +1,22 @@
 cff-version: 1.2.0
-title: "Forensic Bounds and Identifiability Limits on the Origin of the Wow! Signal — reproducibility package"
-version: 1.0.0
+title: "Was the Wow! Signal a Hydrogen-Line Beacon? A Reconstruction of the 1977 Frequency Frame and a Gaia DR4 SETI Ellipsoid Test — code, data products and manuscript"
+version: 2.0.0
 doi: 10.5281/zenodo.23301789
 authors:
   - family-names: Shaad
     given-names: Zubayer Hasan
     affiliation: "Government Tolaram College, Bangladesh"
+    orcid: "https://orcid.org/0009-0002-2322-8553"
   - family-names: Khan
     given-names: S M Shadman
     affiliation: "Govt. Sundarban Adarsha College, Bangladesh"
+    orcid: "https://orcid.org/0009-0009-8153-6352"
 license: MIT
 keywords:
   - Wow! signal
   - SETI
   - technosignatures
   - radio astronomy
+  - Gaia DR4
+  - SETI Ellipsoid
   - reproducibility

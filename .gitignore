@@ -15,3 +15,7 @@ __pycache__/
 *.fits
 *.tiff
 *.tif
+
+# Gaia DR4 pipeline: unpacked or downloaded working files (re-created by the scripts)
+results/
+research/sources/mendez_arecibo/
