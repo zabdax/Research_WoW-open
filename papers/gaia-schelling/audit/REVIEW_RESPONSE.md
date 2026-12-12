@@ -114,7 +114,7 @@ Verdicts: **correct** (applied), **partly correct** (applied with a different tr
 - **Reproducibility links.**
   - The public archive is https://github.com/zabdax/Research_WoW-open, with the derived outputs of
     the run in `data/gaia_dr4/run_48934591141/`.
-  - Its Zenodo concept DOI is 10.5281/zenodo.23301789; the release v2.0.0 mints the version DOI.
+  - Its Zenodo concept DOI is 10.5281/zenodo.23301789; release v2.0.0 is 10.5281/zenodo.25120683.
 
 ## Referee 2 (directive)
 

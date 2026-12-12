@@ -10,6 +10,8 @@ Code, data products and manuscripts of an independent research project on the 19
 a Gaia DR4 SETI Ellipsoid Test* (Shaad & Khan), in [`papers/gaia-schelling/`](papers/gaia-schelling/)
 (source, compiled PDF, figures, tables, referee-revision audit).
 
+**Archive:** release v2.0.0 is [doi:10.5281/zenodo.25120683](https://doi.org/10.5281/zenodo.25120683).
+
 | Path | Contents |
 |---|---|
 | `research/gaia_dr4/` | Analysis code: 1977 second-LO reconstruction, frame test, Gaia DR4 queries, SETI Ellipsoid union, control fields, injection-recovery, anomaly layers |
