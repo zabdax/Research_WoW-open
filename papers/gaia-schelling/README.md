@@ -36,7 +36,7 @@ Every number in `manuscript.tex` is a macro defined in `numbers.tex`, or a row o
 - Authors: Shaad and Khan, from the paper-rev2 author block (ORCIDs, affiliations, e-mails). Both authors have confirmed (2026-12-11).
 - AI-use disclosure: drafted in the acknowledgements; the authors should confirm the wording.
 - Gaia DR4 is cited as Gaia Collaboration, Brown, Vallenari et al. 2026, arXiv:2612.06191 (accepted in A&A); add the journal reference once published.
-- Zenodo: the public archive is Research_WoW-open, concept DOI 10.5281/zenodo.23301789; release v2.1.0 of that repository carries the version DOI cited in the paper (filled in when the release is minted).
+- Zenodo: the public archive is Research_WoW-open, concept DOI 10.5281/zenodo.23301789; release v2.1.0 of that repository is archived as 10.5281/zenodo.25125050, the version DOI cited in the paper.
 - Every reference in `references.bib` was checked against its arXiv or Crossref record on 2026-12-11.
 
 ## Referee revision (branch `referee-revision`)

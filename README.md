@@ -10,7 +10,7 @@ Code, data products and manuscripts of an independent research project on the 19
 a Gaia DR4 SETI Ellipsoid Test* (Shaad & Khan), in [`papers/gaia-schelling/`](papers/gaia-schelling/)
 (source, compiled PDF, figures, tables, referee-revision audit).
 
-**Archive:** release v2.1.0 (version DOI filled in on minting; earlier release v2.0.0 is [doi:10.5281/zenodo.25120683](https://doi.org/10.5281/zenodo.25120683)).
+**Archive:** release v2.1.0 is [doi:10.5281/zenodo.25125050](https://doi.org/10.5281/zenodo.25125050) (earlier release v2.0.0 is [doi:10.5281/zenodo.25120683](https://doi.org/10.5281/zenodo.25120683)).
 
 | Path | Contents |
 |---|---|
