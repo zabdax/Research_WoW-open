@@ -124,6 +124,7 @@ def star_probabilities(t: Table, n_mc: int = 512, seed: int = C.RNG_SEED, chunk:
             for s_ in (C.PARALLAX_COMMON_SHIFT_MAS, -C.PARALLAX_COMMON_SHIFT_MAS):
                 res[f"p_ell_any_w{w:g}__{_cm_tag(s_)}"] = np.full(n, np.nan)
             res[f"p_ell_any_w{w:g}__altev"] = np.full(n, np.nan)
+            res[f"p_ell_any_w{w:g}__{C.NOVA_TAG}"] = np.full(n, np.nan)
             for tag in ("plx_infl_lo", "plx_infl_mid", "plx_infl_hi",
                         "plx_horn_p", "plx_horn_m", "plx_grad_ra", "plx_grad_dec"):
                 res[f"p_ell_any_w{w:g}__{tag}"] = np.full(n, np.nan)
@@ -175,6 +176,9 @@ def star_probabilities(t: Table, n_mc: int = 512, seed: int = C.RNG_SEED, chunk:
                 post2 = P.DistancePosterior(pj, ej, zp=0.0)
                 for w in C.REACTION_WINDOWS_YR:
                     res[f"p_ell_any_w{w:g}__altev"][jj] = _union(post2, C.events_variant("alt"), w)
+                # historical novae: a separate set of Schelling events, same posterior and seeds
+                for w in C.REACTION_WINDOWS_YR:
+                    res[f"p_ell_any_w{w:g}__{C.NOVA_TAG}"][jj] = _union(post2, C.NOVAE, w)
                 # multiplicative parallaxError inflation (DR4 Sect. 7.4 range 1.05-1.3)
                 for tag, f_ in zip(("plx_infl_lo", "plx_infl_mid", "plx_infl_hi"),
                                    C.PARALLAX_INFLATION_FACTORS):

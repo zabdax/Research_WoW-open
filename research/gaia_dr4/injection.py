@@ -36,17 +36,17 @@ from . import joint as J
 KEY = "max_joint_barycentre_corrected_w{w:g}"
 
 
-def control_values(controls_dir: str) -> dict:
+def control_values(controls_dir: str, key_suffix: str = "") -> dict:
     recs = []
     for fn in glob.glob(str(Path(controls_dir) / "**" / "controls_chunk*.jsonl"), recursive=True):
         recs += [json.loads(l) for l in Path(fn).read_text().splitlines() if l.strip()]
     good = [r for r in recs if "summary" in r]
-    return {f"w{w:g}": np.array([r["summary"]["beam"][KEY.format(w=w)] for r in good], float)
+    return {f"w{w:g}": np.array([r["summary"]["beam"][KEY.format(w=w) + key_suffix] for r in good], float)
             for w in C.REACTION_WINDOWS_YR}
 
 
-def control_thresholds(controls_dir: str, quantiles=(95, 99)) -> dict:
-    vals = control_values(controls_dir)
+def control_thresholds(controls_dir: str, quantiles=(95, 99), key_suffix: str = "") -> dict:
+    vals = control_values(controls_dir, key_suffix)
     out = {"n_controls": int(len(next(iter(vals.values()))))}
     for w, v in vals.items():
         out[w] = {f"p{q}": float(np.percentile(v, q)) for q in quantiles}
@@ -102,7 +102,9 @@ def plant(stars: Table, n_per: int, rng: np.random.Generator, pool: int = 20) ->
         for w in C.REACTION_WINDOWS_YR:
             D = P.sample_event_distance(ev["dist"], n_per, rng)
             t_e = ev["t_earth"] + ev["t_err"] * rng.standard_normal(n_per)
-            lag = rng.uniform(0.0, w, n_per)
+            # the lag cannot exceed the time since the event was seen (matters only for events
+            # within a window of 1977, e.g. V1500 Cyg; identical draws otherwise)
+            lag = rng.uniform(0.0, np.minimum(w, C.EVENT_YEAR - t_e), n_per)
             tau = C.EVENT_YEAR - lag - t_e
             # position first (beam-weighted), then the distance at that position, then the
             # template pool nearest in distance supplies the measurement errors
@@ -161,16 +163,19 @@ def _wilson(k: int, n: int, z: float = 1.959964) -> tuple[float, float]:
 
 
 def run(stars_csv: str, controls_dir: str, out_dir: str, n_per: int = 500, n_mc: int = 512,
-        seed: int = C.RNG_SEED + 99) -> dict:
+        seed: int = C.RNG_SEED + 99, key_suffix: str = "") -> dict:
+    """key_suffix selects the control statistic that sets the thresholds ("" for the supernovae,
+    "__novae" for the nova set; C.EVENTS must then hold the same event set)."""
     stars = J.load_csv(Path(stars_csv))
     rng = np.random.default_rng(seed)
-    thr = control_thresholds(controls_dir)
-    cvals = control_values(controls_dir)
+    thr = control_thresholds(controls_dir, key_suffix=key_suffix)
+    cvals = control_values(controls_dir, key_suffix)
     inj = plant(stars, n_per, rng)
     probs = J.star_probabilities(inj, n_mc=n_mc)
     m = np.asarray(inj["m_beam"], float)
     pr = np.nan_to_num(probs["p_rv_barycentre_corrected"])
-    res = {"n_per_event_window": n_per, "n_injected": len(inj), "thresholds": thr, "windows": {}}
+    res = {"n_per_event_window": n_per, "n_injected": len(inj), "thresholds": thr, "windows": {},
+           "events": [e["name"] for e in C.EVENTS], "key_suffix": key_suffix}
     inj["p_rv"] = pr
     inj["completeness_rv"] = completeness(stars, np.asarray(inj["d_true_kpc"], float))
     for w in C.REACTION_WINDOWS_YR:

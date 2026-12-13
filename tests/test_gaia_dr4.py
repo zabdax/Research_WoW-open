@@ -482,3 +482,31 @@ def test_velocity_unit_conversion_in_geometry_checks():
     from research.gaia_dr4 import geometry_checks as G
     # 1 km/s for 1 Myr is 1.0227 pc
     assert 1e6 * G.KMS_TO_KPC_PER_YR * 1e3 == pytest.approx(1.0227, rel=1e-3)
+
+
+def test_nova_set_follows_selection_rule():
+    assert len(C.NOVAE) == 8
+    assert all(e["v_peak"] <= 2.0 and 1890 < e["t_earth"] < C.EVENT_YEAR for e in C.NOVAE)
+    assert C.events_variant(C.NOVA_TAG) is C.NOVAE
+    assert {e["name"] for e in C.NOVAE}.isdisjoint({e["name"] for e in C.EVENTS})
+
+
+def test_nova_aquilae_shell_lies_near_100pc_in_the_beam():
+    ev = next(e for e in C.NOVAE if e["name"].startswith("V603_Aql"))
+    c = np.cos(F.horn_centres("mendez2025")["pos"].separation(SkyCoord(ev["ra"], ev["dec"])).rad)
+    tau = C.EVENT_YEAR - ev["t_earth"]
+    d0 = P.ellipsoid_distance_for_delay(tau, ev["dist"][0], c)        # lag 0
+    d10 = P.ellipsoid_distance_for_delay(tau - 10, ev["dist"][0], c)  # lag 10 yr
+    assert 0.085 < d10 < d0 < 0.11
+
+
+def test_nova_union_matches_single_event_marginal():
+    ev = next(e for e in C.NOVAE if e["name"].startswith("V603_Aql"))
+    sc = F.horn_centres("mendez2025")["pos"]
+    star = SkyCoord([sc.ra], [sc.dec])
+    post = P.DistancePosterior(np.array([10.4]), np.array([0.05]), zp=0.0)  # ~96 pc
+    u_all = P.ellipsoid_union_prob(star, post, [ev], 10.0, n_ev=256)
+    p_one, _ = P.ellipsoid_match_prob_exact(star, post, ev, 10.0, n_ev=256,
+                                           rng=np.random.default_rng(C.RNG_SEED + 7))
+    assert u_all[0] == pytest.approx(p_one[0], abs=1e-12)
+    assert u_all[0] > 0.5

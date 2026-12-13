@@ -177,10 +177,41 @@ EVENTS = [
              "why": "AD 1680 if ejecta decelerated (Thorstensen et al. 2001), Flamsteed's possible sighting"},
      "status": "verified"},
 ]
+# Historical Galactic classical novae as a second, separately reported set of Schelling events.
+# Selection rule (fixed before any nova result was computed): every nova in Table 6 of Schaefer
+# 2022, MNRAS 517, 6150 (doi:10.1093/mnras/stac2900; arXiv:2210.03181) with a measured peak
+# V <= 2.0 mag, i.e. conspicuous to the naked eye. All eight erupted between 1901 and 1975.
+# t_earth: the catalogue's decimal year of peak (one decimal), t_err = 0.05 yr covers the rounding.
+# dist: catalogue best distance and its 68% range, (value, minus, plus) in kpc.
+# Positions: SIMBAD via the CDS Sesame resolver (J2000).
+NOVA_REF = "Schaefer 2022, MNRAS 517, 6150, Table 6 (peak year, V_peak, distance and 68% range)"
+NOVAE = [
+    {"name": "GK_Per_1901", "ra": "03h31m12.01s", "dec": "+43d54m15.5s", "t_earth": 1901.1, "t_err": 0.05,
+     "dist": (0.434, 0.007, 0.008), "v_peak": 0.2, "ref": NOVA_REF},
+    {"name": "V603_Aql_1918", "ra": "18h48m54.64s", "dec": "+00d35m02.9s", "t_earth": 1918.4, "t_err": 0.05,
+     "dist": (0.324, 0.004, 0.003), "v_peak": -0.5, "ref": NOVA_REF},
+    {"name": "V476_Cyg_1920", "ra": "19h58m24.51s", "dec": "+53d37m06.9s", "t_earth": 1920.6, "t_err": 0.05,
+     "dist": (1.179, 0.101, 0.198), "v_peak": 1.9, "ref": NOVA_REF},
+    {"name": "RR_Pic_1925", "ra": "06h35m36.06s", "dec": "-62d38m24.3s", "t_earth": 1925.4, "t_err": 0.05,
+     "dist": (0.501, 0.005, 0.006), "v_peak": 1.0, "ref": NOVA_REF},
+    {"name": "DQ_Her_1934", "ra": "18h07m30.25s", "dec": "+45d51m32.6s", "t_earth": 1934.9, "t_err": 0.05,
+     "dist": (0.496, 0.004, 0.004), "v_peak": 1.6, "ref": NOVA_REF},
+    {"name": "CP_Lac_1936", "ra": "22h15m41.10s", "dec": "+55d37m01.3s", "t_earth": 1936.5, "t_err": 0.05,
+     "dist": (1.164, 0.039, 0.041), "v_peak": 2.0, "ref": NOVA_REF},
+    {"name": "CP_Pup_1942", "ra": "08h11m46.06s", "dec": "-35d21m05.0s", "t_earth": 1942.9, "t_err": 0.05,
+     "dist": (0.783, 0.013, 0.010), "v_peak": 0.7, "ref": NOVA_REF},
+    {"name": "V1500_Cyg_1975", "ra": "21h11m36.58s", "dec": "+48d09m02.0s", "t_earth": 1975.7, "t_err": 0.05,
+     "dist": (1.504, 0.161, 0.319), "v_peak": 1.9, "ref": NOVA_REF},
+]
+NOVA_TAG = "novae"   # suffix of every nova statistic (p_ell_any_w*__novae, E_joint_*__novae, ...)
+
+
 def events_variant(variant: str = "primary") -> list[dict]:
-    """EVENTS, or EVENTS with each literature alternative ("alt") substituted."""
+    """EVENTS, EVENTS with each literature alternative ("alt") substituted, or the NOVAE set."""
     if variant == "primary":
         return EVENTS
+    if variant == NOVA_TAG:
+        return NOVAE
     if variant != "alt":
         raise ValueError(variant)
     out = []

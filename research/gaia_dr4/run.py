@@ -261,12 +261,19 @@ def familywise_min_p(wow: dict, good: list, pairs) -> dict:
         ranks[k] = (n - np.searchsorted(srt, x, side="left")) - 1   # others >= x_j
     p_ctl = (1 + ranks) / n
     p_wow = (1 + np.sum(X >= W[:, None], axis=1)) / (1 + n)
-    fams = {"all": np.ones(len(keys), bool),
-            "strict_tolerance": np.array(["barycentre_corrected" in k or "E_ell" in k for k in keys]),
+    # The supernova families exclude the separately reported nova statistics, which get their own
+    # family ("novae") and a combined one ("all_with_novae").
+    nova = np.array([f"__{C.NOVA_TAG}" in k for k in keys])
+    fams = {"all": ~nova,
+            "strict_tolerance": np.array(["barycentre_corrected" in k or "E_ell" in k for k in keys]) & ~nova,
             "primary_velocity_strict": np.array([("barycentre_corrected" in k and "__" not in k.split(":")[1]) or
-                                                 ("E_ell" in k and "__" not in k.split(":")[1]) for k in keys])}
+                                                 ("E_ell" in k and "__" not in k.split(":")[1]) for k in keys]),
+            "novae": nova,
+            "all_with_novae": np.ones(len(keys), bool)}
     out = {}
     for name, sel in fams.items():
+        if not sel.any():
+            continue
         mw = float(p_wow[sel].min())
         mc = p_ctl[sel].min(axis=0)
         out[name] = {"n_statistics": int(sel.sum()), "wow_min_p": mw,
@@ -342,7 +349,11 @@ def cmd_geometry(a):
 
 def cmd_inject(a):
     from . import injection as I
-    res = I.run(a.stars, a.controls, a.out, n_per=a.n_per, n_mc=a.n_mc)
+    C.EVENTS[:] = C.events_variant(a.events)  # planted senders and their scores use this event set
+    suffix = f"__{C.NOVA_TAG}" if a.events == C.NOVA_TAG else ""
+    if a.events not in ("primary", C.NOVA_TAG):
+        raise SystemExit("inject supports --events primary or novae")
+    res = I.run(a.stars, a.controls, a.out, n_per=a.n_per, n_mc=a.n_mc, key_suffix=suffix)
     for w, r in res["windows"].items():
         for q in ("p95", "p99"):
             print(f"{w} {q}: efficiency {r[q]['efficiency']:.3f} {r[q]['ci95']}  "
@@ -356,7 +367,7 @@ def main(argv=None):
     s = sp.add_parser("wow-query"); s.add_argument("--out", default="results/gaia_dr4/wow"); s.set_defaults(fn=cmd_wow_query)
     s = sp.add_parser("wow-analyse"); s.add_argument("--in", dest="inp", default="results/gaia_dr4/wow")
     s.add_argument("--out", default="results/gaia_dr4/wow"); s.add_argument("--n-mc", type=int, default=2048)
-    s.add_argument("--events", choices=["primary", "alt"], default="primary")
+    s.add_argument("--events", choices=["primary", "alt", "novae"], default="primary")
     s.add_argument("--exo", default=None, help="CSV of gaiadr4.gaia_exoplanet_candidates (exo-table)")
     s.set_defaults(fn=cmd_wow_analyse)
     s = sp.add_parser("controls"); s.add_argument("--chunk", type=int, required=True)
@@ -377,6 +388,7 @@ def main(argv=None):
     s.add_argument("--controls", default="results/gaia_dr4/controls")
     s.add_argument("--out", default="results/gaia_dr4/injection")
     s.add_argument("--n-per", type=int, default=500); s.add_argument("--n-mc", type=int, default=512)
+    s.add_argument("--events", choices=["primary", "novae"], default="primary")
     s.set_defaults(fn=cmd_inject)
     a = ap.parse_args(argv)
     a.fn(a)

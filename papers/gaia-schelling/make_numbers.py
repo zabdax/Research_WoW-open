@@ -262,6 +262,7 @@ def main(argv=None):
     m += frame_definition_macros(frame)
     m += control_overlap_macros(Path(a.controls) if a.controls else None, ctl)
     m += velocity_match_macros(wf, wow)
+    m += nova_macros(wf, ctl, Path(a.summary) if a.summary else None)
     m += summary_macros(m)
     (OUT / "numbers.tex").write_text("".join(m), encoding="utf-8")
     check_consistency(wow, stars, inj)
@@ -649,6 +650,108 @@ def summary_macros(m: list[str]) -> list[str]:
     s = float(np.hypot(C.RV_ERROR_FLOOR_KMS, C.V_HELIO_ERR))
     ceiling = 2 * norm.cdf((C.CHANNEL_KMS / 2) / s) - 1
     return [macro("RobustMinP", f(min(ps), 2)), macro("PrvCeiling", f(ceiling, 2))]
+
+
+# ------------------------------------------------------------------ historical novae ----
+def nova_label(name: str) -> str:
+    star, yr = name.rsplit("_", 1)
+    return f"{star.replace('_', ' ')} ({yr})"
+
+
+def nova_macros(wf: Path, ctl, sdir) -> list[str]:
+    """Nova Schelling events: Wow!-field statistics against the controls, the per-nova table
+    (constants, shell distance in the beam, RV completeness and recovery of planted senders),
+    near coincidences, and the nova family-wise calibration."""
+    from astropy.coordinates import SkyCoord
+    from astropy.table import Table
+    from research.gaia_dr4 import fields as F, physics as P, joint as _J
+    T = f"__{C.NOVA_TAG}"
+    m = []
+    names = ["NovaEJointOne", "NovaEJointTen", "NovaMaxJointTen"]
+    keys = ["E_joint_barycentre_corrected_w1", "E_joint_barycentre_corrected_w10", "max_joint_barycentre_corrected_w10"]
+    for nm, k in zip(names, keys):
+        r = ctl["metrics"].get(f"beam:{k}{T}") if ctl else None
+        m += [macro(f"{nm}Beam", g(r["wow"]) if r else PENDING),
+              macro(f"{nm}BeamCtlMed", g(r["control_median"]) if r else PENDING),
+              macro(f"{nm}BeamCtlNinetyFive", g(r["control_p95"]) if r else PENDING),
+              macro(f"{nm}BeamP", f(r["p_value_ge"], 2) if r else PENDING)]
+    fw = (ctl or {}).get("familywise", {})
+    for fam, tag in (("novae", "Novae"), ("all_with_novae", "AllNovae")):
+        r = fw.get(fam)
+        m += [macro(f"Fw{tag}N", str(r["n_statistics"]) if r else PENDING),
+              macro(f"Fw{tag}MinP", f(r["wow_min_p"], 3) if r else PENDING),
+              macro(f"Fw{tag}P", f(r["familywise_p"], 2) if r else PENDING)]
+    # Wow!-field star table for the nova event set (per-nova columns)
+    stars_p = wf / "wow_novae" / "wow_stars.csv"
+    tn = Table.read(str(stars_p), format="ascii.csv") if stars_p.exists() else None
+    if tn is not None:
+        mb = np.asarray(tn["m_beam"], float)
+        dk = np.asarray(tn["d_med_kpc"], float)
+        pe = np.nan_to_num(np.asarray(tn["p_ell_any_w10"], float))
+        rv, rve = _J.effective_rv(tn)
+        has = np.isfinite(rv) & np.isfinite(rve)
+        m += [macro("NovaEEllOneBeam", g(float((mb * np.nan_to_num(np.asarray(tn["p_ell_any_w1"], float))).sum()))),
+              macro("NovaEEllTenBeam", g(float((mb * pe).sum()))),
+              macro("NovaNearN", g(float(mb[np.isfinite(dk) & (dk < 0.025)].sum()))),
+              macro("NovaNearNRv", g(float(mb[np.isfinite(dk) & (dk < 0.025) & has].sum())))]
+        poe = np.nan_to_num(np.asarray(tn["parallax_over_error"], float))
+        rows = []
+        for e in C.NOVAE:
+            pen = np.nan_to_num(np.asarray(tn[f"p_ell_{e['name']}_w10"], float))
+            for i in np.flatnonzero((poe > 20) & (pen > 0.5) & (mb > 0.05)):
+                rvs = "--" if not has[i] else f"${float(rv[i]):+.1f}\\pm{float(rve[i]):.1f}$"
+                rows.append(f"{tn['source_id'][i]} & {nova_label(e['name'])} & {1000 * dk[i]:.1f} & "
+                            f"{tn['tcross_' + e['name']][i]:.1f} & {pen[i]:.2f} & {mb[i]:.2f} & {rvs} \\\\")
+        (OUT / "tables" / "nova_coincidences.tex").write_text("\n".join(rows) + ("\n" if rows else "% none\n"),
+                                                              encoding="utf-8")
+        m.append(macro("NovaNearCoincN", str(len(rows))))
+    else:
+        m += [macro(n, PENDING) for n in ("NovaEEllOneBeam", "NovaEEllTenBeam", "NovaNearN", "NovaNearNRv", "NovaNearCoincN")]
+    # injection-recovery for the nova set
+    ip = sdir / "injection_novae" / "injection.json" if sdir else None
+    inj = json.loads(ip.read_text()) if ip and ip.exists() else None
+    for w, wn in ((1, "One"), (10, "Ten")):
+        r = inj["windows"][f"w{w:g}"]["p95"] if inj else None
+        m += [macro(f"NovaInjEff{wn}Five", f(100 * r["efficiency"], 0) if r else PENDING),
+              macro(f"NovaInjEffComp{wn}Five", f(100 * r["efficiency_times_rv_completeness"], 0) if r else PENDING)]
+    aq = "V603_Aql_1918"
+    icsv = sdir / "injection_novae" / "injections.csv" if sdir else None
+    it = Table.read(str(icsv), format="ascii.csv") if icsv and icsv.exists() else None
+    for w, wn in ((1, "One"), (10, "Ten")):
+        r = inj["windows"][f"w{w:g}"]["p95"]["per_event"][aq] if inj else None
+        ec = PENDING
+        if it is not None:  # recovered AND measured: mean of detection x RV completeness, per sender
+            sel = (np.asarray(it["event"]) == aq) & (np.asarray(it["window"], float) == w)
+            det = np.asarray(it[f"det_p95_w{w:g}"]).astype(str) == "True"
+            comp = np.nan_to_num(np.asarray(it["completeness_rv"], float))
+            ec = f(100 * float(np.mean(det[sel] * comp[sel])), 0)
+        m += [macro(f"AqlInjEff{wn}", f(100 * r["efficiency"], 0) if r else PENDING),
+              macro(f"AqlComp{wn}", f(100 * r["rv_completeness_median"], 0) if r else PENDING),
+              macro(f"AqlInjEffComp{wn}", ec)]
+    # per-nova table: constants, angle, shell distance at the beam centre, completeness, recovery
+    centre = F.wow_centre()
+    rows = []
+    for e in C.NOVAE:
+        c = float(np.cos(centre.separation(SkyCoord(e["ra"], e["dec"])).rad))
+        tau = C.EVENT_YEAR - e["t_earth"]
+        d0 = float(P.ellipsoid_distance_for_delay(tau, e["dist"][0], c))
+        d10 = float(P.ellipsoid_distance_for_delay(max(tau - 10.0, 0.0), e["dist"][0], c))
+        sep = float(np.degrees(np.arccos(c)))
+        if e["name"] == aq:
+            m += [macro("AqlSep", f(sep, 0)), macro("AqlShellLo", f(1000 * d10, 0)), macro("AqlShellHi", f(1000 * d0, 0)),
+                  macro("AqlDist", f(1000 * e["dist"][0], 0))]
+        pe_ = inj["windows"]["w10"]["p95"]["per_event"].get(e["name"]) if inj else None
+        comp = "--" if not pe_ or not np.isfinite(pe_["rv_completeness_median"]) else f"{100 * pe_['rv_completeness_median']:.0f}"
+        eff = "--" if not pe_ else f"{100 * pe_['efficiency']:.0f}"
+        rows.append(f"{nova_label(e['name'])} & {e['t_earth']:.1f} & {e['v_peak']:+.1f} & "
+                    f"${1000 * e['dist'][0]:.0f}^{{+{1000 * e['dist'][2]:.0f}}}_{{-{1000 * e['dist'][1]:.0f}}}$ & "
+                    f"{sep:.0f} & {1000 * d10:.1f}--{1000 * d0:.1f} & {comp} & {eff} \\\\")
+    (OUT / "tables" / "novae.tex").write_text("\n".join(rows) + "\n", encoding="utf-8")
+    m.append(macro("NNovae", str(len(C.NOVAE))))
+    shells = [float(P.ellipsoid_distance_for_delay(C.EVENT_YEAR - e["t_earth"], e["dist"][0],
+              float(np.cos(centre.separation(SkyCoord(e["ra"], e["dec"])).rad)))) for e in C.NOVAE if e["name"] != aq]
+    m.append(macro("NovaOtherShellMax", f(1000 * max(shells), 0)))
+    return m
 
 
 def check_consistency(wow, stars, inj):

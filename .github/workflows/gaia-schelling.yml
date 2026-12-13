@@ -62,6 +62,8 @@ jobs:
         run: python -m research.gaia_dr4.run wow-analyse --in out/gaia_dr4/wow --out out/gaia_dr4/wow --exo out/gaia_dr4/exoplanet_candidates.csv
       - name: Sensitivity - literature alternatives for supernova constants
         run: python -m research.gaia_dr4.run wow-analyse --in out/gaia_dr4/wow --out out/gaia_dr4/wow_alt_events --events alt --exo out/gaia_dr4/exoplanet_candidates.csv
+      - name: Historical novae as Schelling events (per-nova columns for the Wow! field)
+        run: python -m research.gaia_dr4.run wow-analyse --in out/gaia_dr4/wow --out out/gaia_dr4/wow_novae --events novae --exo out/gaia_dr4/exoplanet_candidates.csv
       - name: Geometric sensitivity checks
         run: python -m research.gaia_dr4.run geometry --stars out/gaia_dr4/wow/wow_stars.csv --out out/gaia_dr4/wow
       - uses: actions/upload-artifact@v4
@@ -137,6 +139,11 @@ jobs:
         run: |
           python -m research.gaia_dr4.run inject --stars dl/wow-field/wow/wow_stars.csv --controls dl \
             --out dl/summary/injection --n-per ${{ inputs.inject_n_per || '2000' }} --n-mc ${{ inputs.n_mc || '512' }}
+      - name: Injection-recovery, historical novae
+        if: ${{ inputs.inject_n_per != '0' }}
+        run: |
+          python -m research.gaia_dr4.run inject --stars dl/wow-field/wow/wow_stars.csv --controls dl \
+            --out dl/summary/injection_novae --events novae --n-per ${{ inputs.inject_n_per || '2000' }} --n-mc ${{ inputs.n_mc || '512' }}
       - uses: actions/upload-artifact@v4
         with:
           name: summary
