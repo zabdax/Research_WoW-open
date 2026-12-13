@@ -1,0 +1,90 @@
+{
+  "ref_epoch": 2017.5,
+  "n_stars": 41,
+  "min_beam_weight": 0.5,
+  "min_p_ell_any": 0.01,
+  "events": {
+    "SN1006": {
+      "max_dtau_motion_yr": 1.4351444257944448,
+      "max_dtau_radial_yr": 0.6961699003835434,
+      "max_dtau_tangential_yr": 0.8323055915503524,
+      "median_dtau_motion_yr": 0.536829082286312,
+      "median_sigma_tau_from_event_distance_yr": 19.829554198479613,
+      "max_ratio_motion_to_event_spread": 0.09986464114258427,
+      "max_dtau_per_arcmin_event_position_yr": 0.9142682769709337
+    },
+    "Crab_SN1054": {
+      "max_dtau_motion_yr": 2.01302495710676,
+      "max_dtau_radial_yr": 1.7786885911439312,
+      "max_dtau_tangential_yr": 0.27033667828258057,
+      "median_dtau_motion_yr": 0.5933845742555182,
+      "median_sigma_tau_from_event_distance_yr": 6.275755700887259,
+      "max_ratio_motion_to_event_spread": 0.35065434890193814,
+      "max_dtau_per_arcmin_event_position_yr": 0.2752848019453684
+    },
+    "SN1181_Pa30": {
+      "max_dtau_motion_yr": 2.0712843374467025,
+      "max_dtau_radial_yr": 1.470684136544295,
+      "max_dtau_tangential_yr": 0.6782837516732034,
+      "median_dtau_motion_yr": 0.6963245772870843,
+      "median_sigma_tau_from_event_distance_yr": 16.037641968498335,
+      "max_ratio_motion_to_event_spread": 0.15014312938079688,
+      "max_dtau_per_arcmin_event_position_yr": 0.7043418290980511
+    },
+    "Tycho_SN1572": {
+      "max_dtau_motion_yr": 2.027415700822663,
+      "max_dtau_radial_yr": 1.3702252293906811,
+      "max_dtau_tangential_yr": 0.7415401637555765,
+      "median_dtau_motion_yr": 0.7039477369065247,
+      "median_sigma_tau_from_event_distance_yr": 36.133781864383046,
+      "max_ratio_motion_to_event_spread": 0.06842993180271763,
+      "max_dtau_per_arcmin_event_position_yr": 0.7806650069208766
+    },
+    "Kepler_SN1604": {
+      "max_dtau_motion_yr": 0.5284700862629432,
+      "max_dtau_radial_yr": 0.13296327558149496,
+      "max_dtau_tangential_yr": 0.45320898774746227,
+      "median_dtau_motion_yr": 0.20264965933335546,
+      "median_sigma_tau_from_event_distance_yr": 9.511746246639776,
+      "max_ratio_motion_to_event_spread": 0.10139766782260747,
+      "max_dtau_per_arcmin_event_position_yr": 0.5037410208256353
+    },
+    "CasA": {
+      "max_dtau_motion_yr": 1.9534754024638104,
+      "max_dtau_radial_yr": 1.2460349723564252,
+      "max_dtau_tangential_yr": 0.7974967527456953,
+      "median_dtau_motion_yr": 0.6964230250032121,
+      "median_sigma_tau_from_event_distance_yr": 17.74879703595357,
+      "max_ratio_motion_to_event_spread": 0.13734966324248774,
+      "max_dtau_per_arcmin_event_position_yr": 0.8446075369894019
+    }
+  },
+  "effect_on_statistics": {
+    "w1": {
+      "E_ell_contrib_before": 0.39343215406402743,
+      "E_ell_contrib_after": 0.39331644401895866,
+      "E_ell_contrib_after_full": 0.3926303314856975,
+      "E_joint_contrib_before": 0.0014918825519486102,
+      "E_joint_contrib_after": 0.001499235519133313,
+      "E_joint_contrib_after_full": 0.0014933330123230724,
+      "max_abs_dp_ell": 0.00012913356908503953,
+      "max_abs_dp_ell_full": 0.0003603135726648714
+    },
+    "w10": {
+      "E_ell_contrib_before": 4.756833380615005,
+      "E_ell_contrib_after": 4.754998493606924,
+      "E_ell_contrib_after_full": 4.748496368058711,
+      "E_joint_contrib_before": 0.01639371843613885,
+      "E_joint_contrib_after": 0.016457392961615948,
+      "E_joint_contrib_after_full": 0.016416967681123728,
+      "max_abs_dp_ell": 0.0012736416371029735,
+      "max_abs_dp_ell_full": 0.0038757526260659314
+    }
+  },
+  "max_dtau_motion_yr": 2.0712843374467025,
+  "max_dtau_radial_yr": 1.7786885911439312,
+  "max_dtau_tangential_yr": 0.8323055915503524,
+  "max_ratio_motion_to_event_spread": 0.35065434890193814,
+  "max_dtau_per_arcmin_yr": 0.9142682769709337,
+  "doppler_convention_difference_kms": 0.011768140858862353
+}

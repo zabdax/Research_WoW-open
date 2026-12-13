@@ -15,14 +15,14 @@ not be computed prints as **PENDING**.
 
 ## Rebuild the paper from the archived run
 
-The derived outputs of the run used in the paper (GitHub Actions run 48981070462) are archived in
-[`data/gaia_dr4/run_48981070462/`](../../data/gaia_dr4/run_48981070462/): frame test, Wow! field
-summaries, star table, all 1000 control-field records and the injection results. From the repository
-root:
+The derived outputs of the run used in the paper (GitHub Actions run 49065087134) are archived in
+[`data/gaia_dr4/run_49065087134/`](../../data/gaia_dr4/run_49065087134/): frame test, Wow! field
+summaries (supernova and nova event sets), star tables, all 1000 control-field records and both
+injection runs. From the repository root:
 
 ```bash
 python papers/gaia-schelling/unpack_run.py
-R=results/gaia_dr4/run_48981070462
+R=results/gaia_dr4/run_49065087134
 python papers/gaia-schelling/make_numbers.py --wow-field $R/wow-field --summary $R/summary --controls $R/controls
 python papers/gaia-schelling/make_figures.py --wow-field $R/wow-field --summary $R/summary --controls $R/controls
 cd papers/gaia-schelling && tectonic -X compile manuscript.tex
@@ -54,6 +54,7 @@ The ground-based survey cross-match queries live services; its output is committ
 | `manuscript.tex`, `manuscript.pdf` | Paper source and compiled PDF |
 | `numbers.tex`, `tables/` | Generated numbers and table rows |
 | `figures/` | Generated figures: LO fit, frame test, control distributions, RV against distance |
+| `tables/novae.tex`, `tables/nova_coincidences.tex` | Nova event set and stars on nova ellipsoids |
 | `make_numbers.py`, `make_figures.py`, `unpack_run.py` | Build scripts |
 | `audit/` | Review responses and revision records, oldest first: `REVIEW_RESPONSE.md`, `SECOND_REVIEW_RESPONSE.md`, `THIRD_AUDIT.md`, `FOURTH_REVISION.md` |
 

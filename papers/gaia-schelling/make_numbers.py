@@ -705,6 +705,27 @@ def nova_macros(wf: Path, ctl, sdir) -> list[str]:
         (OUT / "tables" / "nova_coincidences.tex").write_text("\n".join(rows) + ("\n" if rows else "% none\n"),
                                                               encoding="utf-8")
         m.append(macro("NovaNearCoincN", str(len(rows))))
+        # precise-parallax stars on a nova ellipsoid that have no radial velocity: the nearest one
+        # (on any nova shell) and the one on the V603 Aql shell
+        noRV = []
+        for e in C.NOVAE:
+            pen = np.nan_to_num(np.asarray(tn[f"p_ell_{e['name']}_w10"], float))
+            noRV += [(dk[i], i, e["name"]) for i in np.flatnonzero((poe > 20) & (pen > 0.5) & (mb > 0.05) & ~has)]
+        noRV.sort()
+        for tag, pick in (("NovaNoRvNear", noRV[0] if noRV else None),
+                          ("NovaNoRvAql", next((x for x in noRV if x[2] == "V603_Aql_1918"), None))):
+            if pick is None:
+                m += [macro(f"{tag}{k}", PENDING) for k in ("Id", "D", "G", "W", "Ruwe", "MG")]
+                continue
+            _, i, _ = pick
+            gmag, dist = float(tn["phot_g_mean_mag"][i]), float(dk[i])
+            ru = float(tn["ruwe"][i]) if "ruwe" in tn.colnames else float("nan")
+            m += [macro(f"{tag}Id", str(tn["source_id"][i])), macro(f"{tag}D", f(1000 * dist, 1)),
+                  macro(f"{tag}G", f(gmag, 1)), macro(f"{tag}W", f(mb[i], 2)),
+                  macro(f"{tag}Ruwe", f(ru, 1) if np.isfinite(ru) else "--"),
+                  macro(f"{tag}MG", f(gmag - 5 * np.log10(100 * dist * 1000 / 1000), 1))]
+        near_events = sorted({nova_label(x[2]) for x in noRV if x[1] == noRV[0][1]}) if noRV else []
+        m.append(macro("NovaNoRvNearEvents", " and ".join(near_events) if near_events else PENDING))
     else:
         m += [macro(n, PENDING) for n in ("NovaEEllOneBeam", "NovaEEllTenBeam", "NovaNearN", "NovaNearNRv", "NovaNearCoincN")]
     # injection-recovery for the nova set
@@ -725,9 +746,11 @@ def nova_macros(wf: Path, ctl, sdir) -> list[str]:
             det = np.asarray(it[f"det_p95_w{w:g}"]).astype(str) == "True"
             comp = np.nan_to_num(np.asarray(it["completeness_rv"], float))
             ec = f(100 * float(np.mean(det[sel] * comp[sel])), 0)
+        cm = PENDING
+        if it is not None:
+            cm = f(100 * float(np.mean(comp[sel])), 0)
         m += [macro(f"AqlInjEff{wn}", f(100 * r["efficiency"], 0) if r else PENDING),
-              macro(f"AqlComp{wn}", f(100 * r["rv_completeness_median"], 0) if r else PENDING),
-              macro(f"AqlInjEffComp{wn}", ec)]
+              macro(f"AqlComp{wn}", cm), macro(f"AqlInjEffComp{wn}", ec)]
     # per-nova table: constants, angle, shell distance at the beam centre, completeness, recovery
     centre = F.wow_centre()
     rows = []
@@ -740,12 +763,19 @@ def nova_macros(wf: Path, ctl, sdir) -> list[str]:
         if e["name"] == aq:
             m += [macro("AqlSep", f(sep, 0)), macro("AqlShellLo", f(1000 * d10, 0)), macro("AqlShellHi", f(1000 * d0, 0)),
                   macro("AqlDist", f(1000 * e["dist"][0], 0))]
-        pe_ = inj["windows"]["w10"]["p95"]["per_event"].get(e["name"]) if inj else None
-        comp = "--" if not pe_ or not np.isfinite(pe_["rv_completeness_median"]) else f"{100 * pe_['rv_completeness_median']:.0f}"
-        eff = "--" if not pe_ else f"{100 * pe_['efficiency']:.0f}"
-        rows.append(f"{nova_label(e['name'])} & {e['t_earth']:.1f} & {e['v_peak']:+.1f} & "
+        comp = "--"
+        if it is not None:  # mean RV completeness over the planted senders (10-yr window)
+            selc = (np.asarray(it["event"]) == e["name"]) & (np.asarray(it["window"], float) == 10.0)
+            cc = np.asarray(it["completeness_rv"], float)[selc]
+            if np.isfinite(cc).any():
+                comp = f"{100 * float(np.mean(np.nan_to_num(cc))):.0f}"
+        # beam-weighted Gaia sources whose posterior-median distance lies inside the 10-yr shell
+        dmed = np.asarray(tn["d_med_kpc"], float) if tn is not None else np.array([])
+        inshell = float(np.asarray(tn["m_beam"], float)[np.isfinite(dmed) & (dmed >= d10) & (dmed <= d0)].sum()) \
+            if tn is not None else float("nan")
+        rows.append(f"{nova_label(e['name'])} & {e['t_earth']:.1f} & ${e['v_peak']:+.1f}$ & "
                     f"${1000 * e['dist'][0]:.0f}^{{+{1000 * e['dist'][2]:.0f}}}_{{-{1000 * e['dist'][1]:.0f}}}$ & "
-                    f"{sep:.0f} & {1000 * d10:.1f}--{1000 * d0:.1f} & {comp} & {eff} \\\\")
+                    f"{sep:.0f} & {1000 * d10:.1f}--{1000 * d0:.1f} & {inshell:.1f} & {comp} \\\\")
     (OUT / "tables" / "novae.tex").write_text("\n".join(rows) + "\n", encoding="utf-8")
     m.append(macro("NNovae", str(len(C.NOVAE))))
     shells = [float(P.ellipsoid_distance_for_delay(C.EVENT_YEAR - e["t_earth"], e["dist"][0],

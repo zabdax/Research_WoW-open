@@ -1,0 +1,8 @@
+{
+  "endpoint": "https://gea.esac.esa.int/tap-server/tap",
+  "job": "https://gea.esac.esa.int/tap-server/tap/async/f84a5ce0-f6aa-11f1-8544-bc97e148b76b-O",
+  "adql": "SELECT g.source_id, g.ra, g.dec, g.l, g.b, g.parallax, g.parallax_error, g.parallax_over_error, g.pmra, g.pmdec, g.ruwe, g.phot_g_mean_mag, g.bp_rp, g.radial_velocity, g.radial_velocity_error, g.rv_nb_transits, g.distance_gspphot, g.teff, g.logg, g.mh, g.ag, g.phot_variable_flag, g.classprob_dsc_combmod_star, g.tentative_parallax_bias, g.radial_velocity_origin, g.has_systemic_rv, g.rv_renormalised_gof FROM gaiadr4.gaia_source AS g WHERE 1=CONTAINS(POINT('ICRS', g.ra, g.dec), CIRCLE('ICRS', 291.331944, -26.950000, 0.421842))",
+  "attempt": 1,
+  "retrieved_utc": "2026-12-13T04:09:38.007197+00:00",
+  "n_bytes": 10479339
+}

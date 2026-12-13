@@ -39,3 +39,25 @@ run 48981070462 (`--controls` now required for the overlap check). Existing numb
 - Results state the ceiling on the strict velocity-match probability (`PrvCeiling`, 0.65): an exact
   match with the floored stellar error, set by the 1 km/s signal uncertainty and the half-channel
   acceptance. Both new macros are computed in `make_numbers.summary_macros`.
+
+## Historical novae (run of record changed to 49065087134)
+
+- New, separately reported Schelling event set: the 8 Galactic novae with peak V <= 2.0 in
+  Schaefer 2022 (MNRAS 517, 6150, Table 6), 1901-1975. Rule fixed before any nova result.
+  `config.NOVAE`; statistics carry the suffix `__novae`; own min-p family (`novae`) and a combined
+  one (`all_with_novae`); the supernova families exclude them.
+- Only V603 Aql (1918) puts its ellipsoid where the beams hold stars (90-103 pc, 2.2 weighted
+  sources); the other shells lie within 21 pc. Wow!-field nova joint expectation ~1e-44 (no
+  match); p = 0.37 (1 yr) and 0.44 (10 yr), mostly ties at zero; nova-family p = 0.49; combined
+  family 0.39 (supernova family alone 0.37).
+- Injection (separate run, thresholds from the `__novae` control statistic): every planted nova
+  sender with a Gaia RV is recovered (background ~0). Measured-and-recovered fraction for Nova
+  Aquilae senders: 70% (10 yr), 59% (1 yr), against 27% / 31% for the supernovae.
+- Two precise-parallax stars on nova ellipsoids lack radial velocities (14.5 pc on RR Pic and
+  DQ Her shells, G = 19.6, RUWE 4.6; 100.8 pc on the Aquila shell, G = 21.8): spectroscopy targets.
+- All numbers now come from GitHub Actions run 49065087134 on Research_WoW-open (branch
+  nova-ellipsoids, commit ca79674). Every supernova number reproduces run 48981070462 exactly
+  except the supernova injection fractions, which moved by at most 2 percentage points: the
+  planted senders were redrawn because the reaction-lag draw now takes an array upper bound
+  (needed for V1500 Cyg, seen 1.9 yr before the signal). Control thresholds are identical.
+- Derived outputs archived in `data/gaia_dr4/run_49065087134/`; `unpack_run.py` points there.

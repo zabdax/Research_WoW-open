@@ -25,6 +25,9 @@ Zubayer Hasan Shaad and S M Shadman Khan. Every version is archived on Zenodo un
 - **No Gaia DR4 star in the beams is both at the signal velocity and on a supernova SETI Ellipsoid.**
   The expected number is 0.0015 (p = 0.32 against 1000 control fields). The test recovers 63% of injected
   senders that have a Gaia radial velocity, but only 31% of all senders, since most beam stars lack one.
+- **Naked-eye novae as a second set of Schelling events.** Nova Aquilae 1918 places its ellipsoid at
+  90–103 pc in the beams, where 70% of senders would have been measured and recovered. No star there
+  matches.
 
 Earlier versions of this study: v2.2.0 [10.5281/zenodo.25131802](https://doi.org/10.5281/zenodo.25131802),
 v2.1.0 [10.5281/zenodo.25125050](https://doi.org/10.5281/zenodo.25125050),
@@ -38,7 +41,7 @@ the archived run outputs (Python 3.11+):
 ```bash
 pip install numpy scipy astropy PyYAML matplotlib pytest
 python papers/gaia-schelling/unpack_run.py
-R=results/gaia_dr4/run_48981070462
+R=results/gaia_dr4/run_49065087134
 python papers/gaia-schelling/make_numbers.py --wow-field $R/wow-field --summary $R/summary --controls $R/controls
 python papers/gaia-schelling/make_figures.py --wow-field $R/wow-field --summary $R/summary --controls $R/controls
 python -m pytest tests/test_gaia_dr4.py
@@ -52,10 +55,10 @@ public commit with a SHA-256 check. See [`papers/gaia-schelling/`](papers/gaia-s
 
 | Path | Contents |
 |---|---|
-| [`research/gaia_dr4/`](research/gaia_dr4/) | Analysis code: 1977 second-LO reconstruction, frame test, Gaia DR4 queries, SETI Ellipsoid timing, control fields, injection-recovery, anomaly layers |
-| [`tests/test_gaia_dr4.py`](tests/test_gaia_dr4.py) | Unit tests (37) |
+| [`research/gaia_dr4/`](research/gaia_dr4/) | Analysis code: 1977 second-LO reconstruction, frame test, Gaia DR4 queries, SETI Ellipsoid timing (supernovae and novae), control fields, injection-recovery, anomaly layers |
+| [`tests/test_gaia_dr4.py`](tests/test_gaia_dr4.py) | Unit tests (40) |
 | [`.github/workflows/gaia-schelling.yml`](.github/workflows/gaia-schelling.yml) | Full analysis: Wow! field, 1000 control fields, summary, injections |
-| [`data/gaia_dr4/run_48981070462/`](data/gaia_dr4/run_48981070462/) | Derived outputs of the run used in the paper (compressed) |
+| [`data/gaia_dr4/run_49065087134/`](data/gaia_dr4/run_49065087134/) | Derived outputs of the run used in the paper (compressed) |
 | [`papers/gaia-schelling/`](papers/gaia-schelling/) | Manuscript, build scripts, figures, tables, revision records |
 
 ---
