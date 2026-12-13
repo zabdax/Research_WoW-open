@@ -24,6 +24,18 @@ def test_all_universal_frames_excluded_for_frozen_velocity():
     assert all(r["tolerance_multiples"] > 10 for r in rows)
 
 
+def test_frame_definitions_bracket_primary_predictions():
+    c = F.horn_centres("mendez2025")["pos"]
+    pred = P.frame_predictions(c)
+    defs = P.frame_definition_predictions(c)
+    assert defs["lsr"]["schoenrich2010"] == pytest.approx(pred["lsr_schoenrich2010"])
+    assert defs["galactic_rest"]["modern_astropy_v4"] == pytest.approx(pred["galactic_rest_astropy_v4"])
+    # the classical definitions move the LSR prediction by a few km/s, the Galactic one by ~6 km/s
+    lsr, gal = defs["lsr"].values(), defs["galactic_rest"].values()
+    assert 1.0 < max(lsr) - min(lsr) < 5.0
+    assert 3.0 < max(gal) - min(gal) < 10.0
+
+
 def test_ellipsoid_delay_limits():
     # star directly behind Earth relative to the event (theta=180 deg): delay = 2d
     d, D = np.array([[0.1]]), np.array([[2.0]])

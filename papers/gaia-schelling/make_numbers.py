@@ -88,6 +88,8 @@ def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--wow-field", required=True)
     ap.add_argument("--summary", default=None)
+    ap.add_argument("--controls", default=None,
+                    help="directory with the control-run *.jsonl records (for the overlap check)")
     ap.add_argument("--rv-surveys", default=str(Path(__file__).parent / "data" / "rv_surveys.json"))
     a = ap.parse_args(argv)
     wf = Path(a.wow_field)
@@ -257,6 +259,10 @@ def main(argv=None):
           macro("SurvNNew", str(rvs["total_without_gaia_rv"]) if rvs else PENDING),
           macro("SurvDate", rvs["query_date_utc"][:10] if rvs else PENDING)]
     m += revision_macros(frame, wow, ctl, inj, wf, stars)
+    m += frame_definition_macros(frame)
+    m += control_overlap_macros(Path(a.controls) if a.controls else None, ctl)
+    m += velocity_match_macros(wf, wow)
+    m += summary_macros(m)
     (OUT / "numbers.tex").write_text("".join(m), encoding="utf-8")
     check_consistency(wow, stars, inj)
     write_tables(wf)
@@ -476,6 +482,175 @@ def revision_macros(frame, wow, ctl, inj, wf, stars) -> list[str]:
     return m
 
 
+# ------------------------------------------------------------------ frame definitions ----
+DEF_LABEL = {"standard_solar_motion": "the standard solar motion", "dehnen_binney1998": r"\citet{dehnen1998}",
+             "schoenrich2010": r"\citet{schoenrich2010}", "iau1964_250": "IAU 1964",
+             "iau1985_220": "IAU 1985", "modern_astropy_v4": "modern constants"}
+
+
+def frame_definition_macros(frame) -> list[str]:
+    """Shared-frame offsets with the frame definition treated as unknown to the sender.
+
+    For the LSR and the Galactic rest frame, v_pred is recomputed under each published
+    definition in physics.frame_definition_predictions, and the offset quoted is the smallest
+    over those definitions (Earth-targeted and CMB have a single definition). Pure geometry:
+    reads the field centres and observed velocities from frame_test.json.
+    """
+    from astropy.coordinates import SkyCoord
+    import astropy.units as u
+    from research.gaia_dr4 import physics as P
+    tol = float(np.hypot(C.V_HELIO_ERR, C.CHANNEL_KMS / 2))
+    short = {"earth_targeted_topocentric": "Earth", "lsr_schoenrich2010": "Lsr",
+             "galactic_rest_astropy_v4": "Gal", "cmb_planck2018": "Cmb"}
+    defkey = {"Lsr": "lsr", "Gal": "galactic_rest"}
+    m, mins, closest = [], {}, {}
+    for fk, fv in frame["fields"].items():
+        c = SkyCoord(l=fv["l"] * u.deg, b=fv["b"] * u.deg, frame="galactic")
+        defs = P.frame_definition_predictions(c)
+        for scen, tag in VTAG.items():
+            for r in fv["rows"][scen]:
+                nm = short[r["frame"]]
+                v_obs = r["obs_minus_pred_kms"] + r["v_pred_kms"]
+                preds = list(defs[defkey[nm]].values()) if nm in defkey else [r["v_pred_kms"]]
+                off = min(abs(v_obs - p) for p in preds) / tol
+                if fk == f"{C.PRIMARY_LOCALISATION}_pos":
+                    m.append(macro(f"FrameDef{nm}Tol{tag}", f(off, 1)))
+                    if nm in defkey and not tag:
+                        m += [macro(f"FrameDef{nm}PredLo", f(min(preds), 1)),
+                              macro(f"FrameDef{nm}PredHi", f(max(preds), 1))]
+                if off < mins.get(tag, np.inf):
+                    mins[tag], closest[tag] = off, nm
+    names = {"Earth": "Earth-targeted", "Lsr": "local standard of rest", "Gal": "Galactic rest", "Cmb": "CMB rest"}
+    for tag in VTAG.values():
+        m += [macro(f"FrameDefMinTol{tag or 'Mendez'}", f(mins[tag], 1)),
+              macro(f"FrameDefClosest{tag or 'Mendez'}", names[closest[tag]])]
+    m.append(macro("FrameDefMinTolAll", f(min(mins[""], mins["Soft"]), 1)))
+    # the definition that brings the uncorrected 1994 value closest to the LSR
+    fld = frame["fields"][f"{C.PRIMARY_LOCALISATION}_pos"]
+    c = SkyCoord(l=fld["l"] * u.deg, b=fld["b"] * u.deg, frame="galactic")
+    lsr = P.frame_definition_predictions(c)["lsr"]
+    r0 = fld["rows"]["kraus1994"][0]
+    v_k = r0["obs_minus_pred_kms"] + r0["v_pred_kms"]
+    best = min(lsr, key=lambda k: abs(v_k - lsr[k]))
+    m += [macro("FrameDefLsrBestKraus", DEF_LABEL[best]), macro("FrameDefLsrBestKrausPred", f(lsr[best], 1)),
+          macro("FrameDefLsrBestKrausDiff", f(abs(v_k - lsr[best]), 1))]
+    return m
+
+
+# --------------------------------------------------------------- control-field overlap ----
+def control_overlap_macros(cdir, ctl, n_draws: int = 200) -> list[str]:
+    """How much the control footprints overlap, and the primary p against non-overlapping subsets.
+
+    Two fields overlap when any horn query box of one intersects any horn box of the other.
+    Each draw builds a maximal set of mutually non-overlapping controls by a greedy pass in a
+    random order and recomputes the empirical p-value of the primary statistic against it.
+    """
+    names = ["CtlOverlapFrac", "CtlOverlapMedNb", "CtlIndepN", "CtlIndepP", "CtlIndepPLo", "CtlIndepPHi"]
+    if cdir is None or ctl is None or not cdir.exists():
+        return [macro(n, PENDING) for n in names]
+    from research.gaia_dr4 import fields as F
+    recs = {}
+    for fpath in sorted(cdir.rglob("*.jsonl")):
+        for line in fpath.read_text().splitlines():
+            if line.strip():
+                r = json.loads(line)
+                recs[(round(r["l"], 6), round(r["b"], 6))] = r
+    fields = F.control_fields()
+    vals = np.array([recs[(round(c["l"], 6), round(c["b"], 6))]["summary"]["beam"]["E_joint_barycentre_corrected_w1"]
+                     for c in fields])
+    wow_val = ctl["metrics"]["beam:E_joint_barycentre_corrected_w1"]["wow"]
+    H = np.array([[[c[h].ra.deg, c[h].dec.deg] for h in ("pos", "neg")] for c in fields])
+    hra, hde = C.QUERY_HALF_RA_ARCMIN / 60, C.QUERY_HALF_DEC_ARCMIN / 60
+    n = len(fields)
+    adj = [set() for _ in range(n)]
+    for i in range(n):
+        for a in range(2):
+            for b in range(2):
+                dd = np.abs(H[i, a, 1] - H[:, b, 1])
+                dra = np.abs(((H[i, a, 0] - H[:, b, 0] + 180) % 360) - 180) * np.cos(np.radians(H[i, a, 1]))
+                adj[i].update(int(j) for j in np.flatnonzero((dd < 2 * hde) & (dra < 2 * hra)) if j != i)
+    nb = np.array([len(x) for x in adj])
+    ps, sizes = [], []
+    for seed in range(n_draws):
+        keep, bad = [], set()
+        for i in np.random.default_rng(seed).permutation(n):
+            if i in bad:
+                continue
+            keep.append(i)
+            bad |= adj[i]
+            bad.add(i)
+        v = vals[keep]
+        ps.append((1 + np.sum(v >= wow_val)) / (1 + len(v)))
+        sizes.append(len(keep))
+    return [macro("CtlOverlapFrac", f(100 * np.mean(nb > 0), 0)), macro("CtlOverlapMedNb", f(np.median(nb), 0)),
+            macro("CtlIndepN", f(np.median(sizes), 0)), macro("CtlIndepP", f(np.median(ps), 2)),
+            macro("CtlIndepPLo", f(np.percentile(ps, 2.5), 2)), macro("CtlIndepPHi", f(np.percentile(ps, 97.5), 2))]
+
+
+# ------------------------------------------------------------- strict velocity matches ----
+VM_MIN_CONTRIB = 0.05
+
+
+def velocity_match_macros(wf: Path, wow) -> list[str]:
+    """Stars that carry the strict (sender-frame) velocity statistic, without any timing condition.
+
+    Writes tables/velocity_matches.tex: every star whose beam weight times strict velocity-match
+    probability (primary velocity) is at least VM_MIN_CONTRIB.
+    """
+    from astropy.table import Table
+    from research.gaia_dr4 import joint as _J
+    t = Table.read(str(wf / "wow" / "wow_stars.csv"), format="ascii.csv")
+    rv, rve = _J.effective_rv(t)
+    w = np.asarray(t["m_beam"], float)
+    prv = np.nan_to_num(np.asarray(t["p_rv_barycentre_corrected"], float))
+    pell = np.nan_to_num(np.asarray(t["p_ell_indep_w10"], float))
+    contrib = w * prv
+    total = float(contrib.sum())
+    sel = np.flatnonzero(contrib >= VM_MIN_CONTRIB)
+    sel = sel[np.argsort(-contrib[sel])]
+    rows = []
+    for i in sel:
+        d = float(t["d_med_kpc"][i])
+        ds = "--" if not np.isfinite(d) else f"{d:.1f}"
+        rows.append(f"{t['source_id'][i]} & {t['horn'][i]} & {float(t['phot_g_mean_mag'][i]):.1f} & "
+                    f"{float(t['bp_rp'][i]):.2f} & {ds} & ${float(rv[i]):+.1f}\\pm{float(rve[i]):.1f}$ & "
+                    f"{prv[i]:.2f} & {w[i]:.2f} \\\\")
+    (OUT / "tables" / "velocity_matches.tex").write_text("\n".join(rows) + ("\n" if rows else "% none\n"),
+                                                         encoding="utf-8")
+    dsel = np.asarray(t["d_med_kpc"], float)[sel]
+    dsel = dsel[np.isfinite(dsel)]
+    rvsel = np.isfinite(rv) & np.isfinite(rve)
+    return [macro("VmN", str(len(sel))), macro("VmMinContrib", f(VM_MIN_CONTRIB, 2)),
+            macro("VmShare", f(100 * contrib[sel].sum() / total, 0)),
+            macro("VmPrvMax", f(prv[rvsel].max(), 2)),
+            macro("VmDLo", f(dsel.min(), 1)), macro("VmDHi", f(dsel.max(), 1)),
+            macro("VmPellMax", g(pell[sel].max()))]
+
+
+ROBUST_P = ["EJointOneBeamP", "EJointOneBeamPLocal", "EJointOneBeamPPos", "CtlIndepP", "EJointOneBeamSoftP",
+            "EJointOneBeamEhmanP", "EJointOneBeamKrausP", "EJointOneBeamRvCleanP", "EJointOneGdecP",
+            "EJointOneBeamPlxNoneP", "EJointOneBeamPlxSystP", "EJointOneBeamIndepP", "EJointOneBeamCmPlusP",
+            "EJointOneBeamCmMinusP", "EJointOneBeamHornPlusP", "EJointOneBeamGradRaP", "EJointOneBeamGradDecP",
+            "EJointOneBeamInflLoP", "EJointOneBeamInflMidP", "EJointOneBeamInflHiP", "EJointOneBeamNofloorP",
+            "EJointOneBeamAltEvVarP"]
+
+
+def summary_macros(m: list[str]) -> list[str]:
+    """Quantities derived from macros already written: the smallest p-value of Table 6, and the
+    largest strict velocity-match probability any star can reach (a perfect velocity match with
+    the floored stellar error), which follows from the analysis constants alone."""
+    from scipy.stats import norm
+    vals = {}
+    for line in m:
+        if line.startswith("\\newcommand{\\"):
+            k = line[len("\\newcommand{\\"):].split("}", 1)[0]
+            vals[k] = line.split("}{", 1)[1].rsplit("}", 1)[0]
+    ps = [float(vals[k]) for k in ROBUST_P]
+    s = float(np.hypot(C.RV_ERROR_FLOOR_KMS, C.V_HELIO_ERR))
+    ceiling = 2 * norm.cdf((C.CHANNEL_KMS / 2) / s) - 1
+    return [macro("RobustMinP", f(min(ps), 2)), macro("PrvCeiling", f(ceiling, 2))]
+
+
 def check_consistency(wow, stars, inj):
     """Automated assertions requested in review."""
     for e in C.EVENTS:  # no zero or missing distance uncertainties in the supernova table
@@ -529,7 +704,7 @@ def write_tables(wf: Path):
         for i in sel:
             rv = eff_rv[i]
             rvs = "--" if not np.isfinite(float(rv)) else f"${float(rv):+.1f}\\pm{float(eff_rve[i]):.1f}$"
-            out.append(f"{t['source_id'][i]} & {event_label(e['name'])} & {1000 * t['d_med_kpc'][i]:.2f} & "
+            out.append(f"{t['source_id'][i]} & {event_label(e['name'])} & {1000 * t['d_med_kpc'][i]:.1f} & "
                        f"{t['tcross_' + e['name']][i]:.1f} & {pe[i]:.2f} & {mb[i]:.2f} & {rvs} \\\\")
     (tdir / "near_coincidences.tex").write_text("\n".join(out) + ("\n" if out else "% none\n"), encoding="utf-8")
 

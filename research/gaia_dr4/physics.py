@@ -44,6 +44,30 @@ def frame_predictions(coord: SkyCoord, obstime: str = C.EVENT_UTC) -> dict[str, 
     return out
 
 
+V_SUN_LSR_DB98_KMS = np.array([10.00, 5.25, 7.17])   # Dehnen & Binney 1998 (Hipparcos)
+
+
+def frame_definition_predictions(coord: SkyCoord) -> dict[str, dict[str, float]]:
+    """v_pred (km/s) for the LSR and Galactic-rest frames under several published definitions.
+
+    A sender cannot know which constants the receiver adopts, so the spread of v_pred over
+    standard definitions is part of the uncertainty of a shared-frame prediction. LSR: the
+    classical standard solar motion, Dehnen & Binney 1998 and Schoenrich et al. 2010.
+    Galactic rest: standard solar motion plus the IAU 1964 (250 km/s) or IAU 1985 (220 km/s)
+    rotation speed, and the modern astropy v4.0 solar velocity (the primary definition).
+    """
+    from . import lo_frame as LO
+    cf = LO.candidate_frames()
+    n_gal = np.array(coord.galactic.cartesian.xyz)
+    defs = {"lsr": {"standard_solar_motion": cf["LSR_standard_20kms"][0],
+                    "dehnen_binney1998": V_SUN_LSR_DB98_KMS,
+                    "schoenrich2010": V_SUN_LSR_KMS},
+            "galactic_rest": {"iau1964_250": cf["GSR_IAU1964_250"][0],
+                              "iau1985_220": cf["GSR_IAU1985_220"][0],
+                              "modern_astropy_v4": V_SUN_GALCEN_KMS}}
+    return {fr: {k: -float(np.dot(v, n_gal)) for k, v in d.items()} for fr, d in defs.items()}
+
+
 def frame_table(coord: SkyCoord, v_obs: float = C.V_HELIO_OBS, v_err: float = C.V_HELIO_ERR) -> list[dict]:
     tol = float(np.hypot(v_err, C.CHANNEL_KMS / 2))
     rows = []

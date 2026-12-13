@@ -4,7 +4,7 @@
   --summary DIR     artifact "summary"     (summary_vs_controls.json, for the p-values)
   --controls DIR    the controls-N artifacts of the control run (any depth; *.jsonl)
 
-Writes figures/lo_fit.pdf, figures/controls.pdf and figures/rv_distance.pdf. No value is typed
+Writes figures/lo_fit.pdf, figures/frames.pdf, figures/controls.pdf and figures/rv_distance.pdf. No value is typed
 here: data come from the printout (research.gaia_dr4.lo_frame) and the pipeline outputs, and
 the reference lines come from research.gaia_dr4.config.
 """
@@ -166,6 +166,51 @@ def fig_rv(out: Path, stars_csv: Path) -> None:
     plt.close(fig)
 
 
+def fig_frames(out: Path, frame: dict) -> None:
+    """Shared-frame predictions against the four frequency versions (primary positive-horn field)."""
+    from astropy.coordinates import SkyCoord
+    import astropy.units as u
+    from research.gaia_dr4 import physics as P
+    fld = frame["fields"][f"{C.PRIMARY_LOCALISATION}_pos"]
+    c = SkyCoord(l=fld["l"] * u.deg, b=fld["b"] * u.deg, frame="galactic")
+    defs = P.frame_definition_predictions(c)
+    tol = float(np.hypot(C.V_HELIO_ERR, C.CHANNEL_KMS / 2))
+    pred = {r["frame"]: r["v_pred_kms"] for r in fld["rows"]["mendez2025"]}
+    rows = [("Earth-targeted", [pred["earth_targeted_topocentric"]]),
+            ("LSR", list(defs["lsr"].values())),
+            ("Galactic rest", list(defs["galactic_rest"].values())),
+            ("CMB rest", [pred["cmb_planck2018"]])]
+    vers = [("mendez2025", "M\u00e9ndez", BLUE), ("software_zero_point", "Software", AQUA),
+            ("ehman1997", "Ehman", ORANGE), ("kraus1994", "Kraus", INK)]
+    xlo, xhi = -115.0, 5.0
+    fig, ax = plt.subplots(figsize=(COL, 2.3))
+    for y, (lab, ps) in enumerate(rows[::-1]):
+        lo, hi = min(ps) - tol, max(ps) + tol
+        if lo > xhi:  # CMB rest lies far off the axis
+            ax.text(-45.0, y, f"off scale, {np.mean(ps):+.1f} km s$^{{-1}}$ \u2192", va="center",
+                    ha="center", fontsize=6.5, color=INK2,
+                    bbox=dict(facecolor="white", edgecolor="none", pad=0.5))
+            continue
+        ax.barh(y, hi - lo, left=lo, height=0.5, color=GRID, edgecolor=INK2, lw=0.6)
+        ax.plot([min(ps), max(ps)], [y, y], color=INK2, lw=2.2, solid_capstyle="butt")
+        for p_ in ps:
+            ax.plot([p_, p_], [y - 0.25, y + 0.25], color=INK2, lw=0.8)
+    for i, (k, lab, col) in enumerate(vers):
+        r0 = fld["rows"][k][0]
+        v = r0["obs_minus_pred_kms"] + r0["v_pred_kms"]
+        ax.axvline(v, color=col, lw=1.2, zorder=1)
+        ax.text(v, 1.01, lab, transform=ax.get_xaxis_transform(), va="bottom", ha="center",
+                fontsize=6.5, color=col)
+    ax.set_yticks(range(len(rows)))
+    ax.set_yticklabels([r[0] for r in rows[::-1]])
+    ax.set_ylim(-0.6, len(rows) - 0.4)
+    ax.set_xlim(xlo, xhi)
+    ax.grid(axis="y", visible=False)
+    ax.set_xlabel(r"Heliocentric velocity (km s$^{-1}$)")
+    fig.savefig(out)
+    plt.close(fig)
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--wow-field", required=True)
@@ -180,6 +225,7 @@ def main(argv=None):
     if len(ctl) != summ["n_controls"]:
         raise SystemExit(f"found {len(ctl)} control records, summary has {summ['n_controls']}")
     fig_lo(outdir / "lo_fit.pdf")
+    fig_frames(outdir / "frames.pdf", json.loads((wf / "frame_test.json").read_text()))
     fig_controls(outdir / "controls.pdf", wow, ctl, summ)
     fig_rv(outdir / "rv_distance.pdf", wf / "wow" / "wow_stars.csv")
     print("wrote", ", ".join(p.name for p in sorted(outdir.glob("*.pdf"))))
