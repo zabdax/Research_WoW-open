@@ -53,7 +53,7 @@ A transmitter at the exact hydrogen frequency in the receiver's frame, the local
 Galactic rest frame or the CMB frame would have arrived at a predictable velocity. With the channel order
 of Méndez et al. every such frame misses by **at least 17.5 tolerances**, and by at least 7.3 with the
 original order and the corrected oscillator. Only the 1994 value, which omits a documented oscillator
-correction, fits a shared frame (the local standard of rest).
+correction, is compatible with a shared frame (the local standard of rest, at 1.1 tolerances).
 
 ### 3. No star in the beams is a synchronised sender
 

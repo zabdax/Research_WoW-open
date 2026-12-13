@@ -71,3 +71,14 @@ run 48981070462 (`--controls` now required for the overlap check). Existing numb
 - Section 4.1 no longer calls gaia_source "the high-quality subset" (unverified wording).
 - Peak year justified as the epoch of greatest conspicuity; follow-up now lists four target sets;
   "not synchronised to a supernova" generalised to "any tested event".
+
+## Text polish (external read-through)
+
+- Abstract labels both reaction windows for both event sets: supernovae 31% (27%), Nova Aquilae
+  59% (70%) for 1 yr (10 yr); the Kraus 1994 value is "compatible with a shared frame (the local
+  standard of rest, at 1.1 tolerances)", matching Sections 3 and 7. Abstract 247 words counting numbers.
+- Results quote the Aquila and supernova coverage in the same order (1 yr first) as elsewhere.
+- Counts below ten in running text are spelled out (`make_numbers.words`): "eight naked-eye novae",
+  "the eight stars". Zero anomaly counts read "none" / "no star" in prose; tables keep numerals.
+- Visual checks of Table 4 error bars, Table 8 column spacing, the anomaly sentence and the
+  Gray & Ellingsen citation: no typesetting problems.

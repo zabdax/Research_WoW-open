@@ -57,6 +57,11 @@ def thou(x):
     return f"{round(x):,}".replace(",", "{,}")
 
 
+def words(n: int) -> str:
+    """Counts below ten spelled out for running text (AAS style)."""
+    return ("zero one two three four five six seven eight nine".split()[n]) if 0 <= n < 10 else f"{n:,}".replace(",", "{,}")
+
+
 def macro(name, val):
     return f"\\newcommand{{\\{name}}}{{{val}}}\n"
 
@@ -196,6 +201,11 @@ def main(argv=None):
     for key, nm in anames.items():
         for sch, st in (("beam", "Beam"), ("mendez2025_loc", "Loc")):
             m.append(macro(f"An{nm}{st}", g(an.get(sch, {}).get(key), 3)))
+            v_ = an.get(sch, {}).get(key)
+            if v_ is not None and float(v_) == 0.0:  # running-text form of an exact zero
+                m.append(macro(f"An{nm}{st}IsZero", r"\iftrue"))
+            else:
+                m.append(macro(f"An{nm}{st}IsZero", r"\iffalse"))
             r = ctl["metrics"].get(f"anomaly:{sch}:{key}") if ctl else None
             m += [macro(f"An{nm}{st}CtlMed", g(r["control_median"], 3) if r else PENDING),
                   macro(f"An{nm}{st}P", f(r["p_value_ge"], 2) if r else PENDING)]
@@ -621,7 +631,7 @@ def velocity_match_macros(wf: Path, wow) -> list[str]:
     dsel = np.asarray(t["d_med_kpc"], float)[sel]
     dsel = dsel[np.isfinite(dsel)]
     rvsel = np.isfinite(rv) & np.isfinite(rve)
-    return [macro("VmN", str(len(sel))), macro("VmMinContrib", f(VM_MIN_CONTRIB, 2)),
+    return [macro("VmN", words(len(sel))), macro("VmMinContrib", f(VM_MIN_CONTRIB, 2)),
             macro("VmShare", f(100 * contrib[sel].sum() / total, 0)),
             macro("VmPrvMax", f(prv[rvsel].max(), 2)),
             macro("VmDLo", f(dsel.min(), 1)), macro("VmDHi", f(dsel.max(), 1)),
@@ -782,7 +792,7 @@ def nova_macros(wf: Path, ctl, sdir) -> list[str]:
                     f"${1000 * e['dist'][0]:.0f}^{{+{1000 * e['dist'][2]:.0f}}}_{{-{1000 * e['dist'][1]:.0f}}}$ & "
                     f"{sep:.0f} & {1000 * d10:.1f}--{1000 * d0:.1f} & {inshell:.1f} & {comp} \\\\")
     (OUT / "tables" / "novae.tex").write_text("\n".join(rows) + "\n", encoding="utf-8")
-    m.append(macro("NNovae", str(len(C.NOVAE))))
+    m.append(macro("NNovae", words(len(C.NOVAE))))
     shells = [float(P.ellipsoid_distance_for_delay(C.EVENT_YEAR - e["t_earth"], e["dist"][0],
               float(np.cos(centre.separation(SkyCoord(e["ra"], e["dec"])).rad)))) for e in C.NOVAE if e["name"] != aq]
     m.append(macro("NovaOtherShellMax", f(1000 * max(shells), 0)))
