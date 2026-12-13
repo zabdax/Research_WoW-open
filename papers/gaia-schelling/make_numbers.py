@@ -273,6 +273,7 @@ def main(argv=None):
     m += control_overlap_macros(Path(a.controls) if a.controls else None, ctl)
     m += velocity_match_macros(wf, wow)
     m += nova_macros(wf, ctl, Path(a.summary) if a.summary else None)
+    m += frame_convention_macros()
     m += summary_macros(m)
     (OUT / "numbers.tex").write_text("".join(m), encoding="utf-8")
     check_consistency(wow, stars, inj)
@@ -646,6 +647,25 @@ ROBUST_P = ["EJointOneBeamP", "EJointOneBeamPLocal", "EJointOneBeamPPos", "CtlIn
             "EJointOneBeamAltEvVarP"]
 
 
+def frame_convention_macros() -> list[str]:
+    """Largest difference between the barycentric correction (used for the signal velocity, the frame
+    of Gaia radial velocities) and the heliocentric one, over both horns at the event epoch (m/s)."""
+    import astropy.units as u
+    from astropy.coordinates import EarthLocation
+    from astropy.time import Time
+    from research.gaia_dr4 import fields as F
+    loc = EarthLocation(lat=C.BIG_EAR["lat_deg"] * u.deg, lon=C.BIG_EAR["lon_deg"] * u.deg,
+                        height=C.BIG_EAR["height_m"] * u.m)
+    t = Time(C.EVENT_UTC, scale="utc")
+    diffs = []
+    for ver in C.LOCALISATIONS:
+        for c in F.horn_centres(ver).values():
+            b_ = c.radial_velocity_correction(kind="barycentric", obstime=t, location=loc).to(u.km / u.s).value
+            h_ = c.radial_velocity_correction(kind="heliocentric", obstime=t, location=loc).to(u.km / u.s).value
+            diffs.append(abs(b_ - h_))
+    return [macro("BaryHelioDiffMs", f(1000 * max(diffs), 0))]
+
+
 def summary_macros(m: list[str]) -> list[str]:
     """Quantities derived from macros already written: the smallest p-value of Table 6, and the
     largest strict velocity-match probability any star can reach (a perfect velocity match with
@@ -720,6 +740,16 @@ def nova_macros(wf: Path, ctl, sdir) -> list[str]:
         (OUT / "tables" / "nova_coincidences.tex").write_text("\n".join(rows) + ("\n" if rows else "% none\n"),
                                                               encoding="utf-8")
         m.append(macro("NovaNearCoincN", str(len(rows))))
+        # the real Gaia population behind the Aquila completeness estimate: sources within +/-20%
+        # of the 10-yr shell (the band the completeness is measured in)
+        ev_aq = next(e for e in C.NOVAE if e["name"] == "V603_Aql_1918")
+        c_aq = float(np.cos(centre0.separation(SkyCoord(ev_aq["ra"], ev_aq["dec"])).rad))
+        lo_aq = 0.8 * float(P.ellipsoid_distance_for_delay(C.EVENT_YEAR - 10 - ev_aq["t_earth"], ev_aq["dist"][0], c_aq))
+        hi_aq = 1.2 * float(P.ellipsoid_distance_for_delay(C.EVENT_YEAR - ev_aq["t_earth"], ev_aq["dist"][0], c_aq))
+        band = np.isfinite(dk) & (dk >= lo_aq) & (dk <= hi_aq)
+        m += [macro("AqlBandLo", f(1000 * lo_aq, 0)), macro("AqlBandHi", f(1000 * hi_aq, 0)),
+              macro("AqlBandW", f(float(mb[band].sum()), 1)), macro("AqlBandWRv", f(float(mb[band & has].sum()), 1)),
+              macro("AqlBandRaw", words(int(band.sum())))]
         # precise-parallax stars on a nova ellipsoid that have no radial velocity: the nearest one
         # (on any nova shell) and the one on the V603 Aql shell
         noRV = []
@@ -742,7 +772,8 @@ def nova_macros(wf: Path, ctl, sdir) -> list[str]:
         near_events = sorted({nova_label(x[2]) for x in noRV if x[1] == noRV[0][1]}) if noRV else []
         m.append(macro("NovaNoRvNearEvents", " and ".join(near_events) if near_events else PENDING))
     else:
-        m += [macro(n, PENDING) for n in ("NovaEEllOneBeam", "NovaEEllTenBeam", "NovaNearN", "NovaNearNRv", "NovaNearCoincN")]
+        m += [macro(n, PENDING) for n in ("NovaEEllOneBeam", "NovaEEllTenBeam", "NovaNearN", "NovaNearNRv", "NovaNearCoincN",
+                                          "AqlBandLo", "AqlBandHi", "AqlBandW", "AqlBandWRv", "AqlBandRaw")]
     # injection-recovery for the nova set
     ip = sdir / "injection_novae" / "injection.json" if sdir else None
     inj = json.loads(ip.read_text()) if ip and ip.exists() else None

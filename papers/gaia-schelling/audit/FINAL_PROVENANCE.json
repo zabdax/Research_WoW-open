@@ -1,0 +1,124 @@
+{
+  "project": "Was the Wow! Signal a Hydrogen-Line Beacon?",
+  "audit_date": "2026-12-13",
+  "baseline_commit": "dca7bcc",
+  "run_of_record": {
+    "github_actions_run": "49065087134",
+    "repository": "zabdax/Research_WoW-open",
+    "code_commit": "ca79674",
+    "archive": "data/gaia_dr4/run_49065087134/"
+  },
+  "release": {
+    "intended_version": "2.3.0",
+    "zenodo_concept_doi": "10.5281/zenodo.23301789",
+    "version_doi": null,
+    "version_doi_status": "PENDING: v2.3.0 not yet deposited on Zenodo (latest deposited v2.2.0 = 10.5281/zenodo.25131802)"
+  },
+  "environment": {
+    "analysis_run": {
+      "python": "Python 3.11.18",
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "astropy": "8.0.3"
+    },
+    "paper_build": {
+      "python": "3.12.10",
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "astropy": "6.1.7",
+      "matplotlib": "3.10.9",
+      "tex_engine": "tectonic"
+    }
+  },
+  "random_seeds": {
+    "RNG_SEED": 19770815,
+    "injection_seed": 19770914,
+    "control_fields_seed": 20261211,
+    "overlap_draws": "numpy default_rng(0..199)"
+  },
+  "commands": [
+    "python papers/gaia-schelling/unpack_run.py",
+    "python papers/gaia-schelling/make_numbers.py --wow-field results/gaia_dr4/run_49065087134/wow-field --summary results/gaia_dr4/run_49065087134/summary --controls results/gaia_dr4/run_49065087134/controls",
+    "python papers/gaia-schelling/make_figures.py --wow-field results/gaia_dr4/run_49065087134/wow-field --summary results/gaia_dr4/run_49065087134/summary --controls results/gaia_dr4/run_49065087134/controls",
+    "cd papers/gaia-schelling && tectonic -X compile manuscript.tex",
+    "python -m pytest tests/test_gaia_dr4.py"
+  ],
+  "tests": {
+    "file": "tests/test_gaia_dr4.py",
+    "collected": 40,
+    "passed": 40,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "warnings": "1 RuntimeWarning (divide by zero inside astropy) in test_lo_diagnostics_excluded_row_and_robustness; test passes"
+  },
+  "pdf": {
+    "pages": 16,
+    "abstract_words_including_numbers": 248
+  },
+  "checksums_sha256": {
+    "source": {
+      "papers/gaia-schelling/manuscript.tex": "83723d3c16db58d21bb7b5cf1029bbde527d52d5d6ad1fd9eec825c8517e61ba",
+      "papers/gaia-schelling/references.bib": "dc913948754c894b7d47a6037dbf64950067b150cb8e4b15657cf0c0170fe7b0",
+      "papers/gaia-schelling/make_numbers.py": "758ec90da0b4ad4d66020432d407af5dde3363ea409371d13ae51028e5191a74",
+      "papers/gaia-schelling/make_figures.py": "d43eaecefb381412190a559ea0af48c7d2fdea1e22f16e2219d9195b55a8c82b",
+      "papers/gaia-schelling/unpack_run.py": "e184b4383fa6a28818e6c17c527d649ef8a39f50b4219398c19f56a8b0a5e95e",
+      "research/gaia_dr4/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "research/gaia_dr4/anomalies.py": "0f9249b5e7c9606ebdc99ac1ea562365e730a4104f98b5ef4bb571f1ee851652",
+      "research/gaia_dr4/config.py": "e378d968beb81b92fba3eca8281dcc09d99abb4066bf0adde73b645fda49b56a",
+      "research/gaia_dr4/ellipsoid_feasibility.py": "753f0c2e427502307378e6f6ed9d9e9b49790f6fc2aa718abe83087864c85ceb",
+      "research/gaia_dr4/fields.py": "1ca630ec8da63d93641e9aec6ebef0b5ff54e197dfef1d5365f56712f2999e9b",
+      "research/gaia_dr4/frame_test.py": "59edd5ec195fc51ef9c789a735752cace1079c02fb48bee84fc2aa544a77d81c",
+      "research/gaia_dr4/geometry_checks.py": "3fffc30fcd6072a7ceac7f59abaa0b2f57a9de018dffb5333b5f796ba45608d5",
+      "research/gaia_dr4/injection.py": "29414e9ebf9ee5f18ccd3e779bda38b1fc8f6ead5e3a7ae69dfa44454abac2bc",
+      "research/gaia_dr4/joint.py": "00da6ae76b279e01104e12a4c2e87aa9422f423becc7e3ca748a9b2f3b50b608",
+      "research/gaia_dr4/lo_frame.py": "7d81a324eb0593fd3c3f89210770ffd419440fe1179d29ccf3f4ede3199f56f3",
+      "research/gaia_dr4/physics.py": "b880a238b6c611d91b9ba1b37e52c69634904c15bf368a492865fa803f16cfe2",
+      "research/gaia_dr4/run.py": "31d8a1aeccf393e5f2ca958ab697ea1b4a3eba81a228b6801e276fb7f7c4a67e",
+      "research/gaia_dr4/rv_surveys.py": "403e20537ae6952f6961a87506b86c4872fe39da103eab3743bfce52e444ad4c",
+      "research/gaia_dr4/tap.py": "866276a7d41b738d6090a9d60105baf10ad1e8020f69558879ed5c2101538f25",
+      "tests/test_gaia_dr4.py": "5ade78f3c33213d1d60e6f561aad22327c9809a0a5a3f6b424249319deed7d06",
+      ".github/workflows/gaia-schelling.yml": "edfa060b13f9e377abfad913124439626333189639a937954a256478ffacebf0"
+    },
+    "generated": {
+      "papers/gaia-schelling/numbers.tex": "6382a8546b1acedca5c3479632058231ce22317bb9b56c6b2cfd44e718f0d601",
+      "papers/gaia-schelling/tables/injection.tex": "75ee0a0c0846961597fd1557c43b1a34094ecad12f6ad06830d5ede5a98e2d73",
+      "papers/gaia-schelling/tables/near_coincidences.tex": "a6306d90e7d1bf61674fe9a6460577150ea9d4a8fd5c2e67f284a78d2358a2a4",
+      "papers/gaia-schelling/tables/nova_coincidences.tex": "aa94fe458e1bc16bbdb4ffe21e57400a90d40508f7a63d5f90fcdfc57cd63fee",
+      "papers/gaia-schelling/tables/novae.tex": "07d3eb95b1341c770e52ac6587c41a5123c3edd1bc2b0b5e3b659e3bf5417485",
+      "papers/gaia-schelling/tables/supernovae.tex": "7bc23e36b0f213410c85e7cb810c2ca8371ff44568b02dc1294af9855f5e0d89",
+      "papers/gaia-schelling/tables/velocity_matches.tex": "e24758d582f0c1d038eb3b5dbc34262eb4f1260d1fbd7e911084148e40d1b5dd",
+      "papers/gaia-schelling/figures/controls.pdf": "ac0c01fc766ef8d8bfc281e63faa51414efbe5735beabb4fd0197da688117957",
+      "papers/gaia-schelling/figures/frames.pdf": "24d9ef5ebd12ebe60f2832358701d4d0729b70eacdd1c629076947b254fa698c",
+      "papers/gaia-schelling/figures/lo_fit.pdf": "7e4d055f07e5de270bd22dc50fea8720135897597626f95c06aa9ac7ad2b6d93",
+      "papers/gaia-schelling/figures/rv_distance.pdf": "7f7aed5f5e7e7781dfb168908f300845e634ecd65e1c393070aa88fb81604912"
+    },
+    "pdf": {
+      "papers/gaia-schelling/manuscript.pdf": "284ee08e83b36356cba21e2ee48be4eab49017e6176d752d0acc6ad59166e41d"
+    },
+    "archived_run": {
+      "data/gaia_dr4/run_49065087134/controls_all.jsonl.gz": "0552e9b2ee5cea3c8e710a9ec0dabbc8cf7fdb94c093477fd0ba5307e4274fef",
+      "data/gaia_dr4/run_49065087134/summary/injection/injection.json": "3463555e2b75b913a393f8fc24f718bd45bf02c483c5e818ca1278d7efb7cfb6",
+      "data/gaia_dr4/run_49065087134/summary/injection/injections.csv.gz": "f23ae7b429fee5b2ba6cac6575b41529b20e747262b65818bdfe5955b92bdc4f",
+      "data/gaia_dr4/run_49065087134/summary/injection_novae/injection.json": "dac03f8fbe89a29753c7c627ff7390a382686acd1b3ce960e009066d9986c23c",
+      "data/gaia_dr4/run_49065087134/summary/injection_novae/injections.csv.gz": "d064ea85a52426fe2ffa0b98a1b51b92025fea24ab5045acea21d56cfd9bca7c",
+      "data/gaia_dr4/run_49065087134/summary/summary_vs_controls.json": "b946889a426819e1b5cc75a31a1339db2a9ccf5230e6cee74bbc269e06e26c14",
+      "data/gaia_dr4/run_49065087134/wow-field/environment.txt": "a1e226e3eb84129c2390ab0a7b8528f9fec7a9c5be3ac742d49fd0b49b9fe3b3",
+      "data/gaia_dr4/run_49065087134/wow-field/exoplanet_candidates.csv": "257ef5e535ac503a3995674e06ad6ce5530b09a0b878e478c66c5673cd391640",
+      "data/gaia_dr4/run_49065087134/wow-field/exoplanet_candidates.provenance.json": "7ecb892577e6ae828023664fae1d3e360effcbf30a095b471a2034c0f2fb82ea",
+      "data/gaia_dr4/run_49065087134/wow-field/frame_test.json": "2b50513d6f38a67d89be4b07b20a2f96ebd461aa8f0ea0bbdfd0221a9a61b61a",
+      "data/gaia_dr4/run_49065087134/wow-field/wow/geometry_checks.json": "7d82934c6f6c7da4c3dbeb2cc7ff58bfe80e9e06cbc8e39d5f79e68b806e0b76",
+      "data/gaia_dr4/run_49065087134/wow-field/wow/wow_neg_gaiasource.provenance.json": "34f4aef9eb951e07553577c8b0bb6074410f632353537cbd7a79c5951d860998",
+      "data/gaia_dr4/run_49065087134/wow-field/wow/wow_neg_rvs_000.provenance.json": "fb931b81bd05fe43489d7f7b660ed5a364256ee692de81dd150da507c8943a91",
+      "data/gaia_dr4/run_49065087134/wow-field/wow/wow_neg_rvs_001.provenance.json": "6c221ca8bee57c02443cb2e9655243dfc76c68e1152ad8a4b369cf3b6b72f621",
+      "data/gaia_dr4/run_49065087134/wow-field/wow/wow_pos_gaiasource.provenance.json": "dac787898606fbfca05e2faba170c90c36c00260c3a5de1f9d89c813f8ddabfc",
+      "data/gaia_dr4/run_49065087134/wow-field/wow/wow_pos_rvs_000.provenance.json": "f949033bb1a8e2ee363365d60f5d029205d49256e92c86547b5493bb221f847b",
+      "data/gaia_dr4/run_49065087134/wow-field/wow/wow_pos_rvs_001.provenance.json": "2014cc50516aec179046a6d6f3c078bc7c6c52728352d3345cd65da28d0d6519",
+      "data/gaia_dr4/run_49065087134/wow-field/wow/wow_stars.csv.gz": "8df1087619bafac02d746d53d727f676eda9d4b9480d98f3af6f93d4ec802885",
+      "data/gaia_dr4/run_49065087134/wow-field/wow/wow_summary.json": "2c53f2b9285110ba1b380a7457b44757e9031c47887b9a0b88f294d83764ee80",
+      "data/gaia_dr4/run_49065087134/wow-field/wow_alt_events/wow_summary.json": "716b52e1253bcac4f30b252236daafed5310f3dc6c231292c40138a5d8fc5498",
+      "data/gaia_dr4/run_49065087134/wow-field/wow_novae/wow_stars.csv.gz": "3532aa8fbc35b2276d058fcdfa1de6c78fb9c585f00c8687ca85913c32de2b39",
+      "data/gaia_dr4/run_49065087134/wow-field/wow_novae/wow_summary.json": "f59211360be88002a6d909ae9fdb138cae85a0d2d4fe5f68110175e016d5f67b"
+    }
+  }
+}
