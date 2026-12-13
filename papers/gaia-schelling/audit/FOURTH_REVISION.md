@@ -61,3 +61,13 @@ run 48981070462 (`--controls` now required for the overlap check). Existing numb
   planted senders were redrawn because the reaction-lag draw now takes an array upper bound
   (needed for V1500 Cyg, seen 1.9 yr before the signal). Control thresholds are identical.
 - Derived outputs archived in `data/gaia_dr4/run_49065087134/`; `unpack_run.py` points there.
+
+## Review pass after the nova run
+
+- Abstract and conclusions compare like windows (supernovae 31% vs Aquila 59% at 1 yr; 70% at 10 yr).
+- Nova recovery: the text now states that the 5% thresholds are 6.1e-10 (1 yr) and 2.3e-6 (10 yr),
+  so "recovered" needs only a non-negligible velocity match.
+- The count of sources on the near nova shells uses the same cut as the quoted shell distance (21 pc).
+- Section 4.1 no longer calls gaia_source "the high-quality subset" (unverified wording).
+- Peak year justified as the epoch of greatest conspicuity; follow-up now lists four target sets;
+  "not synchronised to a supernova" generalised to "any tested event".

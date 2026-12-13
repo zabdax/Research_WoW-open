@@ -682,6 +682,11 @@ def nova_macros(wf: Path, ctl, sdir) -> list[str]:
               macro(f"Fw{tag}MinP", f(r["wow_min_p"], 3) if r else PENDING),
               macro(f"Fw{tag}P", f(r["familywise_p"], 2) if r else PENDING)]
     # Wow!-field star table for the nova event set (per-nova columns)
+    # the nearest shells: everything out to the farthest shell of the novae other than V603 Aql
+    centre0 = F.wow_centre()
+    near_kpc = max(float(P.ellipsoid_distance_for_delay(C.EVENT_YEAR - e["t_earth"], e["dist"][0],
+                   float(np.cos(centre0.separation(SkyCoord(e["ra"], e["dec"])).rad)))) for e in C.NOVAE
+                   if e["name"] != "V603_Aql_1918")
     stars_p = wf / "wow_novae" / "wow_stars.csv"
     tn = Table.read(str(stars_p), format="ascii.csv") if stars_p.exists() else None
     if tn is not None:
@@ -692,8 +697,8 @@ def nova_macros(wf: Path, ctl, sdir) -> list[str]:
         has = np.isfinite(rv) & np.isfinite(rve)
         m += [macro("NovaEEllOneBeam", g(float((mb * np.nan_to_num(np.asarray(tn["p_ell_any_w1"], float))).sum()))),
               macro("NovaEEllTenBeam", g(float((mb * pe).sum()))),
-              macro("NovaNearN", g(float(mb[np.isfinite(dk) & (dk < 0.025)].sum()))),
-              macro("NovaNearNRv", g(float(mb[np.isfinite(dk) & (dk < 0.025) & has].sum())))]
+              macro("NovaNearN", g(float(mb[np.isfinite(dk) & (dk <= near_kpc)].sum()))),
+              macro("NovaNearNRv", g(float(mb[np.isfinite(dk) & (dk <= near_kpc) & has].sum())))]
         poe = np.nan_to_num(np.asarray(tn["parallax_over_error"], float))
         rows = []
         for e in C.NOVAE:
