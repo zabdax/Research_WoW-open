@@ -164,7 +164,7 @@ version, or the version DOI of the release you used (see [`CITATION.cff`](CITATI
 }
 ```
 
-Earlier versions of the study: v2.2.0 [10.5281/zenodo.25131802](https://doi.org/10.5281/zenodo.25131802),
+This release, v2.3.0: [10.5281/zenodo.25155722](https://doi.org/10.5281/zenodo.25155722). Earlier versions of the study: v2.2.0 [10.5281/zenodo.25131802](https://doi.org/10.5281/zenodo.25131802),
 v2.1.0 [10.5281/zenodo.25125050](https://doi.org/10.5281/zenodo.25125050),
 v2.0.0 [10.5281/zenodo.25120683](https://doi.org/10.5281/zenodo.25120683).
 

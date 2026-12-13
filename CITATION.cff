@@ -3,6 +3,10 @@ title: "Was the Wow! Signal a Hydrogen-Line Beacon? A Reconstruction of the 1977
 version: 2.3.0
 date-released: 2026-12-13
 doi: 10.5281/zenodo.23301789
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25155722
+    description: Version DOI of release v2.3.0
 authors:
   - family-names: Shaad
     given-names: Zubayer Hasan

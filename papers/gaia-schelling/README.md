@@ -62,7 +62,8 @@ The ground-based survey cross-match queries live services; its output is committ
 
 - Gaia DR4 is cited as Gaia Collaboration, Brown, Vallenari et al. 2026, arXiv:2612.06191 (accepted in
   A&A); the journal reference will be added once published.
-- References were checked against their arXiv or Crossref records on 2026-12-11.
+- The paper cites release v2.3.0 of this repository, Zenodo version DOI [10.5281/zenodo.25155722](https://doi.org/10.5281/zenodo.25155722).
+- References were checked against their arXiv or Crossref records on 2026-12-11 and 2026-12-13.
 - `Orcid-ID.png` must sit next to `manuscript.tex`; AASTeX 7 draws it beside every author with `orcid=`.
 - `aasjournalv7.bst` is patched in one place (`format.lab.names`) so that authors without initials, such
   as collaborations, are not cited with a stray leading blank. Journal production uses its own style.

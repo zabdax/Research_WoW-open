@@ -34,4 +34,6 @@ Each directive item was verified first; only items found to be wrong were change
 Channel order and oscillator-correction sense unverified from the printout; beam model is a separable approximation; RV completeness limits the supernova test to about 30% of senders; Aquila coverage rests on about three real sources; two precise-parallax stars on nova ellipsoids lack RVs; nova visibility from host positions not modelled.
 
 ## 6. Verdict
-Scientifically and numerically ready. **Not yet ready for submission** only because the version DOI is pending: create the v2.3.0 release, then put its Zenodo version DOI into `\VersionDOI` and recompile.
+Scientifically and numerically ready. Release v2.3.0 was tagged on commit 9e536f0 and deposited on Zenodo as 10.5281/zenodo.25155722 (verified via the Zenodo API: version v2.3.0, concept 23301789, linked to the v2.3.0 tag). The manuscript cites that DOI. **READY FOR SUBMISSION.**
+
+Note: as with every earlier release, the archived v2.3.0 snapshot still shows the v2.2.0 DOI inside its PDF, because a version DOI is only known after the release; the DOI update is the commit that follows the tag.

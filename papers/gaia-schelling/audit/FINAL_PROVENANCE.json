@@ -11,8 +11,10 @@
   "release": {
     "intended_version": "2.3.0",
     "zenodo_concept_doi": "10.5281/zenodo.23301789",
-    "version_doi": null,
-    "version_doi_status": "PENDING: v2.3.0 not yet deposited on Zenodo (latest deposited v2.2.0 = 10.5281/zenodo.25131802)"
+    "version_doi": "10.5281/zenodo.25155722",
+    "version_doi_status": "Verified on Zenodo 2026-12-13: v2.3.0, concept 23301789, linked to tag v2.3.0 (commit 9e536f0)",
+    "git_tag": "v2.3.0",
+    "tagged_commit": "9e536f05e63c19c4fb71b468375c092365d41b4a"
   },
   "environment": {
     "analysis_run": {
@@ -58,7 +60,7 @@
   },
   "checksums_sha256": {
     "source": {
-      "papers/gaia-schelling/manuscript.tex": "83723d3c16db58d21bb7b5cf1029bbde527d52d5d6ad1fd9eec825c8517e61ba",
+      "papers/gaia-schelling/manuscript.tex": "29622695a79104b090e9acc418565c4857d39563298f9e59e8503a7d32723098",
       "papers/gaia-schelling/references.bib": "dc913948754c894b7d47a6037dbf64950067b150cb8e4b15657cf0c0170fe7b0",
       "papers/gaia-schelling/make_numbers.py": "758ec90da0b4ad4d66020432d407af5dde3363ea409371d13ae51028e5191a74",
       "papers/gaia-schelling/make_figures.py": "d43eaecefb381412190a559ea0af48c7d2fdea1e22f16e2219d9195b55a8c82b",
@@ -94,7 +96,7 @@
       "papers/gaia-schelling/figures/rv_distance.pdf": "7f7aed5f5e7e7781dfb168908f300845e634ecd65e1c393070aa88fb81604912"
     },
     "pdf": {
-      "papers/gaia-schelling/manuscript.pdf": "284ee08e83b36356cba21e2ee48be4eab49017e6176d752d0acc6ad59166e41d"
+      "papers/gaia-schelling/manuscript.pdf": "814657552c35149f369530031c1f1251e0f79ae23bb9984199b71de8f6a8d0b9"
     },
     "archived_run": {
       "data/gaia_dr4/run_49065087134/controls_all.jsonl.gz": "0552e9b2ee5cea3c8e710a9ec0dabbc8cf7fdb94c093477fd0ba5307e4274fef",
